@@ -407,6 +407,10 @@ Object.assign(translations.en, {
   "footer_copy": "© 2026 Jonathan Bourgon | Jonathan Voyages | L’Orignal, Ontario, Canada"
 });
 
+// Specialty slideshow controls.
+Object.assign(translations.fr, {hero_carousel_label:"Nos spécialités en images",hero_previous:"Image précédente",hero_next:"Image suivante",hero_pause:"Pause",hero_play:"Lecture"});
+Object.assign(translations.en, {hero_carousel_label:"Our specialties in pictures",hero_previous:"Previous image",hero_next:"Next image",hero_pause:"Pause",hero_play:"Play"});
+
 function applyLang(lang) {
   const dict = translations[lang];
   if (!dict) return;
@@ -488,3 +492,117 @@ document.addEventListener('keydown', event => {
     hamburger.focus();
   }
 });
+
+// Stage 2 — accessible specialty carousel. A static first image works without JavaScript.
+function initHeroCarousel() {
+  const root = document.querySelector('.home-hero-carousel');
+  if (!root) return;
+  const slides = Array.from(root.querySelectorAll('.hero-slide'));
+  const controls = root.querySelector('.hero-carousel-controls');
+  const previous = root.querySelector('[data-carousel-prev]');
+  const next = root.querySelector('[data-carousel-next]');
+  const toggle = root.querySelector('[data-carousel-toggle]');
+  const count = root.querySelector('.hero-carousel-count');
+  const status = root.querySelector('.hero-carousel-status');
+  if (slides.length < 2 || !controls || !previous || !next || !toggle || !count || !status) return;
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let active = 0;
+  let playing = !motion.matches;
+  let hovering = false;
+  let focused = false;
+  let timer = null;
+  const ready = new Set();
+  const format = n => String(n).padStart(2, '0');
+
+  function updateControls() {
+    const lang = document.documentElement.lang === 'en' ? 'en' : 'fr';
+    const key = playing ? 'hero_pause' : 'hero_play';
+    toggle.dataset.i18n = key;
+    toggle.textContent = translations[lang][key];
+    previous.disabled = next.disabled = toggle.disabled = ready.size < 2;
+    count.textContent = format(active + 1) + ' / ' + format(slides.length);
+  }
+
+  function schedule() {
+    window.clearTimeout(timer);
+    timer = null;
+    if (playing && !hovering && !focused && !document.hidden && ready.size > 1) {
+      timer = window.setTimeout(() => { advance(1, false); schedule(); }, 5000);
+    }
+  }
+
+  function show(index, announce) {
+    if (!ready.has(index)) return;
+    active = index;
+    slides.forEach((slide, i) => {
+      slide.classList.toggle('is-active', i === active);
+      slide.setAttribute('aria-hidden', String(i !== active));
+    });
+    updateControls();
+    if (announce) status.textContent = slides[active].querySelector('figcaption').textContent + ' (' + (active + 1) + '/' + slides.length + ')';
+  }
+
+  function advance(direction, announce) {
+    for (let step = 1; step < slides.length; step += 1) {
+      const index = (active + direction * step + slides.length) % slides.length;
+      if (ready.has(index)) { show(index, announce); break; }
+    }
+  }
+
+  slides.forEach((slide, index) => {
+    const image = slide.querySelector('img');
+    function loaded() {
+      ready.add(index);
+      if (!ready.has(active)) show(index, false);
+      updateControls();
+      schedule();
+    }
+    function failed() {
+      ready.delete(index);
+      if (index === active && ready.size) show(ready.values().next().value, false);
+      updateControls();
+      schedule();
+    }
+    image.addEventListener('load', loaded);
+    image.addEventListener('error', failed);
+    if (image.complete) {
+      if (image.naturalWidth > 0) loaded();
+      else failed();
+    }
+  });
+
+  function manual(direction) {
+    playing = false;
+    advance(direction, true);
+    updateControls();
+    schedule();
+  }
+  previous.addEventListener('click', () => manual(-1));
+  next.addEventListener('click', () => manual(1));
+  toggle.addEventListener('click', () => {
+    playing = !playing;
+    updateControls();
+    schedule();
+  });
+  root.addEventListener('pointerenter', event => {
+    if (event.pointerType !== 'touch') { hovering = true; schedule(); }
+  });
+  root.addEventListener('pointerleave', () => { hovering = false; schedule(); });
+  root.addEventListener('focusin', () => { focused = true; schedule(); });
+  root.addEventListener('focusout', event => {
+    if (!root.contains(event.relatedTarget)) { focused = false; schedule(); }
+  });
+  document.addEventListener('visibilitychange', schedule);
+  function motionChanged(event) {
+    if (event.matches) playing = false;
+    updateControls();
+    schedule();
+  }
+  if (motion.addEventListener) motion.addEventListener('change', motionChanged);
+  else if (motion.addListener) motion.addListener(motionChanged);
+  controls.hidden = false;
+  updateControls();
+  schedule();
+}
+
+document.addEventListener('DOMContentLoaded', initHeroCarousel);

@@ -788,3 +788,55 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--brand-print-blu
   .home-values { gap: .9rem; }
   .home-value p { font-size: .86rem; }
 }
+
+/* Stage 2 — specialty hero carousel */
+.home-hero-carousel { min-width: 0; }
+.hero-carousel-viewport { isolation: isolate; }
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity .7s ease, visibility 0s linear .7s;
+}
+.hero-slide.is-active {
+  opacity: 1;
+  visibility: visible;
+  z-index: 1;
+  transition: opacity .7s ease, visibility 0s;
+}
+.hero-slide figcaption { max-width: calc(100% - 2rem); font-weight: 600; }
+.hero-carousel-controls {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  justify-content: flex-end;
+  padding-top: .65rem;
+  color: var(--brand-ivory);
+}
+.hero-carousel-controls[hidden] { display: none; }
+.hero-carousel-button, .hero-carousel-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: var(--brand-ivory);
+  border: 1px solid #8298AA;
+  border-radius: 4px;
+  min-height: 44px;
+  min-width: 44px;
+  padding: .45rem .75rem;
+  font: inherit;
+  font-size: .85rem;
+  cursor: pointer;
+}
+.hero-carousel-button { font-size: 1.2rem; }
+.hero-carousel-button:hover, .hero-carousel-toggle:hover { border-color: var(--brand-gold); color: var(--brand-gold); }
+.hero-carousel-button:disabled, .hero-carousel-toggle:disabled { opacity: .45; cursor: default; }
+.hero-carousel-count { font-size: .78rem; font-variant-numeric: tabular-nums; min-width: 4.4em; text-align: center; }
+.hero-carousel-status { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-slide, .hero-slide.is-active { transition: none; }
+}

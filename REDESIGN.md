@@ -14,3 +14,9 @@ Development branch only. Do not deploy before review.
 - Uses the existing owned photos and externally hosted, attributed CC-licensed illustrative images for this development preview; replace with optimized local copies or supplier-approved photography before launch. Remote image availability, privacy and brand suitability must be checked before publication.
 - Homepage title, description, image alt text and email subjects now switch with the selected language. Separate crawlable language URLs and full SEO remain Stage 4.
 - No publishing or DNS changes. Browser/device and inquiry delivery testing remain pending. Verify Nexion/TICO disclosures and supplier image approvals before deployment.
+
+### Homepage slideshow refinement
+
+- Replaced the single Positano hero photograph with the four existing specialty photographs in order: Disney, river cruises, ocean cruises and all-inclusive vacations.
+- Changes automatically every five seconds, with gentle crossfades, bilingual captions and previous/next/pause/play controls. Manual navigation pauses autoplay. Autoplay suspends during hover, keyboard focus and hidden tabs; reduced-motion preference disables initial autoplay and animation.
+- The first local photograph remains visible without JavaScript. Failed or not-yet-loaded images are skipped until available. The three externally hosted specialty photos and their existing credits remain in use; final image localization and browser testing are still pending.
