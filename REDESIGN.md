@@ -20,3 +20,9 @@ Development branch only. Do not deploy before review.
 - Replaced the single Positano hero photograph with the four existing specialty photographs in order: Disney, river cruises, ocean cruises and all-inclusive vacations.
 - Changes automatically every five seconds, with gentle crossfades, bilingual captions and previous/next/pause/play controls. Manual navigation pauses autoplay. Autoplay suspends during hover, keyboard focus and hidden tabs; reduced-motion preference disables initial autoplay and animation.
 - The first local photograph remains visible without JavaScript. Failed or not-yet-loaded images are skipped until available. The three externally hosted specialty photos and their existing credits remain in use; final image localization and browser testing are still pending.
+
+## Google Forms travel intake — development branch
+
+- Replaces the temporary direct-email contact panel with the owner's two Google Forms responder links. One iframe follows the website language preference, with a direct-form link and email fallback.
+- French is the static default. Switching languages replaces the embedded form; unfinished responses may be lost when switching. Google handles actual submissions and its own validation. No responses or spreadsheet/edit links are stored in GitHub.
+- Content security policy permits framing docs.google.com only. The form links were transcribed from the owner's screenshot; anonymous access and email notification delivery have not been verified. Test both forms using dummy data and check private response sheets and notifications before publishing. Keep response-summary sharing disabled and spreadsheets private.

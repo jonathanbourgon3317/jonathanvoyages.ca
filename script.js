@@ -411,6 +411,38 @@ Object.assign(translations.en, {
 Object.assign(translations.fr, {hero_carousel_label:"Nos spécialités en images",hero_previous:"Image précédente",hero_next:"Image suivante",hero_pause:"Pause",hero_play:"Lecture"});
 Object.assign(translations.en, {hero_carousel_label:"Our specialties in pictures",hero_previous:"Previous image",hero_next:"Next image",hero_pause:"Pause",hero_play:"Play"});
 
+// Bilingual Google Forms integration. Public responder links only.
+const googleIntakeUrls = {
+  "fr": "https://docs.google.com/forms/d/e/1FAIpQLSc6xiGgIQ2qWX1D53D1DAkrYP3_UyTGbsy-KN70VGD1_HMLWQ/viewform",
+  "en": "https://docs.google.com/forms/d/e/1FAIpQLSeCgs0q4ukHm1Fng0ZWR1X8LPRsmFpB1QT0D_Qrv1GuYt5I5Q/viewform"
+};
+Object.assign(translations.fr, {
+  "google_intake_intro": "Remplissez le formulaire ci-dessous pour me faire part de votre projet de voyage. Je vous aiderai à trouver des options adaptées à vos envies et à votre budget.",
+  "google_intake_privacy": "Les réponses sont transmises à Jonathan Voyages par Google Forms pour traiter votre demande. N’indiquez aucun numéro de passeport ni renseignement médical ou de paiement.",
+  "google_intake_heading": "Demande de voyage",
+  "google_intake_open": "Ouvrir le formulaire dans un nouvel onglet",
+  "google_intake_title": "Demande de voyage — Jonathan Voyages",
+  "google_intake_fallback": "Le formulaire ne s’affiche pas? Utilisez le lien ci-dessus ou écrivez-moi directement."
+});
+Object.assign(translations.en, {
+  "google_intake_intro": "Complete the form below to share your travel plans. I’ll help you find options that fit your preferences and budget.",
+  "google_intake_privacy": "Your responses are sent to Jonathan Voyages through Google Forms to process your inquiry. Please do not include passport numbers, medical information or payment details.",
+  "google_intake_heading": "Travel inquiry",
+  "google_intake_open": "Open the form in a new tab",
+  "google_intake_title": "Travel inquiry — Jonathan Voyages",
+  "google_intake_fallback": "Form not displaying? Use the link above or email me directly."
+});
+function syncGoogleIntake(lang) {
+  const frame = document.getElementById('google-intake-frame');
+  const link = document.getElementById('google-intake-external');
+  if (!frame || !link || !googleIntakeUrls[lang]) return;
+  const url = googleIntakeUrls[lang];
+  const embed = url + '?embedded=true&hl=' + lang;
+  if (frame.getAttribute('src') !== embed) frame.setAttribute('src', embed);
+  frame.title = translations[lang].google_intake_title;
+  link.href = url;
+}
+
 function applyLang(lang) {
   const dict = translations[lang];
   if (!dict) return;
@@ -436,6 +468,7 @@ function applyLang(lang) {
     const meta = document.querySelector('meta[name="description"]');
     if (meta) meta.setAttribute('content', dict.home_meta_description);
   }
+  syncGoogleIntake(lang);
   try { localStorage.setItem('jv-lang', lang); } catch (_) { /* optional preference */ }
   const menuButton = document.getElementById('hamburger');
   if (menuButton) updateMenuLabel(menuButton, lang);
