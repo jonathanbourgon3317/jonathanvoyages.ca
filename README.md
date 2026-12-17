@@ -23,6 +23,9 @@ python -m http.server 8080
 3. GitHub → Settings → Pages → Source: **Deploy from branch** → `main` → `/` (root)
 4. Add custom domain `jonathanvoyages.ca` in Pages settings.
 5. Configure DNS (see `CLAUDE.md` for full DNS instructions).
+6. Browser security policies are included in each HTML page. GitHub Pages HTTP
+   headers cannot be changed in this repository, so use a CDN or hosting platform
+   if HSTS, CSP report-only, or custom response headers are required.
 
 ## Before going live
 
