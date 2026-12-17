@@ -417,22 +417,18 @@ const googleIntakeUrls = {
   "en": "https://docs.google.com/forms/d/e/1FAIpQLSeCgs0q4ukHmlFngOZWR1X8LPRsmFpBlQT0D_Qrv1GuYt5I5Q/viewform"
 };
 Object.assign(translations.fr, {
-  "google_intake_intro": "Parlez-moi de vos envies, de vos dates et de votre budget. Je vous aiderai à trouver les options de voyage qui vous correspondent.",
-  "google_intake_heading": "Planifions votre voyage",
-  "google_intake_description": "Remplissez une demande de voyage pour commencer votre projet.",
-  "google_intake_open": "Remplir une demande de voyage",
-  "google_intake_note": "Le formulaire Google s’ouvre dans un nouvel onglet.",
-  "google_intake_email": "Vous préférez m’écrire directement?",
-  "google_intake_privacy": "Les réponses sont transmises à Jonathan Voyages par Google Forms pour traiter votre demande. N’indiquez aucun numéro de passeport ni renseignement médical ou de paiement."
+  "contact_refined_intro": "Parlez-moi de votre projet. Je vous aiderai à trouver le voyage qui vous ressemble.",
+  "contact_refined_button": "Planifier mon voyage",
+  "contact_refined_tab": "Le formulaire s’ouvre dans un nouvel onglet.",
+  "contact_refined_email": "Vous préférez me contacter par courriel?",
+  "contact_refined_privacy": "Vos réponses sont utilisées pour traiter votre demande de voyage. N’y indiquez aucun renseignement médical, numéro de passeport ou renseignement de paiement."
 });
 Object.assign(translations.en, {
-  "google_intake_intro": "Share your ideas, travel dates and budget. I’ll help you find the travel options that suit you.",
-  "google_intake_heading": "Let’s plan your vacation",
-  "google_intake_description": "Complete a travel inquiry to get your plans started.",
-  "google_intake_open": "Start my travel inquiry",
-  "google_intake_note": "The Google Form opens in a new tab.",
-  "google_intake_email": "Prefer to email me directly?",
-  "google_intake_privacy": "Your responses are sent to Jonathan Voyages through Google Forms to process your inquiry. Please do not include passport numbers, medical information or payment details."
+  "contact_refined_intro": "Tell me about your plans. I’ll help you find the vacation that’s right for you.",
+  "contact_refined_button": "Plan my vacation",
+  "contact_refined_tab": "The form opens in a new tab.",
+  "contact_refined_email": "Prefer to contact me by email?",
+  "contact_refined_privacy": "Your responses are used to process your travel inquiry. Please do not include medical information, passport numbers or payment details."
 });
 function syncGoogleIntake(lang) {
   const link = document.getElementById('google-intake-external');

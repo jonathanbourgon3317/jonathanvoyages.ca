@@ -30,3 +30,7 @@ Development branch only. Do not deploy before review.
 ## Contact section refinement
 
 - Replaces the embedded Google Forms iframe with a compact branded inquiry card, opening the appropriate public responder URL in a new tab using the website language preference. Direct email remains available. Removes the now-unneeded Google iframe permission from the page's content security policy. No Google Forms or response-sheet settings are changed. Verify both language links on desktop and mobile after deployment.
+
+## Contact contrast and caching correction
+
+- Replaced the two-column ivory panel with a single centered navy contact CTA, explicit high-contrast text, clear gold external inquiry button, direct email link and short privacy notice. Preserves both verified responder links and the language switcher. Added version parameters to the homepage CSS and script URLs so updated markup is not paired with stale cached assets. No embedded form or changes to Google Forms settings. Live visual verification remains pending.

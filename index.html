@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=contact-20261217-2">
 </head>
 <body class="home-page">
   <a href="#main-content" class="skip-link" data-i18n="home_skip">Aller au contenu principal</a>
@@ -94,25 +94,19 @@
         <div><p class="home-kicker" data-i18n="home_about_kicker">Faisons connaissance</p><h2 data-i18n="home_about_heading">Bonjour, je suis Jonathan.</h2><p data-i18n="home_about_1">Je suis conseiller en voyages indépendant à L’Orignal, en Ontario, affilié à Nexion Canada et au réseau Travel Leaders Network. J’accompagne les couples, les familles et les voyageurs qui souhaitent découvrir le monde, sans devoir tout organiser seuls.</p><p data-i18n="home_about_2">Mon approche est simple : écouter vos besoins, comparer les possibilités et vous proposer des choix adaptés. Que votre prochain voyage soit une croisière en Europe, une aventure Disney ou un séjour au soleil, je serai heureux de vous accompagner.</p><a href="#contact" class="home-outline-dark" data-i18n="home_about_cta">Échanger avec Jonathan</a></div>
       </div>
     </section>
-    <section id="contact" class="section home-contact">
-      <div class="container google-intake-layout">
-        <div class="google-intake-intro">
-          <p class="home-kicker" data-i18n="home_contact_kicker">Le premier pas</p>
-          <h2 data-i18n="home_contact_title">Votre prochaine aventure commence ici.</h2>
-          <p data-i18n="google_intake_intro">Parlez-moi de vos envies, de vos dates et de votre budget. Je vous aiderai à trouver les options de voyage qui vous correspondent.</p>
+    <section id="contact" class="section home-contact" aria-labelledby="contact-title">
+      <div class="container contact-refined">
+        <p class="home-kicker" data-i18n="home_contact_kicker">Le premier pas</p>
+        <h2 id="contact-title" data-i18n="home_contact_title">Votre prochaine aventure commence ici.</h2>
+        <p class="contact-refined-intro" data-i18n="contact_refined_intro">Parlez-moi de votre projet. Je vous aiderai à trouver le voyage qui vous ressemble.</p>
+        <a class="btn-primary contact-refined-button" id="google-intake-external" href="https://docs.google.com/forms/d/e/1FAIpQLSc6xiGgIQ2qWX1D53DlDAkrYP3_UyTGbsy-KN70VGD1_HMLWQ/viewform" target="_blank" rel="noopener noreferrer"><span data-i18n="contact_refined_button">Planifier mon voyage</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M13 5h6v6M19 5l-9 9M19 13v6H5V5h6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <p class="contact-refined-note" data-i18n="contact_refined_tab">Le formulaire s’ouvre dans un nouvel onglet.</p>
+        <div class="contact-refined-direct">
+          <p data-i18n="contact_refined_email">Vous préférez me contacter par courriel?</p>
+          <a class="contact-refined-email" href="mailto:jon@jonathanvoyages.ca">jon@jonathanvoyages.ca</a>
         </div>
-        <div class="google-intake-panel">
-          <h3 data-i18n="google_intake_heading">Planifions votre voyage</h3>
-          <p class="google-intake-description" data-i18n="google_intake_description">Remplissez une demande de voyage pour commencer votre projet.</p>
-          <a class="btn-primary google-intake-external" id="google-intake-external" href="https://docs.google.com/forms/d/e/1FAIpQLSc6xiGgIQ2qWX1D53DlDAkrYP3_UyTGbsy-KN70VGD1_HMLWQ/viewform" target="_blank" rel="noopener noreferrer" data-i18n="google_intake_open">Remplir une demande de voyage</a>
-          <p class="google-intake-note" data-i18n="google_intake_note">Le formulaire Google s’ouvre dans un nouvel onglet.</p>
-          <div class="google-intake-direct">
-            <p data-i18n="google_intake_email">Vous préférez m’écrire directement?</p>
-            <a class="google-intake-email" href="mailto:jon@jonathanvoyages.ca">jon@jonathanvoyages.ca</a>
-          </div>
-          <p class="google-intake-privacy" data-i18n="google_intake_privacy">Les réponses sont transmises à Jonathan Voyages par Google Forms pour traiter votre demande. N’indiquez aucun numéro de passeport ni renseignement médical ou de paiement.</p>
-          <noscript><p><a href="https://docs.google.com/forms/d/e/1FAIpQLSeCgs0q4ukHmlFngOZWR1X8LPRsmFpBlQT0D_Qrv1GuYt5I5Q/viewform" target="_blank" rel="noopener noreferrer">English travel inquiry form</a></p></noscript>
-        </div>
+        <p class="contact-refined-privacy" data-i18n="contact_refined_privacy">Vos réponses sont utilisées pour traiter votre demande de voyage. N’y indiquez aucun renseignement médical, numéro de passeport ou renseignement de paiement.</p>
+        <noscript><p><a href="https://docs.google.com/forms/d/e/1FAIpQLSeCgs0q4ukHmlFngOZWR1X8LPRsmFpBlQT0D_Qrv1GuYt5I5Q/viewform" target="_blank" rel="noopener noreferrer">English travel inquiry form</a></p></noscript>
       </div>
     </section>
   </main>
@@ -127,6 +121,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=contact-20261217-2"></script>
 </body>
 </html>
