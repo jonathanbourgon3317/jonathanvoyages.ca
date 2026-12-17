@@ -435,6 +435,96 @@ function syncGoogleIntake(lang) {
   if (link && googleIntakeUrls[lang]) link.href = googleIntakeUrls[lang];
 }
 
+// Stage 3 — Disney destination overview.
+Object.assign(translations.fr, {
+  "home_disney_desc": "Parcs Disney partout dans le monde, croisières, Aulani à Hawaï et circuits Adventures by Disney : découvrez toutes les façons de vivre la magie.",
+  "disney_hub_link": "Explorer toutes les vacances Disney",
+  "disney_back": "Toutes les vacances Disney",
+  "disney_meta_title": "Vacances Disney | Parcs, croisières et voyages Disney | Jonathan Voyages",
+  "disney_meta_description": "Découvrez les parcs Disney dans le monde, Disney Cruise Line, Aulani et Adventures by Disney. Planifiez votre voyage avec Jonathan Voyages, conseiller bilingue en Ontario.",
+  "disney_eyebrow": "Des expériences pour tous les âges",
+  "disney_title": "Un monde de magie à découvrir.",
+  "disney_intro": "Des parcs thématiques aux croisières, des plages d’Hawaï aux circuits guidés : explorons les expériences Disney qui correspondent à votre famille, vos envies et votre budget.",
+  "disney_explore": "Découvrir les expériences",
+  "disney_plan": "Planifier mes vacances Disney",
+  "disney_options_kicker": "Choisissez votre aventure",
+  "disney_options_title": "Toutes les façons de voyager avec Disney",
+  "disney_parks_heading": "Parcs et complexes Disney",
+  "disney_more_heading": "Au-delà des parcs",
+  "disney_learn_parks": "En savoir plus sur les parcs",
+  "disney_learn_cruise": "En savoir plus sur les croisières",
+  "disney_inquire": "Discuter de cette expérience",
+  "disney_combined_title": "Et pourquoi pas un voyage combiné?",
+  "disney_combined_body": "Un séjour à Walt Disney World suivi d’une croisière Disney, ou une visite des parcs intégrée à un voyage plus vaste : je vous aide à choisir un rythme adapté et à coordonner les différentes étapes.",
+  "disney_cta_title": "Créons votre prochain voyage Disney.",
+  "disney_cta_body": "Parlez-moi de vos dates, de vos voyageurs et de votre budget. Je vous aiderai à comparer les possibilités et à vérifier les options de réservation disponibles.",
+  "disney_cta_note": "Le formulaire s’ouvre dans un nouvel onglet.",
+  "disney_cta_email": "Vous préférez me contacter par courriel?",
+  "disney_photo_alt": "Jonathan lors d’un voyage de croisière à Cozumel",
+  "disney_wdw_location": "Orlando, Floride, États-Unis",
+  "disney_wdw_description": "Quatre parcs thématiques, hôtels Disney et expériences pour toute la famille. Planifions la durée du séjour, les billets et le choix de l’hébergement.",
+  "disney_dlr_location": "Anaheim, Californie, États-Unis",
+  "disney_dlr_description": "Deux parcs thématiques à découvrir au cœur de la Californie du Sud. Une escapade Disney à combiner avec d’autres découvertes de la région.",
+  "disney_paris_location": "Marne-la-Vallée, France",
+  "disney_paris_description": "La magie Disney en Europe, à intégrer à un séjour à Paris ou à un itinéraire en France.",
+  "disney_tokyo_location": "Urayasu, Japon",
+  "disney_tokyo_description": "Tokyo Disneyland et Tokyo DisneySea : deux expériences distinctes à découvrir lors d’un voyage au Japon.",
+  "disney_hongkong_location": "Île de Lantau, Hong Kong",
+  "disney_hongkong_description": "Une expérience Disney à intégrer à un séjour à Hong Kong ou à un voyage en Asie.",
+  "disney_shanghai_location": "Shanghai, Chine",
+  "disney_shanghai_description": "Un univers Disney à découvrir lors d’un séjour à Shanghai et d’un voyage en Chine.",
+  "disney_cruise_location": "Croisières maritimes",
+  "disney_cruise_description": "Des spectacles, des activités pour tous les âges et des itinéraires à travers le monde. Comparons les navires, les cabines et les escales.",
+  "disney_aulani_location": "Ko Olina, Oʻahu, Hawaï",
+  "disney_aulani_description": "Un séjour balnéaire qui allie la culture hawaïenne, la détente et les expériences familiales Disney.",
+  "disney_abd_location": "Circuits guidés dans le monde",
+  "disney_abd_description": "Des voyages accompagnés pour découvrir des destinations, des cultures et des expériences en famille ou entre adultes, selon le circuit."
+});
+Object.assign(translations.en, {
+  "home_disney_desc": "Disney parks around the world, cruises, Aulani in Hawaii and Adventures by Disney guided trips: explore every way to experience the magic.",
+  "disney_hub_link": "Explore all Disney vacations",
+  "disney_back": "All Disney vacations",
+  "disney_meta_title": "Disney Vacations | Parks, Cruises & Disney Travel | Jonathan Voyages",
+  "disney_meta_description": "Discover Disney parks worldwide, Disney Cruise Line, Aulani and Adventures by Disney with Jonathan Voyages, a bilingual travel advisor in Ontario.",
+  "disney_eyebrow": "Experiences for every age",
+  "disney_title": "A world of magic to discover.",
+  "disney_intro": "From theme parks and cruises to Hawaiian beaches and guided adventures, explore the Disney experiences that match your family, preferences and budget.",
+  "disney_explore": "Discover the experiences",
+  "disney_plan": "Plan my Disney vacation",
+  "disney_options_kicker": "Choose your adventure",
+  "disney_options_title": "Every way to travel with Disney",
+  "disney_parks_heading": "Disney parks and resorts",
+  "disney_more_heading": "Beyond the parks",
+  "disney_learn_parks": "Learn more about Disney parks",
+  "disney_learn_cruise": "Learn more about Disney cruises",
+  "disney_inquire": "Ask about this experience",
+  "disney_combined_title": "Why not combine experiences?",
+  "disney_combined_body": "A Walt Disney World stay followed by a Disney cruise, or a park visit as part of a larger vacation: I can help you choose the right pace and coordinate the different parts of your trip.",
+  "disney_cta_title": "Let’s create your next Disney vacation.",
+  "disney_cta_body": "Share your dates, travelers and budget. I’ll help you compare the possibilities and check available booking options.",
+  "disney_cta_note": "The form opens in a new tab.",
+  "disney_cta_email": "Prefer to contact me by email?",
+  "disney_photo_alt": "Jonathan on a cruise vacation in Cozumel",
+  "disney_wdw_location": "Orlando, Florida, USA",
+  "disney_wdw_description": "Four theme parks, Disney hotels and experiences for the whole family. Plan your stay length, tickets and accommodations.",
+  "disney_dlr_location": "Anaheim, California, USA",
+  "disney_dlr_description": "Two theme parks in Southern California. A Disney getaway that can be combined with other experiences in the region.",
+  "disney_paris_location": "Marne-la-Vallée, France",
+  "disney_paris_description": "Disney magic in Europe, ideal as part of a Paris stay or a larger trip through France.",
+  "disney_tokyo_location": "Urayasu, Japan",
+  "disney_tokyo_description": "Tokyo Disneyland and Tokyo DisneySea: two distinct experiences to discover during a trip to Japan.",
+  "disney_hongkong_location": "Lantau Island, Hong Kong",
+  "disney_hongkong_description": "A Disney experience to include in a Hong Kong stay or a wider Asian vacation.",
+  "disney_shanghai_location": "Shanghai, China",
+  "disney_shanghai_description": "A Disney destination to discover during a Shanghai stay and a trip through China.",
+  "disney_cruise_location": "Ocean cruises",
+  "disney_cruise_description": "Entertainment, activities for all ages and itineraries around the world. Compare ships, staterooms and ports of call.",
+  "disney_aulani_location": "Ko Olina, Oʻahu, Hawaii",
+  "disney_aulani_description": "A beach resort combining Hawaiian culture, relaxation and Disney family experiences.",
+  "disney_abd_location": "Guided trips around the world",
+  "disney_abd_description": "Guided vacations to discover destinations, cultures and experiences with family or as adults, depending on the trip."
+});
+
 function applyLang(lang) {
   const dict = translations[lang];
   if (!dict) return;
@@ -459,6 +549,11 @@ function applyLang(lang) {
     document.title = dict.home_meta_title;
     const meta = document.querySelector('meta[name="description"]');
     if (meta) meta.setAttribute('content', dict.home_meta_description);
+  }
+  if (document.body.classList.contains('disney-hub-page')) {
+    document.title = dict.disney_meta_title;
+    const meta = document.querySelector('meta[name="description"]');
+    if (meta) meta.setAttribute('content', dict.disney_meta_description);
   }
   syncGoogleIntake(lang);
   try { localStorage.setItem('jv-lang', lang); } catch (_) { /* optional preference */ }
