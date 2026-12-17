@@ -901,3 +901,10 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--brand-print-blu
 .disney-grid-one .disney-description { grid-column:2; grid-row:1 / span 2; margin-bottom:.65rem; }
 .disney-grid-one .home-text-link { grid-column:2; justify-self:start; }
 @media(max-width:580px){.disney-option-grid.disney-grid-two{grid-template-columns:1fr;}.disney-grid-one .disney-option{display:flex;}.disney-category + .disney-category{margin-top:2rem;}}
+
+/* Website logo refresh — owner-supplied artwork, optimized for display. */
+.site-header,.site-footer { background:#011537; }
+.logo .brand-logo { width:176px; height:auto; max-height:88px; object-fit:contain; }
+.footer-brand .brand-logo { width:260px; max-width:100%; height:auto; }
+@media(max-width:900px){.logo .brand-logo{width:144px; max-height:72px;}.site-header .nav-links.open{background:#011537;}}
+@media(max-width:400px){.footer-brand .brand-logo{width:230px;}}

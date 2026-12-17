@@ -42,3 +42,7 @@ Development branch only. Do not deploy before review.
 ## Disney category order refinement
 
 - US Disney Parks (Walt Disney World and Disneyland), Disney Cruise Line, Aulani, Adventures by Disney, and International Parks (Paris, Tokyo, Hong Kong, Shanghai), in that order. Existing descriptions, inquiry links and destination pages are preserved. International Parks is the final destination category, followed by the combined-trip planning note.
+
+## Logo refresh — December 17, 2026
+
+- Replaced the header and footer logos on all seven HTML pages with the owner's supplied navy, gold, white and blue artwork, resized to 400 × 200 WebP for fast website display. Artwork is not redrawn; only resized and compressed. Header and footer backgrounds are matched to the image's navy tone. Previous SVG retained as an archive. Updated stylesheet version to avoid stale cached logo sizing. Live visual testing pending.
