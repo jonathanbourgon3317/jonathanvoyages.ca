@@ -46,3 +46,7 @@ Development branch only. Do not deploy before review.
 ## Logo refresh — December 17, 2026
 
 - Replaced the header and footer logos on all seven HTML pages with the owner's supplied navy, gold, white and blue artwork, resized to 400 × 200 WebP for fast website display. Artwork is not redrawn; only resized and compressed. Header and footer backgrounds are matched to the image's navy tone. Previous SVG retained as an archive. Updated stylesheet version to avoid stale cached logo sizing. Live visual testing pending.
+
+## Official Disney Site Builder pilot
+
+- Owner-supplied https://www.disneytravelcenter.com/ec7bd1ed56/ embed used on a dedicated Walt Disney World page, with the existing site header/footer and bilingual external Google Forms inquiry CTA. The WDW overview card points to this page; Disneyland retains its existing parks page. Disney controls its embedded content and language. Only the exact Disney origin is allowed by the page CSP; no inline scripts or styles are required. External resize listener validates origin, source, payload and height. The direct Disney link remains available if framing fails. Actual Disney content, language, Canadian offers, resize behavior, mobile layout and Disney CTA destination still require live browser verification. No other Disney embeds are configured.

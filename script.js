@@ -529,6 +529,36 @@ Object.assign(translations.en, {
 Object.assign(translations.fr, {disney_parks_heading:"Parcs Disney",disney_cruise_heading:"Croisières Disney",disney_aulani_heading:"Aulani",disney_adventures_heading:"Adventures by Disney",disney_international_heading:"Parcs Disney internationaux"});
 Object.assign(translations.en, {disney_parks_heading:"Disney Parks",disney_cruise_heading:"Disney Cruise Line",disney_aulani_heading:"Aulani",disney_adventures_heading:"Adventures by Disney",disney_international_heading:"International Parks"});
 
+// Official Walt Disney World Site Builder embed page.
+Object.assign(translations.fr, {
+  "wdw_meta_title": "Walt Disney World Resort | Jonathan Voyages",
+  "wdw_meta_description": "Explorez le contenu officiel de Walt Disney World Resort et planifiez vos vacances avec Jonathan Voyages.",
+  "wdw_kicker": "Vacances Disney · Floride",
+  "wdw_intro": "Découvrez Walt Disney World Resort grâce au contenu officiel de Disney. Je vous accompagne dans la planification de votre séjour.",
+  "wdw_embed_title": "Découvrez Walt Disney World Resort",
+  "wdw_official_note": "Contenu officiel fourni et mis à jour par Disney. La langue du contenu dépend des paramètres de Disney Site Builder.",
+  "wdw_open": "Ouvrir le site Disney dans un nouvel onglet",
+  "wdw_frame_label": "Contenu officiel de Walt Disney World Resort",
+  "wdw_cta_title": "Prêt à planifier votre séjour?",
+  "wdw_cta_body": "Je vous aide à comparer les hôtels, les billets et les possibilités de voyage selon vos dates et votre budget.",
+  "wdw_cta": "Planifier mes vacances Disney",
+  "wdw_learn": "Découvrir Walt Disney World"
+});
+Object.assign(translations.en, {
+  "wdw_meta_title": "Walt Disney World Resort | Jonathan Voyages",
+  "wdw_meta_description": "Explore official Walt Disney World Resort content and plan your vacation with Jonathan Voyages.",
+  "wdw_kicker": "Disney vacations · Florida",
+  "wdw_intro": "Discover Walt Disney World Resort through official Disney content. I can help you plan your stay.",
+  "wdw_embed_title": "Explore Walt Disney World Resort",
+  "wdw_official_note": "Official content provided and maintained by Disney. The content language depends on the Disney Site Builder settings.",
+  "wdw_open": "Open the Disney site in a new tab",
+  "wdw_frame_label": "Official Walt Disney World Resort content",
+  "wdw_cta_title": "Ready to plan your stay?",
+  "wdw_cta_body": "I can help compare hotels, tickets and travel options based on your dates and budget.",
+  "wdw_cta": "Plan my Disney vacation",
+  "wdw_learn": "Explore Walt Disney World"
+});
+
 function applyLang(lang) {
   const dict = translations[lang];
   if (!dict) return;
@@ -558,6 +588,13 @@ function applyLang(lang) {
     document.title = dict.disney_meta_title;
     const meta = document.querySelector('meta[name="description"]');
     if (meta) meta.setAttribute('content', dict.disney_meta_description);
+  }
+  if (document.body.classList.contains('disney-embed-page')) {
+    document.title = dict.wdw_meta_title;
+    const meta = document.querySelector('meta[name="description"]');
+    if (meta) meta.setAttribute('content', dict.wdw_meta_description);
+    const frame = document.getElementById('disney-official-frame');
+    if (frame) frame.title = dict.wdw_frame_label;
   }
   syncGoogleIntake(lang);
   try { localStorage.setItem('jv-lang', lang); } catch (_) { /* optional preference */ }

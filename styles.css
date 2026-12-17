@@ -908,3 +908,17 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--brand-print-blu
 .footer-brand .brand-logo { width:260px; max-width:100%; height:auto; }
 @media(max-width:900px){.logo .brand-logo{width:144px; max-height:72px;}.site-header .nav-links.open{background:#011537;}}
 @media(max-width:400px){.footer-brand .brand-logo{width:230px;}}
+
+/* Official Disney Site Builder — dedicated responsive embed. */
+.disney-embed-heading { background:#031C35; color:#F8F5EE; text-align:center; padding:clamp(2rem,4vw,3.2rem) 0; }
+.disney-embed-heading .home-kicker { color:#F3C36A; }
+.disney-embed-heading h1 { color:#F8F5EE; font-size:clamp(2.1rem,4.5vw,3.5rem); line-height:1.15; margin:.4rem 0 1rem; }
+.disney-embed-heading .disney-embed-intro { color:#DFE7EE; line-height:1.75; max-width:65ch; margin:0 auto 1.4rem; }
+.disney-embed-content { background:#fff; padding:1.2rem 0 2rem; }
+.disney-embed-page .disney-embed-container { max-width:1440px; }
+.disney-embed-meta { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:.6rem 1.2rem; margin:0 0 .9rem; }
+.disney-embed-meta p { color:#485B6B; font-size:.78rem; line-height:1.6; flex:1 1 330px; margin:0; }
+.disney-embed-meta a { flex:0 1 auto; font-size:.8rem; }
+#disney-official-frame { display:block; width:100%; max-width:100%; border:0; background:#fff; }
+.disney-embed-heading :focus-visible { outline-color:#F3C36A; }
+@media(max-width:600px){.disney-embed-page .disney-embed-container{padding-inline:0;}.disney-embed-meta{padding-inline:1rem;}}
