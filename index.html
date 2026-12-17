@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; img-src 'self' data: https://thumb.wikimedia.org; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'none'; form-action 'self' mailto:">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; img-src 'self' data: https://thumb.wikimedia.org; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src https://formspree.io; form-action 'self' mailto: https://formspree.io">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
@@ -95,11 +95,39 @@
       </div>
     </section>
     <section id="contact" class="section home-contact">
-      <div class="container home-contact-grid">
-        <div><p class="home-kicker" data-i18n="home_contact_kicker">Le premier pas</p><h2 data-i18n="home_contact_title">Votre prochaine aventure commence ici.</h2><p data-i18n="home_contact_desc">Écrivez-moi pour discuter de vos envies, de vos dates et de votre budget. Je vous aiderai à trouver les options qui correspondent à votre projet.</p></div>
-        <div class="home-contact-panel"><h3 data-i18n="home_contact_direct">Communiquer directement</h3><a class="home-email" href="mailto:jon@jonathanvoyages.ca">jon@jonathanvoyages.ca</a><a href="mailto:jon@jonathanvoyages.ca?subject=Demande%20de%20voyage%20%E2%80%93%20Jonathan%20Voyages" class="btn-primary" data-i18n="home_contact_cta" data-i18n-subject="home_contact_cta_subject">Envoyer une demande de voyage</a><p data-i18n="home_contact_lang">En français ou en anglais.</p></div>
-      </div>
-    </section>
+  <div class="container intake-layout">
+    <div class="intake-intro"><p class="home-kicker" data-i18n="home_contact_kicker">Le premier pas</p><h2 data-i18n="home_contact_title">Votre prochaine aventure commence ici.</h2><p data-i18n="intake_intro">Parlez-moi de votre prochain voyage. Ces quelques renseignements m’aideront à préparer des options adaptées à vos besoins.</p><div class="intake-direct"><h3 data-i18n="home_contact_direct">Communiquer directement</h3><a class="home-email" href="mailto:jon@jonathanvoyages.ca">jon@jonathanvoyages.ca</a><p data-i18n="home_contact_lang">En français ou en anglais.</p></div></div>
+    <form id="travel-intake" class="travel-intake" method="post" action="mailto:jon@jonathanvoyages.ca" hidden>
+  <h3 data-i18n="intake_heading">Demande de voyage</h3>
+  <p class="intake-hint" data-i18n="intake_hint">Les champs marqués d’un astérisque (*) sont obligatoires.</p>
+  <div class="intake-fields">
+    <div class="intake-field"><label for="intake-first_name" data-i18n="intake_first_name">Prénom</label><span aria-hidden="true" class="intake-required"> *</span><input id="intake-first_name" name="first_name" type="text" autocomplete="given-name" maxlength="80" required></div>
+    <div class="intake-field"><label for="intake-last_name" data-i18n="intake_last_name">Nom</label><span aria-hidden="true" class="intake-required"> *</span><input id="intake-last_name" name="last_name" type="text" autocomplete="family-name" maxlength="80" required></div>
+    <div class="intake-field"><label for="intake-email" data-i18n="intake_email">Courriel</label><span aria-hidden="true" class="intake-required"> *</span><input id="intake-email" name="email" type="email" autocomplete="email" maxlength="160" required></div>
+    <div class="intake-field"><label for="intake-phone" data-i18n="intake_phone">Téléphone (facultatif)</label><input id="intake-phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></div>
+    <div class="intake-field"><label for="intake-trip_type" data-i18n="intake_trip_type">Type de voyage</label><span aria-hidden="true" class="intake-required"> *</span><select id="intake-trip_type" name="trip_type" required><option value="" data-i18n="intake_trip_type_opt0">Sélectionner</option><option value="Disney" data-i18n="intake_trip_type_opt1">Vacances Disney</option><option value="River cruise" data-i18n="intake_trip_type_opt2">Croisière fluviale</option><option value="Ocean cruise" data-i18n="intake_trip_type_opt3">Croisière maritime</option><option value="All-inclusive" data-i18n="intake_trip_type_opt4">Séjour tout inclus</option><option value="Other" data-i18n="intake_trip_type_opt5">Autre voyage</option><option value="Undecided" data-i18n="intake_trip_type_opt6">Je ne sais pas encore</option></select></div>
+    <div class="intake-field"><label for="intake-destination" data-i18n="intake_destination">Destination souhaitée</label><input id="intake-destination" name="destination" type="text" maxlength="120"></div>
+    <div class="intake-field"><label for="intake-dates" data-i18n="intake_dates">Dates ou période de voyage</label><input id="intake-dates" name="dates" type="text" maxlength="100"></div>
+    <div class="intake-field"><label for="intake-duration" data-i18n="intake_duration">Durée souhaitée</label><input id="intake-duration" name="duration" type="text" maxlength="80"></div>
+    <div class="intake-field"><label for="intake-adults" data-i18n="intake_adults">Nombre d’adultes</label><span aria-hidden="true" class="intake-required"> *</span><input id="intake-adults" name="adults" type="number" min="1" max="99" value="2" step="1" required></div>
+    <div class="intake-field"><label for="intake-children" data-i18n="intake_children">Nombre d’enfants</label><span aria-hidden="true" class="intake-required"> *</span><input id="intake-children" name="children" type="number" min="0" max="99" value="0" step="1" required></div>
+    <div class="intake-field" id="intake-ages-field" hidden><label for="intake-child_ages" data-i18n="intake_child_ages">Âge des enfants au moment du voyage</label><input id="intake-child_ages" name="child_ages" type="text" maxlength="120" disabled></div>
+    <div class="intake-field"><label for="intake-airport" data-i18n="intake_airport">Aéroport de départ</label><select id="intake-airport" name="airport"><option value="" data-i18n="intake_airport_opt0">Sélectionner</option><option value="Ottawa (YOW)" data-i18n="intake_airport_opt1">Ottawa (YOW)</option><option value="Montreal (YUL)" data-i18n="intake_airport_opt2">Montréal (YUL)</option><option value="Toronto (YYZ)" data-i18n="intake_airport_opt3">Toronto (YYZ)</option><option value="Quebec City (YQB)" data-i18n="intake_airport_opt4">Québec (YQB)</option><option value="Other / flexible" data-i18n="intake_airport_opt5">Autre / flexible</option><option value="Not applicable" data-i18n="intake_airport_opt6">Sans objet</option></select></div>
+    <div class="intake-field"><label for="intake-budget" data-i18n="intake_budget">Budget total (CAD)</label><select id="intake-budget" name="budget"><option value="" data-i18n="intake_budget_opt0">Sélectionner</option><option value="Under 3000" data-i18n="intake_budget_opt1">Moins de 3 000 $</option><option value="3000-4999" data-i18n="intake_budget_opt2">3 000 à 4 999 $</option><option value="5000-7499" data-i18n="intake_budget_opt3">5 000 à 7 499 $</option><option value="7500-9999" data-i18n="intake_budget_opt4">7 500 à 9 999 $</option><option value="10000-14999" data-i18n="intake_budget_opt5">10 000 à 14 999 $</option><option value="15000+" data-i18n="intake_budget_opt6">15 000 $ et plus</option><option value="Flexible / unsure" data-i18n="intake_budget_opt7">Flexible / à déterminer</option></select></div>
+    <div class="intake-field"><label for="intake-language" data-i18n="intake_language">Langue de communication</label><span aria-hidden="true" class="intake-required"> *</span><select id="intake-language" name="language" required><option value="French" data-i18n="intake_language_opt0">Français</option><option value="English" data-i18n="intake_language_opt1">Anglais</option></select></div>
+    <div class="intake-field intake-wide"><label for="intake-details" data-i18n="intake_details">Parlez-moi de votre projet</label><textarea id="intake-details" name="details" rows="4" maxlength="1000"></textarea></div>
+  </div>
+  <p class="intake-privacy" data-i18n="intake_privacy">Ces renseignements servent à répondre à votre demande et à préparer des options de voyage. N’indiquez aucun numéro de passeport, renseignement médical ni donnée de paiement.</p>
+  <label class="intake-consent"><input type="checkbox" name="consent" value="Yes" required><span data-i18n="intake_consent">J’accepte que Jonathan Voyages utilise ces renseignements et me contacte au sujet de ma demande. *</span></label>
+  <div class="intake-honeypot" aria-hidden="true"><label for="intake-gotcha">Leave empty</label><input id="intake-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+  <p class="intake-hint" data-i18n="intake_email_mode">Le bouton prépare un courriel dans votre application de messagerie. Vous devez ensuite l’envoyer.</p>
+  <p class="intake-online-note" data-i18n="intake_online_mode">Les renseignements sont transmis par Formspree, un service externe de traitement des formulaires, pour être acheminés à Jonathan Voyages.</p>
+  <button class="btn-primary intake-submit" type="submit" data-i18n="intake_prepare">Préparer mon courriel</button>
+  <p id="intake-status" class="intake-status" role="status" aria-live="polite" hidden></p>
+</form>
+    <noscript><p>Pour préparer votre demande, activez JavaScript ou écrivez à <a href="mailto:jon@jonathanvoyages.ca">jon@jonathanvoyages.ca</a>. To prepare your inquiry, enable JavaScript or email Jonathan directly.</p></noscript>
+  </div>
+</section>
   </main>
 
   <footer class="site-footer">
@@ -113,5 +141,6 @@
   </footer>
 
   <script src="script.js"></script>
+  <script src="intake.js"></script>
 </body>
 </html>

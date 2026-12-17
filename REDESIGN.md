@@ -20,3 +20,10 @@ Development branch only. Do not deploy before review.
 - Replaced the single Positano hero photograph with the four existing specialty photographs in order: Disney, river cruises, ocean cruises and all-inclusive vacations.
 - Changes automatically every five seconds, with gentle crossfades, bilingual captions and previous/next/pause/play controls. Manual navigation pauses autoplay. Autoplay suspends during hover, keyboard focus and hidden tabs; reduced-motion preference disables initial autoplay and animation.
 - The first local photograph remains visible without JavaScript. Failed or not-yet-loaded images are skipped until available. The three externally hosted specialty photos and their existing credits remain in use; final image localization and browser testing are still pending.
+
+## Intake form — development preview
+
+- Bilingual form with travel preferences, contact details, optional children’s ages, validation, explicit inquiry consent and no sensitive documents or payment information.
+- Default email-draft mode requires the visitor to send their own email; it does not claim a successful delivery. No data is stored in GitHub or localStorage.
+- For direct delivery, owner creates a Formspree form, verifies recipient email, reviews provider terms/privacy and host-agency policy, and supplies the public https://formspree.io/f/... endpoint. Set TRAVEL_INTAKE_ENDPOINT in intake.js. The site then uses HTTPS POST with inline success/error handling. No secrets are required in the repository.
+- Test with dummy data before publication, verify notification receipt and spam filtering, and finalize privacy disclosure/retention policy. The live website is unchanged by this preview.
