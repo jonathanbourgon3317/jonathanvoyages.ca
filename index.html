@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; img-src 'self' data: https://thumb.wikimedia.org; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'none'; frame-src https://docs.google.com; form-action 'self' mailto:">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; img-src 'self' data: https://thumb.wikimedia.org; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'none'; form-action 'self' mailto:">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
@@ -99,21 +99,18 @@
         <div class="google-intake-intro">
           <p class="home-kicker" data-i18n="home_contact_kicker">Le premier pas</p>
           <h2 data-i18n="home_contact_title">Votre prochaine aventure commence ici.</h2>
-          <p data-i18n="google_intake_intro">Remplissez le formulaire ci-dessous pour me faire part de votre projet de voyage. Je vous aiderai à trouver des options adaptées à vos envies et à votre budget.</p>
-          <p class="google-intake-privacy" data-i18n="google_intake_privacy">Les réponses sont transmises à Jonathan Voyages par Google Forms pour traiter votre demande. N’indiquez aucun numéro de passeport ni renseignement médical ou de paiement.</p>
-          <div class="google-intake-direct">
-            <h3 data-i18n="home_contact_direct">Communiquer directement</h3>
-            <a class="home-email" href="mailto:jon@jonathanvoyages.ca">jon@jonathanvoyages.ca</a>
-            <p data-i18n="home_contact_lang">En français ou en anglais.</p>
-          </div>
+          <p data-i18n="google_intake_intro">Parlez-moi de vos envies, de vos dates et de votre budget. Je vous aiderai à trouver les options de voyage qui vous correspondent.</p>
         </div>
-        <div class="google-intake-panel" id="google-intake-panel">
-          <div class="google-intake-top">
-            <h3 data-i18n="google_intake_heading">Demande de voyage</h3>
-            <a class="google-intake-external" id="google-intake-external" href="https://docs.google.com/forms/d/e/1FAIpQLSc6xiGgIQ2qWX1D53DlDAkrYP3_UyTGbsy-KN70VGD1_HMLWQ/viewform" target="_blank" rel="noopener noreferrer" data-i18n="google_intake_open">Ouvrir le formulaire dans un nouvel onglet</a>
+        <div class="google-intake-panel">
+          <h3 data-i18n="google_intake_heading">Planifions votre voyage</h3>
+          <p class="google-intake-description" data-i18n="google_intake_description">Remplissez une demande de voyage pour commencer votre projet.</p>
+          <a class="btn-primary google-intake-external" id="google-intake-external" href="https://docs.google.com/forms/d/e/1FAIpQLSc6xiGgIQ2qWX1D53DlDAkrYP3_UyTGbsy-KN70VGD1_HMLWQ/viewform" target="_blank" rel="noopener noreferrer" data-i18n="google_intake_open">Remplir une demande de voyage</a>
+          <p class="google-intake-note" data-i18n="google_intake_note">Le formulaire Google s’ouvre dans un nouvel onglet.</p>
+          <div class="google-intake-direct">
+            <p data-i18n="google_intake_email">Vous préférez m’écrire directement?</p>
+            <a class="google-intake-email" href="mailto:jon@jonathanvoyages.ca">jon@jonathanvoyages.ca</a>
           </div>
-          <iframe id="google-intake-frame" src="https://docs.google.com/forms/d/e/1FAIpQLSc6xiGgIQ2qWX1D53DlDAkrYP3_UyTGbsy-KN70VGD1_HMLWQ/viewform?embedded=true&amp;hl=fr" title="Demande de voyage — Jonathan Voyages" data-i18n-title="google_intake_title" loading="lazy" referrerpolicy="no-referrer" width="640" height="1800"></iframe>
-          <p class="google-intake-fallback" data-i18n="google_intake_fallback">Le formulaire ne s’affiche pas? Utilisez le lien ci-dessus ou écrivez-moi directement.</p>
+          <p class="google-intake-privacy" data-i18n="google_intake_privacy">Les réponses sont transmises à Jonathan Voyages par Google Forms pour traiter votre demande. N’indiquez aucun numéro de passeport ni renseignement médical ou de paiement.</p>
           <noscript><p><a href="https://docs.google.com/forms/d/e/1FAIpQLSeCgs0q4ukHmlFngOZWR1X8LPRsmFpBlQT0D_Qrv1GuYt5I5Q/viewform" target="_blank" rel="noopener noreferrer">English travel inquiry form</a></p></noscript>
         </div>
       </div>

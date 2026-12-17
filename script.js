@@ -417,30 +417,26 @@ const googleIntakeUrls = {
   "en": "https://docs.google.com/forms/d/e/1FAIpQLSeCgs0q4ukHmlFngOZWR1X8LPRsmFpBlQT0D_Qrv1GuYt5I5Q/viewform"
 };
 Object.assign(translations.fr, {
-  "google_intake_intro": "Remplissez le formulaire ci-dessous pour me faire part de votre projet de voyage. Je vous aiderai à trouver des options adaptées à vos envies et à votre budget.",
-  "google_intake_privacy": "Les réponses sont transmises à Jonathan Voyages par Google Forms pour traiter votre demande. N’indiquez aucun numéro de passeport ni renseignement médical ou de paiement.",
-  "google_intake_heading": "Demande de voyage",
-  "google_intake_open": "Ouvrir le formulaire dans un nouvel onglet",
-  "google_intake_title": "Demande de voyage — Jonathan Voyages",
-  "google_intake_fallback": "Le formulaire ne s’affiche pas? Utilisez le lien ci-dessus ou écrivez-moi directement."
+  "google_intake_intro": "Parlez-moi de vos envies, de vos dates et de votre budget. Je vous aiderai à trouver les options de voyage qui vous correspondent.",
+  "google_intake_heading": "Planifions votre voyage",
+  "google_intake_description": "Remplissez une demande de voyage pour commencer votre projet.",
+  "google_intake_open": "Remplir une demande de voyage",
+  "google_intake_note": "Le formulaire Google s’ouvre dans un nouvel onglet.",
+  "google_intake_email": "Vous préférez m’écrire directement?",
+  "google_intake_privacy": "Les réponses sont transmises à Jonathan Voyages par Google Forms pour traiter votre demande. N’indiquez aucun numéro de passeport ni renseignement médical ou de paiement."
 });
 Object.assign(translations.en, {
-  "google_intake_intro": "Complete the form below to share your travel plans. I’ll help you find options that fit your preferences and budget.",
-  "google_intake_privacy": "Your responses are sent to Jonathan Voyages through Google Forms to process your inquiry. Please do not include passport numbers, medical information or payment details.",
-  "google_intake_heading": "Travel inquiry",
-  "google_intake_open": "Open the form in a new tab",
-  "google_intake_title": "Travel inquiry — Jonathan Voyages",
-  "google_intake_fallback": "Form not displaying? Use the link above or email me directly."
+  "google_intake_intro": "Share your ideas, travel dates and budget. I’ll help you find the travel options that suit you.",
+  "google_intake_heading": "Let’s plan your vacation",
+  "google_intake_description": "Complete a travel inquiry to get your plans started.",
+  "google_intake_open": "Start my travel inquiry",
+  "google_intake_note": "The Google Form opens in a new tab.",
+  "google_intake_email": "Prefer to email me directly?",
+  "google_intake_privacy": "Your responses are sent to Jonathan Voyages through Google Forms to process your inquiry. Please do not include passport numbers, medical information or payment details."
 });
 function syncGoogleIntake(lang) {
-  const frame = document.getElementById('google-intake-frame');
   const link = document.getElementById('google-intake-external');
-  if (!frame || !link || !googleIntakeUrls[lang]) return;
-  const url = googleIntakeUrls[lang];
-  const embed = url + '?embedded=true&hl=' + lang;
-  if (frame.getAttribute('src') !== embed) frame.setAttribute('src', embed);
-  frame.title = translations[lang].google_intake_title;
-  link.href = url;
+  if (link && googleIntakeUrls[lang]) link.href = googleIntakeUrls[lang];
 }
 
 function applyLang(lang) {

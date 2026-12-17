@@ -841,20 +841,18 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--brand-print-blu
   .hero-slide, .hero-slide.is-active { transition: none; }
 }
 
-/* Google Forms intake — same brand, responsive embed and direct-link fallback. */
-.google-intake-layout { display:grid; grid-template-columns:minmax(0,.72fr) minmax(0,1.5fr); align-items:start; gap:clamp(1.5rem,4vw,3.5rem); }
-.google-intake-intro { padding-top:.8rem; }
-.google-intake-intro .google-intake-privacy { font-size:.85rem; color:#C5D1DC; margin-top:1.1rem; }
-.google-intake-direct { margin-top:2rem; }
-.google-intake-direct h3 { color:var(--brand-ivory); font-size:1.25rem; margin-bottom:.65rem; }
-.google-intake-direct p { font-size:.85rem; margin-top:.5rem; }
-.google-intake-panel { min-width:0; background:var(--brand-ivory); color:var(--brand-navy); border-radius:8px; overflow:hidden; }
-.google-intake-top { padding:1.1rem 1.25rem; border-bottom:1px solid #D4CDC0; }
-.google-intake-top h3 { color:var(--brand-navy); margin-bottom:.45rem; font-size:1.5rem; }
-.google-intake-external { display:inline-block; font-size:.85rem; color:#185B80; font-weight:650; text-decoration:underline; text-underline-offset:.2em; }
-.google-intake-panel iframe { display:block; width:100%; height:1800px; border:0; background:#fff; }
-.google-intake-panel .google-intake-fallback { padding:.8rem 1.25rem; font-size:.8rem; color:var(--brand-navy); }
-.google-intake-panel noscript { display:block; padding:.8rem 1.25rem; }
+/* Compact Google Forms inquiry card — opens a separate tab. */
+.google-intake-layout { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); align-items:center; gap:clamp(1.5rem,5vw,4rem); }
+.google-intake-intro { max-width:36rem; }
+.google-intake-panel { min-width:0; background:var(--brand-ivory); color:var(--brand-navy); border-radius:8px; padding:clamp(1.3rem,3vw,2.2rem); border-top:3px solid var(--brand-gold,#F3C36A); }
+.google-intake-panel h3 { color:var(--brand-navy); margin-bottom:.6rem; font-size:clamp(1.4rem,3vw,1.8rem); }
+.google-intake-panel p { color:var(--brand-navy); }
+.google-intake-panel .google-intake-description { margin-bottom:1.15rem; font-size:.95rem; line-height:1.6; }
+.google-intake-panel .google-intake-external { display:flex; align-items:center; justify-content:center; text-align:center; width:100%; min-height:48px; white-space:normal; }
+.google-intake-panel .google-intake-note { text-align:center; font-size:.78rem; margin-top:.55rem; color:#485B6B; }
+.google-intake-direct { border-top:1px solid #D4CDC0; margin-top:1.2rem; padding-top:1rem; }
+.google-intake-direct p { font-size:.85rem; margin-bottom:.3rem; }
+.google-intake-email { color:#185B80; font-weight:650; overflow-wrap:anywhere; text-decoration:underline; text-underline-offset:.2em; }
+.google-intake-panel .google-intake-privacy { font-size:.72rem; color:#485B6B; line-height:1.5; margin-top:1rem; }
 .google-intake-panel :focus-visible { outline:3px solid #287BA2; outline-offset:2px; }
-@media(max-width:900px){.google-intake-layout{grid-template-columns:1fr;}.google-intake-panel iframe{height:1700px;}}
-@media(max-width:520px){.google-intake-panel iframe{height:1500px;}.google-intake-top{padding:1rem;}}
+@media(max-width:900px){.google-intake-layout{grid-template-columns:1fr;}.google-intake-intro{max-width:none;}}

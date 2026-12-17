@@ -26,3 +26,7 @@ Development branch only. Do not deploy before review.
 - Replaces the temporary direct-email contact panel with the owner's two Google Forms responder links. One iframe follows the website language preference, with a direct-form link and email fallback.
 - French is the static default. Switching languages replaces the embedded form; unfinished responses may be lost when switching. Google handles actual submissions and its own validation. No responses or spreadsheet/edit links are stored in GitHub.
 - Content security policy permits framing docs.google.com only. The form links were corrected using the owner's exact copied responder URLs; anonymous access and email notification delivery have not been verified. Test both forms using dummy data and check private response sheets and notifications before publishing. Keep response-summary sharing disabled and spreadsheets private.
+
+## Contact section refinement
+
+- Replaces the embedded Google Forms iframe with a compact branded inquiry card, opening the appropriate public responder URL in a new tab using the website language preference. Direct email remains available. Removes the now-unneeded Google iframe permission from the page's content security policy. No Google Forms or response-sheet settings are changed. Verify both language links on desktop and mobile after deployment.
