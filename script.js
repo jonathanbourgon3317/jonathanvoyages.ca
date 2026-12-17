@@ -261,7 +261,14 @@ function applyLang(lang) {
     }
   });
 
-  localStorage.setItem('jv-lang', lang);
+  try { localStorage.setItem('jv-lang', lang); } catch (_) { /* optional preference */ }
+  const menuButton = document.getElementById('hamburger');
+  if (menuButton) updateMenuLabel(menuButton, lang);
+}
+
+function updateMenuLabel(button, lang) {
+  const open = button.getAttribute('aria-expanded') === 'true';
+  button.setAttribute('aria-label', lang === 'fr' ? (open ? 'Fermer le menu' : 'Ouvrir le menu') : (open ? 'Close menu' : 'Open menu'));
 }
 
 const toggleBtn = document.getElementById('lang-toggle');
@@ -281,6 +288,7 @@ if (hamburger && navLinks) {
     const open = navLinks.classList.toggle('open');
     hamburger.classList.toggle('open', open);
     hamburger.setAttribute('aria-expanded', String(open));
+    updateMenuLabel(hamburger, document.documentElement.lang);
   });
 
   navLinks.querySelectorAll('a').forEach(link => {
@@ -288,11 +296,24 @@ if (hamburger && navLinks) {
       navLinks.classList.remove('open');
       hamburger.classList.remove('open');
       hamburger.setAttribute('aria-expanded', 'false');
+      updateMenuLabel(hamburger, document.documentElement.lang);
     });
   });
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  const saved = localStorage.getItem('jv-lang') || 'fr';
+  let saved = 'fr';
+  try { saved = localStorage.getItem('jv-lang') || 'fr'; } catch (_) { /* use default */ }
   applyLang(saved);
+});
+
+// Allow keyboard users to close the mobile navigation.
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && hamburger && navLinks && navLinks.classList.contains('open')) {
+    navLinks.classList.remove('open');
+    hamburger.classList.remove('open');
+    hamburger.setAttribute('aria-expanded', 'false');
+    updateMenuLabel(hamburger, document.documentElement.lang);
+    hamburger.focus();
+  }
 });

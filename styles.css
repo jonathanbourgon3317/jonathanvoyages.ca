@@ -1,14 +1,14 @@
 :root {
-  --blue: #003087;
-  --blue-mid: #1565c0;
-  --blue-dark: #00154a;
-  --gold: #c8a951;
-  --gold-light: #edd98a;
-  --white: #ffffff;
-  --off-white: #f4f7fb;
-  --dark: #111827;
-  --text: #374151;
-  --text-light: #6b7280;
+  --blue: #031C35;
+  --blue-mid: #287BA2;
+  --blue-dark: #031C35;
+  --gold: #F3C36A;
+  --gold-light: #F8DDA6;
+  --white: #FFFFFF;
+  --off-white: #F8F5EE;
+  --dark: #031C35;
+  --text: #292D32;
+  --text-light: #526779;
   --radius: 12px;
   --shadow: 0 4px 24px rgba(0, 0, 0, 0.1);
 }
@@ -24,7 +24,7 @@ html {
 }
 
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   color: var(--text);
   background: var(--white);
   line-height: 1.6;
@@ -179,9 +179,9 @@ h1, h2, h3 {
   inset: 0;
   background: linear-gradient(
     155deg,
-    rgba(0, 21, 74, 0.88) 0%,
-    rgba(0, 48, 135, 0.72) 60%,
-    rgba(0, 21, 74, 0.82) 100%
+    rgba(3, 28, 53, 0.88) 0%,
+    rgba(3, 28, 53, 0.72) 60%,
+    rgba(3, 28, 53, 0.82) 100%
   );
 }
 
@@ -233,7 +233,7 @@ h1, h2, h3 {
 .btn-primary:hover {
   background: var(--gold-light);
   transform: translateY(-2px);
-  box-shadow: 0 8px 28px rgba(200, 169, 81, 0.4);
+  box-shadow: 0 8px 28px rgba(243, 195, 106, 0.4);
 }
 
 .about-section {
@@ -368,7 +368,7 @@ h1, h2, h3 {
   font-size: 1.05rem;
   color: var(--blue);
   margin-bottom: 0.65rem;
-  font-family: 'Inter', sans-serif;
+  font-family: 'Montserrat', sans-serif;
   font-weight: 600;
 }
 
@@ -479,23 +479,23 @@ h1, h2, h3 {
 }
 
 .page-disneyparks .landing-hero {
-  background: linear-gradient(145deg, #002870 0%, #1565c0 58%, #003087 100%);
+  background: linear-gradient(145deg, #031C35 0%, #12445F 100%);
 }
 
 .page-disneycruises .landing-hero {
-  background: linear-gradient(145deg, #0a3a4e 0%, #0d7a9c 58%, #0a4a5e 100%);
+  background: linear-gradient(145deg, #031C35 0%, #12445F 100%);
 }
 
 .page-clubmed .landing-hero {
-  background: linear-gradient(145deg, #1d3557 0%, #457b9d 60%, #5f0f40 100%);
+  background: linear-gradient(145deg, #031C35 0%, #12445F 100%);
 }
 
 .page-sandals .landing-hero {
-  background: linear-gradient(145deg, #1f6f78 0%, #4ca1a3 60%, #205375 100%);
+  background: linear-gradient(145deg, #031C35 0%, #12445F 100%);
 }
 
 .page-premium .landing-hero {
-  background: linear-gradient(145deg, #2f2a4a 0%, #5d4e8c 58%, #8a6fbf 100%);
+  background: linear-gradient(145deg, #031C35 0%, #12445F 100%);
 }
 
 .landing-content {
@@ -556,7 +556,7 @@ h1, h2, h3 {
 }
 
 .site-footer {
-  background: #000d1f;
+  background: #031C35;
   color: rgba(255, 255, 255, 0.5);
   text-align: center;
   padding: 3.5rem 1.5rem;
@@ -663,4 +663,42 @@ h1, h2, h3 {
   .dest-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* Jonathan Voyages — stage 1 shared brand foundation */
+:root {
+  --brand-navy: #031C35;
+  --brand-gold: #F3C36A;
+  --brand-ivory: #F8F5EE;
+  --brand-ocean: #69B3D8;
+  --brand-print-gold: #94651F;
+  --brand-print-blue: #287BA2;
+  --header-height: 96px;
+}
+html { scroll-padding-top: calc(var(--header-height) + 1rem); }
+.site-header { background: var(--brand-navy); }
+.nav-inner { height: var(--header-height); gap: 1.25rem; }
+.logo { display: flex; align-items: center; flex-shrink: 0; }
+.logo .brand-logo { width: 152px; height: auto; max-height: 84px; object-fit: contain; }
+.nav-links { gap: clamp(.75rem, 2vw, 1.5rem); }
+.nav-links a { color: var(--brand-ivory); }
+.nav-links .nav-contact { color: var(--brand-gold); }
+.site-footer { background: var(--brand-navy); color: var(--brand-ivory); }
+.footer-brand { display: inline-block; margin-bottom: 1rem; }
+.footer-brand .brand-logo { width: 220px; height: auto; }
+.footer-contact { margin-bottom: 1rem; }
+.footer-contact a { color: var(--brand-gold); }
+.footer-copy, .footer-indie, .contact-affil { color: #C5D1DC; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--brand-print-blue); outline-offset: 4px; }
+.site-header :focus-visible, .site-footer :focus-visible, .contact-section :focus-visible { outline-color: var(--brand-gold); }
+@media (max-width: 900px) {
+  :root { --header-height: 78px; }
+  .logo .brand-logo { width: 124px; max-height: 68px; }
+  .hamburger { display: flex; }
+  .nav-links { display: none; position: absolute; top: var(--header-height); left: 0; right: 0; flex-direction: column; background: var(--brand-navy); padding: 1.25rem 1.5rem 2rem; gap: 1.1rem; align-items: flex-start; border-top: 1px solid rgba(255,255,255,.15); }
+  .nav-links.open { display: flex; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
