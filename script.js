@@ -413,8 +413,8 @@ Object.assign(translations.en, {hero_carousel_label:"Our specialties in pictures
 
 // Bilingual Google Forms integration. Public responder links only.
 const googleIntakeUrls = {
-  "fr": "https://docs.google.com/forms/d/e/1FAIpQLSc6xiGgIQ2qWX1D53D1DAkrYP3_UyTGbsy-KN70VGD1_HMLWQ/viewform",
-  "en": "https://docs.google.com/forms/d/e/1FAIpQLSeCgs0q4ukHm1Fng0ZWR1X8LPRsmFpB1QT0D_Qrv1GuYt5I5Q/viewform"
+  "fr": "https://docs.google.com/forms/d/e/1FAIpQLSc6xiGgIQ2qWX1D53DlDAkrYP3_UyTGbsy-KN70VGD1_HMLWQ/viewform",
+  "en": "https://docs.google.com/forms/d/e/1FAIpQLSeCgs0q4ukHmlFngOZWR1X8LPRsmFpBlQT0D_Qrv1GuYt5I5Q/viewform"
 };
 Object.assign(translations.fr, {
   "google_intake_intro": "Remplissez le formulaire ci-dessous pour me faire part de votre projet de voyage. Je vous aiderai à trouver des options adaptées à vos envies et à votre budget.",
