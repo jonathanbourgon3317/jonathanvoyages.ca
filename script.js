@@ -536,7 +536,7 @@ Object.assign(translations.fr, {
   "wdw_kicker": "Vacances Disney · Floride",
   "wdw_intro": "Découvrez Walt Disney World Resort grâce au contenu officiel de Disney. Je vous accompagne dans la planification de votre séjour.",
   "wdw_embed_title": "Découvrez Walt Disney World Resort",
-  "wdw_official_note": "Contenu officiel fourni et mis à jour par Disney. La langue du contenu dépend des paramètres de Disney Site Builder.",
+  "wdw_official_note": "Contenu officiel fourni et mis à jour par Disney.",
   "wdw_open": "Ouvrir le site Disney dans un nouvel onglet",
   "wdw_frame_label": "Contenu officiel de Walt Disney World Resort",
   "wdw_cta_title": "Prêt à planifier votre séjour?",
@@ -550,7 +550,7 @@ Object.assign(translations.en, {
   "wdw_kicker": "Disney vacations · Florida",
   "wdw_intro": "Discover Walt Disney World Resort through official Disney content. I can help you plan your stay.",
   "wdw_embed_title": "Explore Walt Disney World Resort",
-  "wdw_official_note": "Official content provided and maintained by Disney. The content language depends on the Disney Site Builder settings.",
+  "wdw_official_note": "Official content provided and maintained by Disney.",
   "wdw_open": "Open the Disney site in a new tab",
   "wdw_frame_label": "Official Walt Disney World Resort content",
   "wdw_cta_title": "Ready to plan your stay?",
@@ -558,6 +558,22 @@ Object.assign(translations.en, {
   "wdw_cta": "Plan my Disney vacation",
   "wdw_learn": "Explore Walt Disney World"
 });
+
+// Keep the official Disney content and external fallback in the website language.
+function syncDisneyEmbed(lang) {
+  const frame = document.getElementById('disney-official-frame');
+  if (!frame) return;
+  const url = lang === 'en' ? frame.dataset.disneyEn : frame.dataset.disneyFr;
+  if (!url) return;
+  const link = document.getElementById('disney-official-link');
+  if (link) link.href = url;
+  if (frame.getAttribute('src') === url) return;
+  // Replace the browsing context so late resize messages from the old embed are ignored.
+  const next = frame.cloneNode(false);
+  next.setAttribute('height', '850');
+  next.setAttribute('src', url);
+  frame.replaceWith(next);
+}
 
 function applyLang(lang) {
   const dict = translations[lang];
@@ -596,6 +612,7 @@ function applyLang(lang) {
     const frame = document.getElementById('disney-official-frame');
     if (frame) frame.title = dict.wdw_frame_label;
   }
+  syncDisneyEmbed(lang);
   syncGoogleIntake(lang);
   try { localStorage.setItem('jv-lang', lang); } catch (_) { /* optional preference */ }
   const menuButton = document.getElementById('hamburger');
