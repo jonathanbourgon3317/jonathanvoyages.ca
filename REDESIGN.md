@@ -38,3 +38,7 @@ Development branch only. Do not deploy before review.
 ## Stage 3 — Disney overview
 
 - The homepage Disney specialty now links to a single bilingual overview, covering all six Disney park resorts, Disney Cruise Line, Aulani and Adventures by Disney. Existing parks and cruise landing pages remain accessible and link back to the overview. The overview uses the existing personal cruise photo and typography-led cards; additional supplier imagery, individual destination pages and booking-channel availability checks are deferred. Unbuilt destinations use the travel inquiry CTA. No change to Google Forms or other homepage category content. Browser visual testing and regulatory review remain pending.
+
+## Disney category order refinement
+
+- US Disney Parks (Walt Disney World and Disneyland), Disney Cruise Line, Aulani, Adventures by Disney, and International Parks (Paris, Tokyo, Hong Kong, Shanghai), in that order. Existing descriptions, inquiry links and destination pages are preserved. International Parks is the final destination category, followed by the combined-trip planning note.

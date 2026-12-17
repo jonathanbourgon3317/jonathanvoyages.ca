@@ -525,6 +525,10 @@ Object.assign(translations.en, {
   "disney_abd_description": "Guided vacations to discover destinations, cultures and experiences with family or as adults, depending on the trip."
 });
 
+// Disney categories — US parks first; international parks last.
+Object.assign(translations.fr, {disney_parks_heading:"Parcs Disney",disney_cruise_heading:"Croisières Disney",disney_aulani_heading:"Aulani",disney_adventures_heading:"Adventures by Disney",disney_international_heading:"Parcs Disney internationaux"});
+Object.assign(translations.en, {disney_parks_heading:"Disney Parks",disney_cruise_heading:"Disney Cruise Line",disney_aulani_heading:"Aulani",disney_adventures_heading:"Adventures by Disney",disney_international_heading:"International Parks"});
+
 function applyLang(lang) {
   const dict = translations[lang];
   if (!dict) return;
