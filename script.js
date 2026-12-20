@@ -705,7 +705,7 @@ function initHeroCarousel() {
     window.clearTimeout(timer);
     timer = null;
     if (playing && !hovering && !focused && !document.hidden && ready.size > 1) {
-      timer = window.setTimeout(() => { advance(1, false); schedule(); }, 5000);
+      timer = window.setTimeout(() => { advance(1, false); schedule(); }, 10000);
     }
   }
 
@@ -759,13 +759,26 @@ function initHeroCarousel() {
   next.addEventListener('click', () => manual(1));
   toggle.addEventListener('click', () => {
     playing = !playing;
+    if (playing) { focused = false; hovering = false; }
     updateControls();
     schedule();
   });
-  root.addEventListener('pointerenter', event => {
+  // Only pause on control hover now that the image fills the whole hero.
+  let touchStart;
+  root.addEventListener('touchstart', event => {
+    touchStart = event.touches.length === 1 ? event.touches[0] : null;
+  }, { passive: true });
+  root.addEventListener('touchend', event => {
+    if (!touchStart) return;
+    const dx = event.changedTouches[0].clientX - touchStart.clientX;
+    const dy = event.changedTouches[0].clientY - touchStart.clientY;
+    if (Math.abs(dx) > Math.max(55, 2 * Math.abs(dy))) manual(dx < 0 ? 1 : -1);
+    touchStart = null;
+  }, { passive: true });
+  controls.addEventListener('pointerenter', event => {
     if (event.pointerType !== 'touch') { hovering = true; schedule(); }
   });
-  root.addEventListener('pointerleave', () => { hovering = false; schedule(); });
+  controls.addEventListener('pointerleave', () => { hovering = false; schedule(); });
   root.addEventListener('focusin', () => { focused = true; schedule(); });
   root.addEventListener('focusout', event => {
     if (!root.contains(event.relatedTarget)) { focused = false; schedule(); }

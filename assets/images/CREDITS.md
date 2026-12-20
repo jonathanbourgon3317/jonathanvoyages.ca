@@ -8,12 +8,18 @@
 | jonathan-cruise-hero.jpg | Personal cruise photograph in Cozumel | Jonathan Bourgon, personal photo |
 | jonathan-voyages-logo.svg | Approved brand mark, vector trace | Jonathan Voyages brand kit (AI-assisted design) |
 
-## Stage 2 development preview — illustrative external images
+## Homepage photography
 
-The external images are displayed using Wikimedia thumbnail URLs, with attribution and license links in the homepage footer. They are not supplier endorsements. Display uses CSS cropping, not a change to the original file. Review and localize images before publication.
+The following photos are stored locally, converted to WebP, resized for the web and cropped at display time. The homepage footer includes the original sources and applicable credits.
 
-| Image | Author | License |
+| File | Photographer and original | License |
 |---|---|---|
-| [Avalon Waterways Rhine River Cruise Ship Rudesheim](https://commons.wikimedia.org/wiki/File:Avalon_Waterways_Rhine_River_Cruise_Ship_Rudesheim_(23822953478).jpg) | Gary Bembridge | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
-| [Seabourn Ovation surrounded by palm trees](https://commons.wikimedia.org/wiki/File:Seabourn_Ovation_surrounded_by_palm_trees.jpg) | Mosbatho | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| [Scenic view of a resort pool area overlooking a beach and mountains](https://commons.wikimedia.org/wiki/File:Scenic_view_of_a_resort_pool_area_overlooking_a_beach_and_mountains.jpg) | Nenad Stojković (Shixart1985) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| positano.webp | [Rafael Hoyos Weht](https://unsplash.com/photos/a-city-on-the-water-BPSfX3jIsKk) | [Unsplash](https://unsplash.com/license) |
+| dhigurah.webp | [Hoodh Ahmed](https://unsplash.com/photos/an-aerial-view-of-a-tropical-beach-and-lagoon-Kmf8MZkk9GQ) | [Unsplash](https://unsplash.com/license) |
+| lagoon.webp | [Hoodh Ahmed](https://unsplash.com/photos/aerial-photography-of-body-of-water-uiMfrsQfYrw) | [Unsplash](https://unsplash.com/license) |
+| alghero.webp | [Domenico Adornato](https://unsplash.com/photos/large-cruise-ship-sailing-on-a-calm-blue-ocean-wzRt-UwRRLU) | [Unsplash](https://unsplash.com/license) |
+| fireworks.webp | [Heng Chiu](https://unsplash.com/photos/golden-and-blue-fireworks-explode-brightly-in-the-night-sky-eyiL80ffrck) | [Unsplash](https://unsplash.com/license) |
+| ship.webp | [Chris Jones](https://unsplash.com/photos/a-large-cruise-ship-in-the-middle-of-the-ocean-p6QiKVM23B0) | [Unsplash](https://unsplash.com/license) |
+| budapest.webp | [Moyan Brenn](https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_from_across_the_Danube_from_Gell%C3%A9rt_Hill._Budapest_sunset_(8130437015).jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| danube.webp | [Stefan Oberreuter](https://commons.wikimedia.org/wiki/File:Budapest_Hungarian_Parliament_Palace.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+

@@ -3,103 +3,149 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; img-src 'self' data: https://thumb.wikimedia.org; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'none'; form-action 'self' mailto:">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'none'; form-action 'self' mailto:">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
   <title>Jonathan Voyages | Conseiller en voyages bilingue en Ontario</title>
   <meta name="description" content="Planifiez votre prochain voyage avec Jonathan Bourgon : vacances Disney, croisières fluviales et maritimes, séjours tout inclus et voyages sur mesure. Service en français et en anglais dans l’Est ontarien.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=logo-20261217-1">
+  <link rel="preload" href="assets/fonts/playfair-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/playfair-display-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="home.css?v=1">
 </head>
 <body class="home-page">
   <a href="#main-content" class="skip-link" data-i18n="home_skip">Aller au contenu principal</a>
-  <header class="site-header">
-    <nav class="nav-inner" aria-label="Navigation principale" data-i18n-aria="home_nav_label">
-      <a href="index.html" class="logo"><img class="brand-logo" src="assets/images/jonathan-voyages-logo-2026.webp" alt="Jonathan Voyages" width="400" height="200"></a>
-      <button class="hamburger" id="hamburger" type="button" aria-label="Ouvrir le menu" aria-controls="nav-links" aria-expanded="false"><span></span><span></span><span></span></button>
-      <ul class="nav-links" id="nav-links">
-        <li><a href="index.html" data-i18n="nav_home">Accueil</a></li>
-        <li><a href="index.html#destinations" data-i18n="nav_destinations">Spécialités</a></li>
-        <li><a href="index.html#about" data-i18n="nav_about">À propos</a></li>
-        <li><a href="index.html#why" data-i18n="nav_why">Pourquoi me choisir</a></li>
-        <li><a href="index.html#contact" class="nav-contact" data-i18n="nav_contact">Contact</a></li>
-        <li><button class="lang-toggle" id="lang-toggle" type="button" data-i18n="lang_toggle">EN</button></li>
+  <header>
+    <nav class="wrap" aria-label="Navigation principale" data-i18n-aria="home_nav_label">
+      <a href="#hero" class="logo"><img class="brand-logo" src="assets/images/jonathan-voyages-logo-2026.webp" alt="Jonathan Voyages" width="400" height="200"></a>
+      <button id="hamburger" type="button" aria-label="Ouvrir le menu" aria-controls="nav-links" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul id="nav-links">
+        <li><a href="#hero" aria-current="location"><span data-i18n="nav_home">Accueil</span></a></li>
+        <li><a href="#destinations"><span data-i18n="nav_destinations">Spécialités</span></a></li>
+        <li><a href="#about"><span data-i18n="nav_about">À propos</span></a></li>
+        <li><a href="#why"><span data-i18n="nav_why">Pourquoi me choisir</span></a></li>
       </ul>
+      <button type="button" id="lang-toggle"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span data-i18n="lang_toggle">EN</span></button>
+      <a href="#contact" class="contact-link"><span data-i18n="nav_contact">Contact</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
     </nav>
   </header>
 
-
   <main id="main-content">
-    <section id="hero" class="home-hero" aria-labelledby="home-title">
-      <div class="container home-hero-grid">
-        <div class="home-hero-copy">
-          <p class="home-kicker" data-i18n="home_eyebrow">Votre conseiller en voyages • Est ontarien</p>
-          <h1 id="home-title" data-i18n="home_title">Un monde de possibilités.</h1>
-          <p class="home-hero-intro" data-i18n="home_intro">Des vacances en famille aux escapades d’exception, je vous aide à découvrir le monde à votre façon. Des conseils personnalisés, en français ou en anglais, pour chaque étape de votre voyage.</p>
-          <div class="home-actions"><a href="#contact" class="btn-primary" data-i18n="home_cta">Planifier mon voyage</a><a href="#destinations" class="home-outline" data-i18n="home_explore">Explorer les spécialités</a></div>
-          <p class="home-hero-trust" data-i18n="home_hero_trust">L’Orignal, Ontario · Affilié à Nexion Canada</p>
+    <section id="hero" class="home-hero-carousel" aria-labelledby="home-title">
+      <div class="scenes" role="group" data-i18n-aria="hero_carousel_label" aria-label="Destinations en images">
+        <figure class="hero-slide is-active" aria-hidden="false">
+          <img src="assets/images/positano.webp" alt="" decoding="async" fetchpriority="high">
+          <figcaption><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg><span data-i18n="home_hero_caption">Positano, Italie</span></figcaption>
+        </figure>
+        <figure class="hero-slide" aria-hidden="true">
+          <img src="assets/images/dhigurah.webp" alt="" fetchpriority="low">
+          <figcaption><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg><span data-i18n="voyage_dhigurah">Dhigurah, Maldives</span></figcaption>
+        </figure>
+        <figure class="hero-slide" aria-hidden="true">
+          <img src="assets/images/budapest.webp" alt="" fetchpriority="low">
+          <figcaption><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg><span data-i18n="voyage_budapest">Budapest, Hongrie</span></figcaption>
+        </figure>
+        <figure class="hero-slide" aria-hidden="true">
+          <img src="assets/images/alghero.webp" alt="" fetchpriority="low">
+          <figcaption><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg><span data-i18n="voyage_alghero">Alghero, Italie</span></figcaption>
+        </figure>
+      </div>
+      <div class="wrap hero-content">
+        <p class="kicker"><span data-i18n="voyage_kicker">Conseiller en voyages • Ontario</span></p>
+        <h1 id="home-title"><span data-i18n="voyage_head">Le monde,</span> <em><span data-i18n="voyage_accent">à votre rythme.</span></em></h1>
+        <p class="intro"><span data-i18n="voyage_intro">Je suis Jonathan Bourgon, votre conseiller bilingue pour les vacances Disney, les croisières et les séjours tout inclus.</span></p>
+        <a href="#contact" class="primary"><span data-i18n="home_cta">Planifier mon voyage</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
+      </div>
+      <div class="wrap scene-bottom">
+        <a class="scroll" href="#destinations"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg><span data-i18n="voyage_scroll">Défiler</span></a>
+        <div class="hero-carousel-controls" hidden>
+          <button type="button" data-carousel-toggle data-i18n="hero_pause">Pause</button>
+          <span class="hero-carousel-count" aria-hidden="true">01 / 04</span>
+          <button type="button" class="round prev" data-carousel-prev aria-label="Image précédente" data-i18n-aria="hero_previous"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+          <button type="button" class="round" data-carousel-next aria-label="Image suivante" data-i18n-aria="hero_next"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
         </div>
-        <div class="home-hero-carousel" role="region" aria-label="Nos spécialités en images" data-i18n-aria="hero_carousel_label">
-          <div class="home-hero-photo hero-carousel-viewport">
-            <figure class="hero-slide is-active" aria-hidden="false"><img src="assets/images/jonathan-cruise-hero.jpg" alt="Jonathan en voyage de croisière à Cozumel" data-i18n-alt="home_alt_disney"  loading="eager" fetchpriority="high" decoding="async"><figcaption data-i18n="home_disney_title">Vacances Disney</figcaption></figure>
-            <figure class="hero-slide" aria-hidden="true"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Avalon_Waterways_Rhine_River_Cruise_Ship_Rudesheim_%2823822953478%29.jpg/960px-Avalon_Waterways_Rhine_River_Cruise_Ship_Rudesheim_%2823822953478%29.jpg" alt="Navire de croisière fluviale sur le Rhin" data-i18n-alt="home_alt_river" width="960" height="618" loading="eager" fetchpriority="low" decoding="async" referrerpolicy="no-referrer"><figcaption data-i18n="home_river_title">Croisières fluviales</figcaption></figure>
-            <figure class="hero-slide" aria-hidden="true"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Seabourn_Ovation_surrounded_by_palm_trees.jpg/1280px-Seabourn_Ovation_surrounded_by_palm_trees.jpg" alt="Navire de croisière en Méditerranée" data-i18n-alt="home_alt_ocean" width="1280" height="754" loading="eager" fetchpriority="low" decoding="async" referrerpolicy="no-referrer"><figcaption data-i18n="home_ocean_title">Croisières maritimes</figcaption></figure>
-            <figure class="hero-slide" aria-hidden="true"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Scenic_view_of_a_resort_pool_area_overlooking_a_beach_and_mountains.jpg/960px-Scenic_view_of_a_resort_pool_area_overlooking_a_beach_and_mountains.jpg" alt="Piscine d’un complexe hôtelier au bord de la mer" data-i18n-alt="home_alt_resort" width="960" height="1440" loading="eager" fetchpriority="low" decoding="async" referrerpolicy="no-referrer"><figcaption data-i18n="home_resort_title">Séjours tout inclus</figcaption></figure>
-          </div>
-          <div class="hero-carousel-controls" hidden>
-            <button type="button" class="hero-carousel-button" data-carousel-prev aria-label="Image précédente" data-i18n-aria="hero_previous"><span aria-hidden="true">←</span></button>
-            <span class="hero-carousel-count" aria-hidden="true">01 / 04</span>
-            <button type="button" class="hero-carousel-button" data-carousel-next aria-label="Image suivante" data-i18n-aria="hero_next"><span aria-hidden="true">→</span></button>
-            <button type="button" class="hero-carousel-toggle" data-carousel-toggle data-i18n="hero_pause">Pause</button>
-          </div>
-          <p class="hero-carousel-status" role="status" aria-live="polite" aria-atomic="true"></p>
+      </div>
+      <p class="sr" role="status" aria-live="polite" aria-atomic="true"><span class="hero-carousel-status"></span></p>
+    </section>
+    <section class="wrap block" id="destinations" aria-labelledby="choices">
+      <div class="section-head">
+        <div>
+          <p class="kicker"><span data-i18n="voyage_section">Mes spécialités</span></p>
+          <h2 id="choices"><span data-i18n="voyage_special">Quel voyage vous tente?</span></h2>
+        </div>
+        <svg class="trail" viewBox="0 0 330 88" fill="none" aria-hidden="true">
+          <path d="M2 72C58 57 72 12 130 29S154 86 131 65C103 32 204 74 288 19" stroke="currentColor" stroke-width="1.6" stroke-dasharray="5 6"/>
+          <path transform="translate(301 13) rotate(-29)" d="M-16-8l5 1 5 5h7L-6-19h5L11-2h10q12 3 0 6H11L-1 20h-5L1 4h-7l-5 5h-5l3-8z" fill="currentColor"/>
+        </svg>
+        <div class="browse" hidden><button type="button" class="round prev" data-rail-prev aria-label="Spécialité précédente" data-i18n-aria="voyage_prev"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button><button type="button" class="round" data-rail-next aria-label="Spécialité suivante" data-i18n-aria="voyage_next"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button></div>
+      </div>
+      <div class="rail" role="group" aria-labelledby="choices">
+          <article>
+            <div class="specialty-image">
+              <img src="assets/images/fireworks.webp" loading="lazy" alt="">
+              <h3><span data-i18n="home_disney_title">Vacances Disney</span></h3>
+            </div>
+            <p><span data-i18n="voyage_disney">Parcs, croisières, Aulani ou circuits guidés, je vous aide à choisir une expérience qui plaira à toute la famille.</span></p>
+            <div class="actions"><a href="disneyvacationscanada.html" class="link"><span data-i18n="voyage_disney_action">Explorer Disney</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+          </article>
+          <article>
+            <div class="specialty-image">
+              <img src="assets/images/danube.webp" loading="lazy" alt="">
+              <h3><span data-i18n="home_river_title">Croisières fluviales</span></h3>
+            </div>
+            <p><span data-i18n="voyage_river">Du Rhin au Danube, comparons les escales, les cabines et les excursions offertes en français.</span></p>
+            <div class="actions"><a href="mailto:jon@jonathanvoyages.ca?subject=Demande%20%E2%80%93%20croisi%C3%A8re%20fluviale" class="link" data-i18n-subject="home_river_cta_subject"><span data-i18n="voyage_cruise_action">Parlons croisière</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+          </article>
+          <article>
+            <div class="specialty-image">
+              <img src="assets/images/ship.webp" loading="lazy" alt="">
+              <h3><span data-i18n="home_ocean_title">Croisières maritimes</span></h3>
+            </div>
+            <p><span data-i18n="voyage_ocean">Caraïbes, Alaska ou Méditerranée? Je vous aide à trouver le bon navire et à choisir vos escales.</span></p>
+            <div class="actions"><a href="mailto:jon@jonathanvoyages.ca?subject=Demande%20%E2%80%93%20croisi%C3%A8re%20maritime" class="link" data-i18n-subject="home_ocean_cta_subject"><span data-i18n="voyage_cruise_action">Parlons croisière</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+          </article>
+          <article>
+            <div class="specialty-image">
+              <img src="assets/images/lagoon.webp" loading="lazy" alt="">
+              <h3><span data-i18n="home_resort_title">Séjours tout inclus</span></h3>
+            </div>
+            <p><span data-i18n="voyage_resort">En couple ou en famille, trouvez l’hôtel qui vous convient selon la plage, les repas et les activités.</span></p>
+            <div class="actions"><a href="clubmedcanada.html" class="link">Club Med</a><a href="sandalscanada.html" class="link">Sandals</a><a href="premiumfamilyvacationscanada.html" class="link" data-i18n="home_resort_family">Séjours familiaux</a></div>
+          </article>
+      </div>
+      <aside id="other-travel">
+        <div><h3><span data-i18n="voyage_other">Un autre projet en tête?</span></h3><p><span data-i18n="voyage_other_detail">Je planifie aussi des circuits, des vols et des séjours sur mesure partout dans le monde.</span></p></div>
+        <a href="#contact" class="link"><span data-i18n="home_other_cta">Discuter de mon projet</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
+      </aside>
+    </section>
+    <section id="about">
+      <div class="wrap block bio">
+        <figure><img src="assets/images/jonathan-portrait.jpg" alt="Portrait de Jonathan Bourgon, conseiller en voyages" data-i18n-alt="home_alt_portrait" loading="lazy" decoding="async"></figure>
+        <div>
+          <p class="kicker"><span data-i18n="home_about_kicker">Faisons connaissance</span></p>
+          <h2><span data-i18n="voyage_about">Bonjour, je suis Jonathan.</span></h2>
+          <p><span data-i18n="voyage_bio">Depuis L’Orignal, dans l’Est ontarien, j’accompagne les familles, les couples et les voyageurs solos en français et en anglais.</span></p>
+          <p><span data-i18n="voyage_bio2">Je commence par vous écouter. Pour certains, le choix d’un hôtel dépend du trajet jusqu’aux parcs. Pour d’autres, c’est le temps à terre qui fait toute la différence en croisière. Je vous aide à comparer ce qui compte pour vous.</span></p>
+          <a class="link" href="#contact"><span data-i18n="home_about_cta">Échanger avec Jonathan</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
         </div>
       </div>
     </section>
-    <section class="home-trust" aria-label="Jonathan Voyages">
-      <div class="container home-trust-grid">
-        <p data-i18n="home_trust_1">Service en français et en anglais</p>
-        <p data-i18n="home_trust_2">Conseils personnalisés</p>
-        <p data-i18n="home_trust_3">Voyages partout dans le monde</p>
-      </div>
-    </section>
-    <section id="destinations" class="section home-specialties">
-      <div class="container">
-        <div class="home-section-intro"><p class="home-kicker" data-i18n="home_specialty_kicker">Des voyages à votre image</p><h2 data-i18n="home_specialty_heading">Découvrez mes spécialités</h2><p data-i18n="home_specialty_intro">Quatre univers de voyage, une même attention à vos envies, à votre rythme et à votre budget.</p></div>
-        <div class="specialty-grid">
-          <article class="specialty-card"><div class="specialty-photo"><img src="assets/images/jonathan-cruise-hero.jpg" alt="Jonathan en voyage de croisière à Cozumel" data-i18n-alt="home_alt_disney"  loading="lazy" decoding="async"></div><div class="specialty-content"><p class="home-kicker" data-i18n="home_disney_tag">Des souvenirs magiques</p><h3 data-i18n="home_disney_title">Vacances Disney</h3><p class="specialty-description" data-i18n="home_disney_desc">Parcs Disney partout dans le monde, croisières, Aulani à Hawaï et circuits Adventures by Disney : découvrez toutes les façons de vivre la magie.</p><div class="specialty-links"><a href="disneyvacationscanada.html" class="home-text-link disney-hub-link" data-i18n="disney_hub_link">Explorer toutes les vacances Disney</a></div></div></article>
-          <article class="specialty-card"><div class="specialty-photo"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Avalon_Waterways_Rhine_River_Cruise_Ship_Rudesheim_%2823822953478%29.jpg/960px-Avalon_Waterways_Rhine_River_Cruise_Ship_Rudesheim_%2823822953478%29.jpg" alt="Navire de croisière fluviale sur le Rhin" data-i18n-alt="home_alt_river" width="960" height="618" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><div class="specialty-content"><p class="home-kicker" data-i18n="home_river_tag">Culture et découvertes</p><h3 data-i18n="home_river_title">Croisières fluviales</h3><p class="specialty-description" data-i18n="home_river_desc">Découvrez l’Europe et d’autres régions du monde au fil de l’eau. Je compare les itinéraires, les cabines, les inclusions et les options en français.</p><div class="specialty-links"><a href="mailto:jon@jonathanvoyages.ca?subject=Demande%20%E2%80%93%20croisi%C3%A8re%20fluviale" class="home-text-link" data-i18n="home_river_cta" data-i18n-subject="home_river_cta_subject">Parlons de votre croisière</a></div></div></article>
-          <article class="specialty-card"><div class="specialty-photo"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Seabourn_Ovation_surrounded_by_palm_trees.jpg/1280px-Seabourn_Ovation_surrounded_by_palm_trees.jpg" alt="Navire de croisière en Méditerranée" data-i18n-alt="home_alt_ocean" width="1280" height="754" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><div class="specialty-content"><p class="home-kicker" data-i18n="home_ocean_tag">L’aventure en mer</p><h3 data-i18n="home_ocean_title">Croisières maritimes</h3><p class="specialty-description" data-i18n="home_ocean_desc">Des Caraïbes à l’Alaska et à la Méditerranée, trouvez le navire, l’itinéraire et le style de croisière qui vous conviennent.</p><div class="specialty-links"><a href="mailto:jon@jonathanvoyages.ca?subject=Demande%20%E2%80%93%20croisi%C3%A8re%20maritime" class="home-text-link" data-i18n="home_ocean_cta" data-i18n-subject="home_ocean_cta_subject">Parlons de votre croisière</a></div></div></article>
-          <article class="specialty-card"><div class="specialty-photo"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Scenic_view_of_a_resort_pool_area_overlooking_a_beach_and_mountains.jpg/960px-Scenic_view_of_a_resort_pool_area_overlooking_a_beach_and_mountains.jpg" alt="Piscine d’un complexe hôtelier au bord de la mer" data-i18n-alt="home_alt_resort" width="960" height="1440" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><div class="specialty-content"><p class="home-kicker" data-i18n="home_resort_tag">Détente et évasion</p><h3 data-i18n="home_resort_title">Séjours tout inclus</h3><p class="specialty-description" data-i18n="home_resort_desc">Des hôtels de luxe pour couples aux complexes familiaux : je vous aide à comparer les plages, les chambres, la restauration et les activités.</p><div class="specialty-links"><a href="clubmedcanada.html" class="home-text-link" data-i18n="home_resort_club">Club Med</a><a href="sandalscanada.html" class="home-text-link" data-i18n="home_resort_sandals">Sandals</a><a href="premiumfamilyvacationscanada.html" class="home-text-link" data-i18n="home_resort_family">Séjours familiaux</a></div></div></article>
-        </div>
-        <aside class="home-other" id="other-travel"><div><p class="home-kicker" data-i18n="home_other_kicker">Et bien plus encore</p><h3 data-i18n="home_other_title">Votre voyage ne rentre pas dans une catégorie?</h3><p data-i18n="home_other_desc">Circuits accompagnés, voyages en Europe, hôtels, vols et séjours sur mesure : parlons de votre projet, quelle que soit la destination.</p></div><a href="#contact" class="home-outline-dark" data-i18n="home_other_cta">Discuter de mon projet</a></aside>
-      </div>
-    </section>
-    <section id="why" class="section home-why">
-      <div class="container"><div class="home-section-intro"><p class="home-kicker" data-i18n="home_why_kicker">Le service fait la différence</p><h2 data-i18n="home_why_heading">Voyager en toute confiance</h2></div>
-        <div class="home-values">
-          <article class="home-value"><span class="home-value-num" aria-hidden="true">01</span><h3 data-i18n="home_value_1_title">Un service bilingue</h3><p data-i18n="home_value_1_desc">Des échanges clairs et naturels, dans la langue de votre choix.</p></article>
-<article class="home-value"><span class="home-value-num" aria-hidden="true">02</span><h3 data-i18n="home_value_2_title">Des conseils adaptés</h3><p data-i18n="home_value_2_desc">Je prends le temps de comprendre votre budget, votre style et vos priorités.</p></article>
-<article class="home-value"><span class="home-value-num" aria-hidden="true">03</span><h3 data-i18n="home_value_3_title">Des comparaisons utiles</h3><p data-i18n="home_value_3_desc">Des options expliquées clairement, avec les inclusions et les coûts à considérer.</p></article>
-<article class="home-value"><span class="home-value-num" aria-hidden="true">04</span><h3 data-i18n="home_value_4_title">Un accompagnement humain</h3><p data-i18n="home_value_4_desc">Un interlocuteur pour vous guider dans la préparation de votre voyage.</p></article>
-        </div>
-      </div>
-    </section>
-    <section id="about" class="section home-about">
-      <div class="container home-about-grid">
-        <figure class="home-portrait"><img src="assets/images/jonathan-portrait.jpg" alt="Portrait de Jonathan Bourgon, conseiller en voyages" data-i18n-alt="home_alt_portrait" loading="lazy" decoding="async"></figure>
-        <div><p class="home-kicker" data-i18n="home_about_kicker">Faisons connaissance</p><h2 data-i18n="home_about_heading">Bonjour, je suis Jonathan.</h2><p data-i18n="home_about_1">Je suis conseiller en voyages indépendant à L’Orignal, en Ontario, affilié à Nexion Canada et au réseau Travel Leaders Network. J’accompagne les couples, les familles et les voyageurs qui souhaitent découvrir le monde, sans devoir tout organiser seuls.</p><p data-i18n="home_about_2">Mon approche est simple : écouter vos besoins, comparer les possibilités et vous proposer des choix adaptés. Que votre prochain voyage soit une croisière en Europe, une aventure Disney ou un séjour au soleil, je serai heureux de vous accompagner.</p><a href="#contact" class="home-outline-dark" data-i18n="home_about_cta">Échanger avec Jonathan</a></div>
+    <section id="why" class="wrap block">
+      <p class="kicker"><span data-i18n="voyage_why">Pourquoi me choisir</span></p>
+      <h2><span data-i18n="home_why_heading">Voyager en toute confiance</span></h2>
+      <div class="values">
+        <article><span aria-hidden="true">01</span><h3><span data-i18n="home_value_1_title">Un service bilingue</span></h3><p><span data-i18n="home_value_1_desc">Des échanges clairs et naturels, dans la langue de votre choix.</span></p></article>
+        <article><span aria-hidden="true">02</span><h3><span data-i18n="home_value_2_title">Des conseils adaptés</span></h3><p><span data-i18n="home_value_2_desc">Je prends le temps de comprendre votre budget, votre style et vos priorités.</span></p></article>
+        <article><span aria-hidden="true">03</span><h3><span data-i18n="home_value_3_title">Des comparaisons utiles</span></h3><p><span data-i18n="home_value_3_desc">Des options expliquées clairement, avec les inclusions et les coûts à considérer.</span></p></article>
+        <article><span aria-hidden="true">04</span><h3><span data-i18n="home_value_4_title">Un accompagnement humain</span></h3><p><span data-i18n="home_value_4_desc">Un interlocuteur pour vous guider dans la préparation de votre voyage.</span></p></article>
       </div>
     </section>
     <section id="contact" class="section home-contact" aria-labelledby="contact-title">
-      <div class="container contact-refined">
-        <p class="home-kicker" data-i18n="home_contact_kicker">Le premier pas</p>
-        <h2 id="contact-title" data-i18n="home_contact_title">Votre prochaine aventure commence ici.</h2>
-        <p class="contact-refined-intro" data-i18n="contact_refined_intro">Parlez-moi de votre projet. Je vous aiderai à trouver le voyage qui vous ressemble.</p>
-        <a class="btn-primary contact-refined-button" id="google-intake-external" href="https://docs.google.com/forms/d/e/1FAIpQLSc6xiGgIQ2qWX1D53DlDAkrYP3_UyTGbsy-KN70VGD1_HMLWQ/viewform" target="_blank" rel="noopener noreferrer"><span data-i18n="contact_refined_button">Planifier mon voyage</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M13 5h6v6M19 5l-9 9M19 13v6H5V5h6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="wrap block">
+        <p class="kicker" data-i18n="home_contact_kicker">Le premier pas</p>
+        <h2 id="contact-title" data-i18n="voyage_contact">Parlons de votre voyage.</h2>
+        <p class="contact-refined-intro" data-i18n="voyage_contact_body">Indiquez vos dates, votre budget et vos envies dans le formulaire. Je vous répondrai dans la langue de votre choix.</p>
+        <a class="primary" id="google-intake-external" href="https://docs.google.com/forms/d/e/1FAIpQLSc6xiGgIQ2qWX1D53DlDAkrYP3_UyTGbsy-KN70VGD1_HMLWQ/viewform" target="_blank" rel="noopener noreferrer"><span data-i18n="contact_refined_button">Planifier mon voyage</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M13 5h6v6M19 5l-9 9M19 13v6H5V5h6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <p class="contact-refined-note" data-i18n="contact_refined_tab">Le formulaire s’ouvre dans un nouvel onglet.</p>
         <div class="contact-refined-direct">
           <p data-i18n="contact_refined_email">Vous préférez me contacter par courriel?</p>
@@ -110,17 +156,28 @@
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <a class="footer-brand" href="index.html"><img class="brand-logo" src="assets/images/jonathan-voyages-logo-2026.webp" alt="Jonathan Voyages" width="400" height="200"></a>
-      <p class="footer-contact"><a href="mailto:jon@jonathanvoyages.ca">jon@jonathanvoyages.ca</a></p>
-      <p class="footer-indie" data-i18n="footer_indie">Agent indépendant avec Nexion Canada, affilié au Travel Leaders Network. Jonathan Voyages n est pas affilié à The Walt Disney Company ni à ses filiales.</p>
-      <details class="home-photo-credits"><summary data-i18n="home_photo_credits">Crédits photos</summary><p data-i18n="home_photo_note">Photos d’illustration, recadrées à l’affichage. Elles ne constituent pas une offre ni une approbation des fournisseurs.</p><ul><li><a href="https://commons.wikimedia.org/wiki/File:Avalon_Waterways_Rhine_River_Cruise_Ship_Rudesheim_(23822953478).jpg">Avalon Waterways Rhine River Cruise Ship Rudesheim</a> — Gary Bembridge, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Seabourn_Ovation_surrounded_by_palm_trees.jpg">Seabourn Ovation surrounded by palm trees</a> — Mosbatho, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Scenic_view_of_a_resort_pool_area_overlooking_a_beach_and_mountains.jpg">Scenic view of a resort pool area overlooking a beach and mountains</a> — Nenad Stojković (Shixart1985), <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>Jonathan Bourgon — Cozumel</li></ul></details>
-      <p class="footer-copy" data-i18n="footer_copy">© 2026 Jonathan Bourgon | Jonathan Voyages | L Orignal, Ontario, Canada</p>
+  <footer>
+    <div class="wrap">
+      <a class="logo" href="#hero"><img class="brand-logo" src="assets/images/jonathan-voyages-logo-2026.webp" alt="Jonathan Voyages" width="400" height="200"></a>
+      <p><span data-i18n="footer_indie">Agent indépendant avec Nexion Canada, affilié au Travel Leaders Network. Jonathan Voyages n’est pas affilié à The Walt Disney Company ni à ses filiales.</span></p>
+      <p><span data-i18n="footer_copy">© 2026 Jonathan Bourgon | Jonathan Voyages | L’Orignal, Ontario, Canada</span></p>
+      <details><summary><span data-i18n="home_photo_credits">Crédits photos</span></summary>
+        <p><span data-i18n="voyage_credits">Photos d’illustration optimisées en WebP et recadrées à l’écran. Elles ne représentent aucune offre ni approbation des fournisseurs.</span></p>
+        <ul>
+          <li><a href="https://unsplash.com/photos/a-city-on-the-water-BPSfX3jIsKk">Rafael Hoyos Weht · Unsplash</a></li>
+          <li><a href="https://unsplash.com/photos/an-aerial-view-of-a-tropical-beach-and-lagoon-Kmf8MZkk9GQ">Hoodh Ahmed · Unsplash</a></li>
+          <li><a href="https://unsplash.com/photos/aerial-photography-of-body-of-water-uiMfrsQfYrw">Hoodh Ahmed · Unsplash</a></li>
+          <li><a href="https://unsplash.com/photos/large-cruise-ship-sailing-on-a-calm-blue-ocean-wzRt-UwRRLU">Domenico Adornato · Unsplash</a></li>
+          <li><a href="https://unsplash.com/photos/golden-and-blue-fireworks-explode-brightly-in-the-night-sky-eyiL80ffrck">Heng Chiu · Unsplash</a></li>
+          <li><a href="https://unsplash.com/photos/a-large-cruise-ship-in-the-middle-of-the-ocean-p6QiKVM23B0">Chris Jones · Unsplash</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_from_across_the_Danube_from_Gell%C3%A9rt_Hill._Budapest_sunset_(8130437015).jpg">Hungarian Parliament Building from across the Danube from Gellért Hill. Budapest sunset (8130437015).jpg</a> — Moyan Brenn, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Budapest_Hungarian_Parliament_Palace.jpg">Budapest Hungarian Parliament Palace.jpg</a> — Stefan Oberreuter, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+        </ul>
+      </details>
+      <a class="top round" href="#hero" aria-label="Retour en haut" data-i18n-aria="voyage_top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
     </div>
   </footer>
-
-  <script src="script.js?v=disney-20261217-1"></script>
+  <script src="script.js?v=home-20261219"></script>
+  <script src="home.js?v=1"></script>
 </body>
 </html>
