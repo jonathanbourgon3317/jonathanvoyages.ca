@@ -153,6 +153,7 @@ footer li a:hover{text-decoration:underline}
  .bio{gap:6%}
 }
 @media(max-width:900px){
+ #lang-toggle{order:4;min-width:44px;justify-content:center}
  #hamburger{display:flex;flex-direction:column;justify-content:center;gap:5px;align-items:center;width:44px;height:44px;order:5;margin-right:-10px}
  #hamburger span{width:23px;height:1.5px;background:white}
  #hamburger.open span:first-child{transform:translateY(6.5px) rotate(45deg)}
@@ -206,7 +207,8 @@ footer li a:hover{text-decoration:underline}
  aside{margin-top:2rem;display:grid;gap:.9rem}
 }
 @media(max-width:380px){
- nav{gap:.65rem}
+ nav{gap:.4rem}
+ .contact-link{padding-inline:.65rem}
  .logo{width:112px}
  #lang-toggle .icon{display:none}
  .primary{gap:.7rem}

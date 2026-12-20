@@ -680,7 +680,8 @@ html { scroll-padding-top: calc(var(--header-height) + 1rem); }
 .nav-inner { height: var(--header-height); gap: 1.25rem; }
 .logo { display: flex; align-items: center; flex-shrink: 0; }
 .logo .brand-logo { width: 152px; height: auto; max-height: 84px; object-fit: contain; }
-.nav-links { gap: clamp(.75rem, 2vw, 1.5rem); }
+.nav-links { gap: clamp(.75rem, 2vw, 1.5rem); margin-left: auto; }
+.lang-toggle .icon { display: none; }
 .nav-links a { color: var(--brand-ivory); }
 .nav-links .nav-contact { color: var(--brand-gold); }
 .site-footer { background: var(--brand-navy); color: var(--brand-ivory); }
@@ -694,7 +695,33 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--brand-print-blu
 @media (max-width: 900px) {
   :root { --header-height: 78px; }
   .logo .brand-logo { width: 124px; max-height: 68px; }
-  .hamburger { display: flex; }
+  /* Keep the language switch available while the navigation is collapsed. */
+  .nav-inner { gap: .75rem; }
+  .hamburger {
+    display: flex;
+    order: 1;
+    width: 44px;
+    height: 44px;
+    align-items: center;
+    justify-content: center;
+    margin-right: -10px;
+  }
+  .lang-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .4rem;
+    min-width: 56px;
+    min-height: 44px;
+    padding: 0 .25rem;
+    margin-left: auto;
+    border: none;
+    color: var(--white);
+    font-size: .86rem;
+    font-weight: 600;
+  }
+  .lang-toggle .icon { display: block; width: 18px; height: 18px; }
+  .lang-toggle:hover { background: transparent; color: var(--gold); }
   .nav-links { display: none; position: absolute; top: var(--header-height); left: 0; right: 0; flex-direction: column; background: var(--brand-navy); padding: 1.25rem 1.5rem 2rem; gap: 1.1rem; align-items: flex-start; border-top: 1px solid rgba(255,255,255,.15); }
   .nav-links.open { display: flex; }
 }
