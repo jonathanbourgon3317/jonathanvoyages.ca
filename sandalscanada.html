@@ -3,47 +3,192 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'none'; form-action 'self' mailto:">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'none'; form-action 'self' mailto:">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
-  <title>Vacances Sandals pour Canadiens | Jonathan Voyages</title>
-  <meta name="description" content="Planification Sandals pour voyageurs canadiens avec Jonathan Voyages.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=mobile-language-20261219-1">
+  <title data-en="Sandals couples resorts in the Caribbean | Jonathan Voyages">Sandals pour couples dans les Caraïbes | Jonathan Voyages</title>
+  <meta name="description" content="Une plage où marcher au coucher du soleil ou un bungalow sur pilotis? Je vous aide à choisir votre île, votre hôtel et la chambre qui vaut le supplément." data-en-content="Long sunset walks on the beach or a bungalow over the water? I’ll help you choose an island, a resort and the room upgrades worth paying for.">
+  <link rel="preload" href="assets/fonts/playfair-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/playfair-display-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="home.css?v=mobile-language-20261219-1">
+  <link rel="stylesheet" href="guides.css?v=20261229">
+  <link rel="canonical" href="https://jonathanvoyages.ca/sandalscanada.html">
+  <meta property="og:image" content="https://jonathanvoyages.ca/assets/guides/pitons.webp">
 </head>
-<body class="landing-page page-sandals">
-  <header class="site-header">
-    <nav class="nav-inner" aria-label="Navigation">
+<body class="guide sandals">
+  <a href="#main-content" class="skip-link" data-i18n="home_skip">Aller au contenu principal</a>
+  <header>
+    <nav class="wrap" aria-label="Navigation principale" data-i18n-aria="home_nav_label">
       <a href="index.html" class="logo"><img class="brand-logo" src="assets/images/jonathan-voyages-logo-2026.webp" alt="Jonathan Voyages" width="400" height="200"></a>
-      <button class="hamburger" id="hamburger" type="button" aria-label="Ouvrir le menu" aria-controls="nav-links" aria-expanded="false"><span></span><span></span><span></span></button>
-      <ul class="nav-links" id="nav-links">
-        <li><a href="index.html" data-i18n="nav_home">Accueil</a></li>
-        <li><a href="index.html#destinations" data-i18n="nav_destinations">Catégories</a></li>
-        <li><a href="index.html#about" data-i18n="nav_about">À propos</a></li>
-        <li><a href="index.html#why" data-i18n="nav_why">Pourquoi moi</a></li>
-        <li><a href="index.html#contact" class="nav-contact" data-i18n="nav_contact">Contact</a></li>
+      <button id="hamburger" type="button" aria-label="Ouvrir le menu" aria-controls="nav-links" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul id="nav-links">
+        <li><a href="index.html"><span data-i18n="nav_home">Accueil</span></a></li>
+        <li><a href="index.html#destinations"><span data-i18n="nav_destinations">Spécialités</span></a></li>
+        <li><a href="index.html#about"><span data-i18n="nav_about">À propos</span></a></li>
+        <li><a href="index.html#why"><span data-i18n="nav_why">Pourquoi me choisir</span></a></li>
       </ul>
-      <button type="button" class="lang-toggle" id="lang-toggle"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span data-i18n="lang_toggle">EN</span></button>
+      <button type="button" id="lang-toggle"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span data-i18n="lang_toggle">EN</span></button>
+      <a href="#contact" class="contact-link"><span data-i18n="nav_contact">Contact</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
     </nav>
   </header>
-  <section class="landing-hero"><div class="hero-overlay"></div><div class="hero-content"><p class="hero-eyebrow" data-i18n="lp_sa_eyebrow">Destination tout inclus</p><h1 data-i18n="lp_sa_title">Vacances Sandals pour Canadiens</h1><p class="hero-sub" data-i18n="lp_sa_sub">Séjours Sandals bien planifiés pour couples qui veulent détente, service et confort.</p></div></section>
-  <main>
-    <section id="overview" class="section about-section"><div class="container landing-content"><h2 data-i18n="lp_overview_heading">Aperçu</h2><p data-i18n="lp_sa_overview_text">Je vous guide dans le choix du resort Sandals selon vos préférences, plage, ambiance, restaurants et activités. Vous obtenez un séjour cohérent, sans décisions compliquées à la dernière minute.</p></div></section>
-    <section id="included" class="section destinations-section"><div class="container landing-content"><h2 data-i18n="lp_included_heading">Ce que je planifie pour vous</h2><ul class="landing-list"><li data-i18n="lp_sa_inc1">Comparaison des resorts Sandals selon style et budget</li><li data-i18n="lp_sa_inc2">Conseils chambres, expériences incluses et options romantiques</li><li data-i18n="lp_sa_inc3">Planification complète avant départ et recommandations pratiques</li></ul></div></section>
-    <section id="bestfor" class="section why-section"><div class="container landing-content"><h2 data-i18n="lp_bestfor_heading">Idéal pour</h2><ul class="landing-list"><li data-i18n="lp_sa_best1">Couples qui veulent un séjour adulte tout inclus</li><li data-i18n="lp_sa_best2">Voyageurs qui veulent une lune de miel organisée avec soin</li><li data-i18n="lp_sa_best3">Clients qui veulent service constant et expérience confortable</li></ul></div></section>
-    <section id="contact" class="section contact-section"><div class="container landing-cta"><h2 data-i18n="lp_contact_heading">Parlons de votre projet</h2><p data-i18n="lp_sa_contact_text">Écrivez moi pour préparer vos vacances Sandals avec un plan précis et adapté.</p><a href="mailto:jon@jonathanvoyages.ca" class="btn-primary" data-i18n="lp_contact_cta">Contacter Jonathan</a><a href="index.html" class="back-link" data-i18n="lp_back_home">Retour vers la page principale</a></div></section>
+
+  <main id="main-content">
+    <section id="hero" aria-labelledby="guide-heading">
+      <div class="backdrop"><img src="assets/guides/pitons.webp" alt="" fetchpriority="high"></div>
+      <div class="wrap guide-intro">
+        <p class="kicker" data-en="All-inclusive for couples">Tout inclus pour couples</p>
+        <h1 id="guide-heading"><span>Sandals,</span> <em><span data-en="for two.">à deux.</span></em></h1>
+        <p class="intro" data-en="Long sunset walks on the beach or a bungalow over the water? I’ll help you choose an island, a resort and the room upgrades worth paying for.">Une plage où marcher au coucher du soleil ou un bungalow sur pilotis? Je vous aide à choisir votre île, votre hôtel et la chambre qui vaut le supplément.</p>
+        <a href="#overview" class="primary"><span data-en="Compare resorts">Comparer les hôtels</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
+      </div>
+      <div class="wrap photo-bar">
+        <a class="gallery-link" href="assets/guides/pitons.webp" data-photo="0" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><span data-en="View photos">Voir les photos</span> <span class="count">(4)</span></a>
+        <div class="location"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg><span><span data-en="The Pitons, Saint Lucia">Les Pitons, Sainte-Lucie</span></span></div>
+      </div>
+    </section>
+
+    <section id="overview" class="wrap block" aria-labelledby="selection">
+      <div class="section-head">
+        <div><p class="kicker" data-en="The Caribbean">Les Caraïbes</p><h2 id="selection"><span data-en="Which island feels like you?">Quelle île vous ressemble?</span></h2></div>
+        <svg class="trail" viewBox="0 0 330 88" fill="none" aria-hidden="true">
+          <path d="M2 72C58 57 72 12 130 29S154 86 131 65C103 32 204 74 288 19" stroke="currentColor" stroke-width="1.6" stroke-dasharray="5 6"/>
+          <path transform="translate(301 13) rotate(-29)" d="M-16-8l5 1 5 5h7L-6-19h5L11-2h10q12 3 0 6H11L-1 20h-5L1 4h-7l-5 5h-5l3-8z" fill="currentColor"/>
+        </svg>
+      </div>
+      <div class="choices">
+        <article>
+          <a class="photo" href="assets/guides/negril.webp" data-photo="1" aria-haspopup="dialog">
+            <img src="assets/guides/negril.webp" alt="" loading="lazy" decoding="async">
+            <span class="zoom"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+            <span class="sr"><span data-en="Enlarge photo of">Agrandir la photo de</span> <span data-en="Negril, Jamaica">Negril, Jamaïque</span></span>
+          </a>
+          <p class="country" data-en="Jamaica">Jamaïque</p>
+          <h3>Sandals Jamaica Negril</h3>
+          <p class="description" data-en="Step onto Seven Mile Beach for a long barefoot walk along the shore. This is where I’d start if beach time tops your list.">Sur Seven Mile Beach, vous pouvez sortir pieds nus pour une longue marche en bord de mer. Une belle option si la plage est votre priorité.</p>
+          <a class="link" href="https://www.sandals.com/negril/photos/" target="_blank" rel="noopener noreferrer"><span data-en="Resort photos">Photos de l’hôtel</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </article>
+        <article>
+          <a class="photo" href="assets/guides/curacao.webp" data-photo="2" aria-haspopup="dialog">
+            <img src="assets/guides/curacao.webp" alt="" loading="lazy" decoding="async">
+            <span class="zoom"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+            <span class="sr"><span data-en="Enlarge photo of">Agrandir la photo de</span> <span>Willemstad, Curaçao</span></span>
+          </a>
+          <p class="country">Curaçao</p>
+          <h3>Sandals Curaçao</h3>
+          <p class="description" data-en="Spend a morning by the two-level infinity pool, then head into Willemstad to see the colourful buildings along the harbour.">Alternez entre la piscine à débordement sur deux niveaux et une sortie à Willemstad pour admirer les façades colorées du port.</p>
+          <a class="link" href="https://www.sandals.com/sandals-curacao/photos/" target="_blank" rel="noopener noreferrer"><span data-en="Resort photos">Photos de l’hôtel</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </article>
+        <article>
+          <a class="photo" href="assets/guides/lucia.webp" data-photo="3" aria-haspopup="dialog">
+            <img src="assets/guides/lucia.webp" alt="" loading="lazy" decoding="async">
+            <span class="zoom"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+            <span class="sr"><span data-en="Enlarge photo of">Agrandir la photo de</span> <span data-en="Soufrière, Saint Lucia">Soufrière, Sainte-Lucie</span></span>
+          </a>
+          <p class="country" data-en="Saint Lucia">Sainte-Lucie</p>
+          <h3>Sandals St. Lucia Grand Bay</h3>
+          <p class="description" data-en="On Rodney Bay, the former Grande St. Lucian offers overwater bungalows. I can compare the cost with a room a short walk from the beach.">Sur la baie de Rodney, l’ancien Grande St. Lucian offre des bungalows sur pilotis. Je peux comparer leur tarif à celui d’une chambre près de la plage.</p>
+          <a class="link" href="https://www.sandals.com/grand-bay/photos/" target="_blank" rel="noopener noreferrer"><span data-en="Resort photos">Photos de l’hôtel</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </article>
+      </div>
+      <p class="photo-note"><span data-en="The photos show the destinations. Follow the resort links to see rooms and facilities.">Les photos présentent les destinations. Suivez les liens des hôtels pour voir leurs chambres et leurs installations.</span></p>
+    </section>
+
+    <section class="planning" id="included" aria-labelledby="planning-title">
+      <div class="wrap block planning-grid">
+        <div>
+          <p class="kicker" data-en="My advice">Mes conseils</p>
+          <h2 id="planning-title"><span data-en="Your getaway for two">Votre escapade à deux</span></h2>
+          <a href="#contact" class="link"><span data-en="Talk to Jonathan">Parler à Jonathan</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
+        </div>
+        <div id="bestfor">
+          <details>
+            <summary><span data-en="Which room is worth the upgrade?">Quelle chambre vaut le supplément?</span></summary>
+            <p data-en="I’ll check the view, beach access, terrace privacy and service in each category. You can decide which extras you’ll actually use.">Je compare la vue réelle, l’accès à la plage, l’intimité de la terrasse et les services de chaque catégorie. Vous pourrez choisir ce que vous utiliserez vraiment.</p>
+          </details>
+          <details>
+            <summary><span data-en="How should we plan our honeymoon?">Comment planifier notre lune de miel?</span></summary>
+            <p data-en="Tell me your wedding date and how busy you’d like your days to be. I’ll check flights, transfers and advance reservations while leaving time for the two of you.">Parlez-moi de la date du mariage et du rythme souhaité. Je vérifierai les heures de vol, les transferts et les expériences à réserver pour garder du temps libre à deux.</p>
+          </details>
+          <details>
+            <summary><span data-en="What should we budget beyond the package?">Que prévoir en plus du forfait?</span></summary>
+            <p data-en="I’ll separate included dining and activities from optional extras such as a spa treatment, a private outing or a special dinner on the beach.">Je distingue les repas et activités inclus des extras que vous choisissez, comme un soin au spa, une excursion privée ou un souper spécial sur la plage.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="section home-contact" aria-labelledby="contact-title">
+      <div class="wrap block">
+        <p class="kicker" data-i18n="home_contact_kicker">Le premier pas</p>
+        <h2 id="contact-title"><span data-en="Where will you go together?">Où partirez-vous à deux?</span></h2>
+        <p class="contact-refined-intro"><span data-en="Share your dates, your total budget for two and what matters most to each of you.">Dites-moi ce qui compte le plus pour vous deux, vos dates et votre budget pour le couple.</span></p>
+        <a class="primary" id="google-intake-external" href="https://docs.google.com/forms/d/e/1FAIpQLSc6xiGgIQ2qWX1D53DlDAkrYP3_UyTGbsy-KN70VGD1_HMLWQ/viewform" target="_blank" rel="noopener noreferrer"><span data-i18n="contact_refined_button">Planifier mon voyage</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M13 5h6v6M19 5l-9 9M19 13v6H5V5h6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <p class="contact-refined-note" data-i18n="contact_refined_tab">Le formulaire s’ouvre dans un nouvel onglet.</p>
+        <div class="contact-refined-direct">
+          <p data-i18n="contact_refined_email">Vous préférez me contacter par courriel?</p>
+          <a class="contact-refined-email" href="mailto:jon@jonathanvoyages.ca">jon@jonathanvoyages.ca</a>
+        </div>
+        <p class="contact-refined-privacy" data-i18n="contact_refined_privacy">Vos réponses sont utilisées pour traiter votre demande de voyage. N’y indiquez aucun renseignement médical, numéro de passeport ou renseignement de paiement.</p>
+        <noscript><p><a href="https://docs.google.com/forms/d/e/1FAIpQLSeCgs0q4ukHmlFngOZWR1X8LPRsmFpBlQT0D_Qrv1GuYt5I5Q/viewform" target="_blank" rel="noopener noreferrer">English travel inquiry form</a></p></noscript>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer">
-    <div class="container">
-      <a class="footer-brand" href="index.html"><img class="brand-logo" src="assets/images/jonathan-voyages-logo-2026.webp" alt="Jonathan Voyages" width="400" height="200"></a>
-      <p class="footer-contact"><a href="mailto:jon@jonathanvoyages.ca">jon@jonathanvoyages.ca</a></p>
-      <p class="footer-indie" data-i18n="footer_indie">Agent indépendant avec Nexion Canada, affilié au Travel Leaders Network. Jonathan Voyages n est pas affilié à The Walt Disney Company ni à ses filiales.</p>
-      <p class="footer-copy" data-i18n="footer_copy">© 2026 Jonathan Bourgon | Jonathan Voyages | L Orignal, Ontario, Canada</p>
+  <div class="related wrap">
+    <p class="kicker" data-en="Explore more">À explorer aussi</p>
+    <ul>
+      <li><a href="clubmedcanada.html"><span>Club Med</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></li>
+      <li><a href="premiumfamilyvacationscanada.html"><span data-en="Family vacations">Séjours familiaux</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></li>
+      <li><a href="rivercruisescanada.html"><span data-en="River cruises">Croisières fluviales</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></li>
+      <li><a href="oceancruisescanada.html"><span data-en="Ocean cruises">Croisières maritimes</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></li>
+    </ul>
+  </div>
+  <footer>
+    <div class="wrap">
+      <a class="logo" href="index.html"><img class="brand-logo" src="assets/images/jonathan-voyages-logo-2026.webp" alt="Jonathan Voyages" width="400" height="200"></a>
+      <p><span data-i18n="footer_indie">Agent indépendant avec Nexion Canada, affilié au Travel Leaders Network. Jonathan Voyages n’est pas affilié à The Walt Disney Company ni à ses filiales.</span></p>
+      <p><span data-i18n="footer_copy">© 2026 Jonathan Bourgon | Jonathan Voyages | L’Orignal, Ontario, Canada</span></p>
+      <details>
+        <summary data-i18n="home_photo_credits">Crédits photos</summary>
+        <p data-en="Photos converted to WebP and cropped for display.">Photos converties en WebP et recadrées à l’affichage.</p>
+        <ul id="credits">
+          <li><span data-en="The Pitons, Saint Lucia">Les Pitons, Sainte-Lucie</span> · <a href="https://unsplash.com/photos/majestic-pitons-mountains-rise-from-the-ocean-at-sunset-dPTUPmuscz4" target="_blank" rel="noopener noreferrer">Henrique Peretti</a> · <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Unsplash</a></li>
+          <li><span data-en="Negril, Jamaica">Negril, Jamaïque</span> · <a href="https://commons.wikimedia.org/wiki/File:Jamaica%2C_Negril_-_Flickr_-_VV_Nincic.jpg" target="_blank" rel="noopener noreferrer">VV Nincic</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a></li>
+          <li><span>Willemstad, Curaçao</span> · <a href="https://commons.wikimedia.org/wiki/File:Handelskade_Willemstad_-_Curacao.jpg" target="_blank" rel="noopener noreferrer">Fraganda</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></li>
+          <li><span data-en="Soufrière, Saint Lucia">Soufrière, Sainte-Lucie</span> · <a href="https://commons.wikimedia.org/wiki/File:Gros_and_Petit_Pitons_-_55374787836.jpg" target="_blank" rel="noopener noreferrer">xiquinhosilva</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></li>
+        </ul>
+      </details>
+      <a class="top round" href="#hero" aria-label="Retour en haut" data-i18n-aria="voyage_top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
     </div>
   </footer>
-  <script src="script.js"></script>
+
+  <dialog id="viewer" aria-labelledby="viewer-label">
+    <h2 id="viewer-label" class="sr"><span data-en="Photo gallery">Galerie de photos</span></h2>
+    <button type="button" class="round dismiss" data-i18n-aria="close_gallery" aria-label="Fermer"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <div class="stage">
+      <figure hidden>
+        <img data-src="assets/guides/pitons.webp" alt="">
+        <figcaption><span data-en="The Pitons, Saint Lucia">Les Pitons, Sainte-Lucie</span></figcaption>
+      </figure>
+      <figure hidden>
+        <img data-src="assets/guides/negril.webp" alt="">
+        <figcaption><span data-en="Negril, Jamaica">Negril, Jamaïque</span></figcaption>
+      </figure>
+      <figure hidden>
+        <img data-src="assets/guides/curacao.webp" alt="">
+        <figcaption><span>Willemstad, Curaçao</span></figcaption>
+      </figure>
+      <figure hidden>
+        <img data-src="assets/guides/lucia.webp" alt="">
+        <figcaption><span data-en="Soufrière, Saint Lucia">Soufrière, Sainte-Lucie</span></figcaption>
+      </figure>
+    </div>
+    <div class="controls">
+      <button type="button" class="round prev" data-i18n-aria="hero_previous" aria-label="Image précédente"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+      <span aria-live="polite" aria-atomic="true"></span>
+      <button type="button" class="round next" data-i18n-aria="hero_next" aria-label="Image suivante"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+    </div>
+  </dialog>
+  <script src="script.js?v=home-20261219"></script>
+  <script src="guides.js?v=20261229"></script>
 </body>
 </html>
