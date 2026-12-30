@@ -54,3 +54,17 @@ Converted to WebP, resized and cropped for display. Royalton Media Gallery image
 | assets/guides/royalton-pool.webp | [© Royalton Hotels & Resorts Ltd.](https://gallery.bdagentrewards.com/media/639041839218113360.jpg) | [Royalton Media Gallery](https://www.royalton.com/image-policy) |
 | assets/guides/royalton-river.webp | [© Royalton Hotels & Resorts Ltd.](https://gallery.bdagentrewards.com/media/639069325080100168.jpg) | [Royalton Media Gallery](https://www.royalton.com/image-policy) |
 | assets/guides/royalton-teens.webp | [© Royalton Hotels & Resorts Ltd.](https://gallery.bdagentrewards.com/media/639045079880041719.jpg) | [Royalton Media Gallery](https://www.royalton.com/image-policy) |
+
+## Hyatt Inclusive Collection guide
+
+Travel photography via Wikimedia Commons. Resized, converted to WebP and cropped for display. Adaptations retain the applicable license shown below. Only the photographs identified as Dreams Tulum show a particular resort.
+
+| File | Subject | Creator and source | License |
+|---|---|---|---|
+| assets/guides/cap-cana.webp | Cap Cana, Dominican Republic | [Mary Mark Ockerbloom](https://commons.wikimedia.org/wiki/File%3ABeach_near_Santuary_Cap_Cana%2C_Dominican_Republic.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| assets/guides/dreams-tulum-c.webp | Pool at Dreams Tulum Resort & Spa, Mexico | [Antony-22](https://commons.wikimedia.org/wiki/File:Dreams_Tulum_2024c.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| assets/guides/punta-palms.webp | Punta Cana, Dominican Republic | [Fábio Alecrim](https://commons.wikimedia.org/wiki/File%3APunta_Cana_beach.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| assets/guides/cabo-arch.webp | El Arco, Cabo San Lucas, Mexico | [Diego Delso, delso.photo](https://commons.wikimedia.org/wiki/File%3AEl_Arco%2C_Cabo_San_Lucas%2C_M%C3%A9xico%2C_2024-12-22%2C_DD_03.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| assets/guides/dreams-tulum-a.webp | Gardens at Dreams Tulum Resort & Spa, Mexico | [Antony-22](https://commons.wikimedia.org/wiki/File:Dreams_Tulum_2024a.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| assets/guides/cancun-aerial.webp | Cancún from the air, Mexico | [Antony-22](https://commons.wikimedia.org/wiki/File%3ACanc%C3%BAn_aerial_2024.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| assets/guides/dreams-tulum-h.webp | Beach at Dreams Tulum Resort & Spa, Mexico | [Antony-22](https://commons.wikimedia.org/wiki/File:Dreams_Tulum_2024h.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |

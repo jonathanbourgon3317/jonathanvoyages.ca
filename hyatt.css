@@ -1,0 +1,61 @@
+/* Only the Hyatt guide has a resort directory. */
+.hyatt .backdrop img {object-position:50% 60%}
+.hyatt .backdrop::after {
+  background:linear-gradient(95deg,#02132ee8,#0318309c 44%,transparent 82%),linear-gradient(0deg,#00122ae6,transparent 32%);
+}
+.hyatt h1 {font-size:clamp(3.65rem,5.35vw,5.6rem)}
+.hyatt .choices article:nth-child(2) img {object-position:50% 49%}
+.hyatt .choices .link {position:relative}
+#hotels {border-top:1px solid var(--rule);padding-block:clamp(3rem,5vw,5rem)}
+.directory-intro {margin:1.3rem 0 2rem;max-width:48rem}
+.filter-grid {display:grid;grid-template-columns:1.25fr 1.12fr 1fr 1fr;gap:1rem}
+.filter-grid label {display:grid;gap:.5rem;min-width:0;font-size:.81rem;font-weight:600;color:var(--ink)}
+.search-field {position:relative;display:flex;align-items:center;min-width:0}
+.search-field .icon {position:absolute;left:.9rem;color:var(--bronze);pointer-events:none}
+.filter-grid select,.filter-grid input {
+  font:400 1rem/1.4 Montserrat,Arial,sans-serif;min-width:0;width:100%;height:50px;
+  color:var(--ink);border:1px solid #bcc2c7;border-radius:6px;padding:0 .75rem;background:#fff;
+}
+.filter-grid select {cursor:pointer;text-overflow:ellipsis}
+.filter-grid input {padding-left:2.6rem}
+.filter-grid input::placeholder {color:#687383}
+.result-bar {display:flex;align-items:center;justify-content:space-between;gap:.75rem;min-height:48px;margin:1.3rem 0 .3rem}
+.result-bar p {font-size:.85rem;color:var(--ink);font-weight:600}
+#clear,#show-all,#return-filters {min-height:44px;text-decoration:underline;text-underline-offset:4px;color:var(--ink);font-size:.86rem;font-weight:500}
+#return-filters {margin:1.25rem auto 0;display:flex;align-items:center;justify-content:center;gap:.65rem;width:fit-content}
+#return-filters .icon {transform:rotate(180deg)}
+#clear:hover,#show-all:hover,#return-filters:hover {color:var(--bronze)}
+.sprite {position:absolute}
+#hotel-list {padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5%}
+#hotel-list li {border-top:1px solid var(--rule)}
+#hotel-list a {display:flex;align-items:center;justify-content:space-between;gap:1rem;height:100%;padding-block:1.25rem;color:var(--ink)}
+.hotel-name {display:block;font:400 clamp(1.2rem,1.58vw,1.5rem)/1.3 var(--serif);letter-spacing:-.02em;text-wrap:pretty}
+.hotel-meta {display:block;margin-top:.35rem;color:var(--body);font-size:.81rem;line-height:1.45}
+#hotel-list .icon {color:var(--bronze);width:18px;transition:transform .2s}
+#hotel-list a:hover {color:var(--bronze)}
+#hotel-list a:hover .icon {transform:translate(2px,-2px)}
+#empty {border-top:1px solid var(--rule);padding:1.5rem 0}
+#empty .link {margin-top:.5rem}
+#more {display:flex;justify-content:center;align-items:center;gap:1.5rem;margin-top:1.7rem}
+#hotels .photo-note {text-align:center;margin-inline:auto;max-width:44rem}
+@media(max-width:1140px) {
+  .filter-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px) {
+  .hyatt h1 {font-size:clamp(2rem,9.6vw,4.1rem)}
+  .hyatt .backdrop::after {background:linear-gradient(0deg,#021330ef,#021b38b8 56%,#02143436),linear-gradient(90deg,#07152f7d,transparent)}
+  .hyatt .backdrop img {object-position:40% center}
+  #hotel-list {grid-template-columns:1fr}
+  #hotel-list a {padding-block:1.1rem}
+  .directory-intro {font-size:.93rem;margin:1rem 0 1.5rem}
+  .result-bar {margin-top:.75rem}
+  #more {gap:1rem;flex-wrap:wrap}
+  #more .primary {font-size:.85rem;padding-inline:1.15rem;gap:.6rem}
+  #hotels .photo-note {text-align:left}
+}
+@media(max-width:580px) {
+  .filter-grid {grid-template-columns:1fr;gap:.75rem}
+  .filter-grid select {padding-inline:.4rem}
+  .filter-grid label {gap:.3rem}
+  .result-bar p,#clear {font-size:.78rem}
+}

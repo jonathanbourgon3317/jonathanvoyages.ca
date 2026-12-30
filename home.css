@@ -101,7 +101,8 @@ h1,.intro,figcaption,#hero .kicker{text-shadow:0 1px 6px #00152e52}
 .specialty-image h3{position:absolute;bottom:0;padding:5rem 8% 9%;width:100%;color:white;
  font-size:clamp(1.6rem,2.23vw,2.35rem);background:linear-gradient(transparent,#011230e6)}
 .rail article>p,.values p,aside p{font-size:.9rem;line-height:1.7;margin:1.15rem 0}
-.actions{gap:.5rem .9rem;margin-top:auto;flex-wrap:wrap}
+.actions{gap:.5rem .9rem;flex-wrap:wrap}
+.home-page .rail article>p{min-height:5.1em}
 .link{width:fit-content;gap:.6rem;color:var(--ink);font-weight:600;font-size:.85rem;min-height:36px;
  text-decoration:underline;text-decoration-color:#c28a38;text-underline-offset:6px}
 .link:hover{color:var(--bronze)}
