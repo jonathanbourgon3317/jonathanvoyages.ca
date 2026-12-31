@@ -26,7 +26,7 @@
   position:relative;overflow:hidden;aspect-ratio:1.57;border-radius:12px;background:var(--navy);
 }
 #recently-booked .booked-photo img{position:absolute;inset:0}
-#recently-booked .full-photo img{object-fit:contain}
+#recently-booked img.full-photo{object-fit:contain}
 #recently-booked .nights{
   position:absolute;right:.8rem;top:.8rem;display:inline-flex;align-items:center;gap:.55rem;
   color:white;font-weight:600;font-size:.78rem;line-height:1.6;background:#021537eb;
@@ -72,7 +72,7 @@
 }
 @media(hover:hover) and (prefers-reduced-motion:no-preference){
   #recently-booked img{transition:transform .55s}
-  #recently-booked ul>li a:hover .booked-photo:not(.full-photo) img{transform:scale(1.045)}
+  #recently-booked a.photo-stage:hover img:not(.full-photo){transform:scale(1.045)}
 }
 @media(min-width:761px) and (max-width:960px){
   #recently-booked ul>li p{letter-spacing:.08em;font-size:.62rem;gap:.15rem}
@@ -88,9 +88,52 @@
   #recently-booked small{margin-top:.35rem;font-size:.8rem}
   #recently-booked .link{grid-area:auto;min-height:44px}
 }
-#recently-booked [data-ship="disney-destiny"] img{object-position:left center}
-#recently-booked .booked-photo>span:not(.nights){
-  display:grid;place-items:center;height:100%;font-size:.9rem;color:var(--gold);text-decoration:underline;
+#recently-booked [data-ship="disney-destiny"] img:first-child{object-position:left center}
+#recently-booked .photo-stage{
+  display:grid;place-items:center;position:absolute;inset:0;touch-action:pan-y pinch-zoom;
+  user-select:none;-webkit-user-select:none;color:var(--gold);font-size:.9rem;
+}
+#recently-booked .nights,#recently-booked .photo-controls{pointer-events:none}
+#recently-booked .photo-controls{
+  position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;
+  justify-content:flex-end;padding:0 .5rem .7rem;gap:.4rem;
+}
+#recently-booked .photo-controls:has(.photo-caption:not([hidden])){background:linear-gradient(transparent calc(100% - 78px),#021537c9)}
+#recently-booked .photo-controls button{
+  pointer-events:auto;position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;
+  display:grid;place-items:center;border-radius:50%;outline-offset:-3px;outline-color:#fff;
+  background:radial-gradient(circle closest-side,#021537b8 73%,transparent 78%);color:white;
+}
+#recently-booked .photo-controls button:is(:hover,:focus-visible){
+  background:radial-gradient(circle closest-side,#021537 73%,transparent 78%);color:var(--gold)
+}
+#recently-booked .photo-controls button::before{
+  content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;
+}
+#recently-booked .photo-prev{left:.25rem}
+#recently-booked .photo-next{right:.25rem}
+#recently-booked .photo-prev::before{transform:translateX(2px) rotate(135deg)}
+#recently-booked .photo-next::before{transform:translateX(-2px) rotate(-45deg)}
+#recently-booked .photo-caption{
+  color:white;text-shadow:0 1px 4px #021537;font-weight:600;font-size:.82rem;line-height:1.25;
+}
+#recently-booked .photo-dots{
+  display:flex;gap:6px;padding:6px 10px;border-radius:20px;background:#021537a6;
+}
+#recently-booked .photo-dots:empty{visibility:hidden}
+#recently-booked .photo-dots i{width:6px;height:6px;border-radius:5px;background:#ffffffb8}
+#recently-booked .photo-dots .selected{background:var(--gold);width:15px}
+#recently-booked .loading-photo .photo-stage::after{
+  content:"";position:absolute;width:20px;height:20px;border-radius:50%;
+  border:3px solid #ffffff85;border-top-color:var(--gold);box-shadow:0 0 4px #02153780;
+}
+#recently-booked .link span{text-wrap:balance}
+@media(prefers-reduced-motion:no-preference){
+  #recently-booked .loading-photo .photo-stage::after{animation:trip-loading .8s linear infinite}
+  #recently-booked .photo-stage img:not([hidden]){animation:trip-reveal .24s ease-out}
+  #recently-booked .photo-dots i{transition:width .18s}
+  @keyframes trip-loading{to{transform:rotate(360deg)}}
+  @keyframes trip-reveal{from{opacity:.6}to{opacity:1}}
 }
 #recently-booked .route{font-size:.84rem;line-height:1.65}
 #recently-booked details{margin-top:.4rem;font-size:.83rem}
