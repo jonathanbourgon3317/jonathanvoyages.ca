@@ -1,0 +1,34 @@
+#recently-booked{color:#fff;background:#082448}
+#recently-booked .wrap{display:grid;grid-template-columns:1fr auto;align-items:end;gap:2.25rem 1.5rem;padding-block:clamp(3rem,4.8vw,5rem)}
+#recently-booked h2,#recently-booked h3{color:white}
+#recently-booked .kicker,#recently-booked .link{color:var(--gold)}
+#recently-booked .link{grid-row:1;grid-column:2;min-height:44px;display:flex}
+#recently-booked .link:hover{color:white}
+#recently-booked .link:focus-visible{outline-color:var(--gold)}
+#recently-booked ul{
+  grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(26%,300px),1fr));
+  list-style:none;gap:clamp(1rem,1.65vw,1.8rem);padding:0;
+}
+#recently-booked li{
+  position:relative;isolation:isolate;display:flex;align-items:end;overflow:hidden;
+  border-radius:12px;min-height:clamp(225px,19vw,295px);background:var(--navy);
+}
+#recently-booked img,#recently-booked li::after{position:absolute;inset:0;z-index:-1}
+#recently-booked li::after{content:"";background:linear-gradient(0deg,#021331fa,rgba(2,19,49,.65) 32%,transparent 78%)}
+#recently-booked li div{padding:clamp(1.2rem,2vw,2rem)}
+#recently-booked li p{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#ffdc98;line-height:1.45;margin-bottom:.6rem}
+#recently-booked h3{font-size:clamp(1.45rem,2.15vw,2.14rem)}
+#recently-booked .caption{grid-column:1/-1;font-size:.78rem;color:#cad8e6;line-height:1.6;margin-top:-1rem}
+@media(max-width:760px){
+  #recently-booked .wrap{grid-template-columns:1fr;gap:1.5rem}
+  #recently-booked ul{grid-template-columns:1fr;gap:0}
+  #recently-booked li{align-items:center;gap:1.2rem;background:none;border-radius:0;min-height:0;padding:1rem 0;border-bottom:1px solid #ffffff30}
+  #recently-booked li:first-child{padding-top:0}
+  #recently-booked img{position:static;flex:none;width:clamp(86px,25vw,135px);aspect-ratio:1.18;height:auto;border-radius:8px}
+  #recently-booked li::after{display:none}
+  #recently-booked li div{padding:0}
+  #recently-booked li p{font-size:.62rem;margin-bottom:.32rem;letter-spacing:.1em}
+  #recently-booked h3{font-size:clamp(1.22rem,5.8vw,1.75rem)}
+  #recently-booked .caption{margin-top:-.45rem}
+  #recently-booked .link{grid-area:auto;min-height:44px;margin-top:-1rem}
+}

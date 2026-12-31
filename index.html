@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'none'; form-action 'self' mailto:">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; form-action 'self' mailto:">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
@@ -12,6 +12,7 @@
   <link rel="preload" href="assets/fonts/playfair-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/playfair-display-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="home.css?v=hyatt-20261229">
+  <link rel="stylesheet" href="recently-booked.css?v=1">
 </head>
 <body class="home-page">
   <a href="#main-content" class="skip-link" data-i18n="home_skip">Aller au contenu principal</a>
@@ -118,6 +119,17 @@
         <a href="#contact" class="link"><span data-i18n="home_other_cta">Discuter de mon projet</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
       </aside>
     </section>
+    <section id="recently-booked" aria-labelledby="booked-title" hidden>
+      <div class="wrap">
+        <div>
+          <p class="kicker" data-i18n="booked_label">Idées de voyage</p>
+          <h2 id="booked-title" data-i18n="booked_title">Réservations récentes</h2>
+        </div>
+        <ul aria-labelledby="booked-title"></ul>
+        <p class="caption" data-i18n="booked_note">Aperçu des voyages de mes clients, regroupés par destination et type de séjour. Photos à titre illustratif.</p>
+        <a href="#contact" class="link"><span data-i18n="booked_action">Planifier un voyage semblable</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
+      </div>
+    </section>
     <section id="about">
       <div class="wrap block bio">
         <figure><img src="assets/images/jonathan-portrait.jpg" alt="Portrait de Jonathan Bourgon, conseiller en voyages" data-i18n-alt="home_alt_portrait" loading="lazy" decoding="async"></figure>
@@ -172,6 +184,10 @@
           <li><a href="https://unsplash.com/photos/a-large-cruise-ship-in-the-middle-of-the-ocean-p6QiKVM23B0">Chris Jones · Unsplash</a></li>
           <li><a href="https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_from_across_the_Danube_from_Gell%C3%A9rt_Hill._Budapest_sunset_(8130437015).jpg">Hungarian Parliament Building from across the Danube from Gellért Hill. Budapest sunset (8130437015).jpg</a> — Moyan Brenn, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
           <li><a href="https://commons.wikimedia.org/wiki/File:Budapest_Hungarian_Parliament_Palace.jpg">Budapest Hungarian Parliament Palace.jpg</a> — Stefan Oberreuter, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li><a href="https://unsplash.com/photos/white-steps-lead-to-a-sandy-beach-and-turquoise-ocean-ikKTvfeVP9w">Margo Evardson · Unsplash</a></li>
+          <li><a href="https://unsplash.com/photos/green-palm-tree-on-white-sand-beach-during-daytime-srVhdpPHBJE">Marko Rajevic · Unsplash</a></li>
+          <li><a href="https://unsplash.com/photos/majestic-pitons-mountains-rise-from-the-ocean-at-sunset-dPTUPmuscz4">Henrique Peretti · Unsplash</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File%3ACelebrity_Edge_docked_in_Juneau%2C_AK.jpg">Juneau · Matthew Groh</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
         </ul>
       </details>
       <a class="top round" href="#hero" aria-label="Retour en haut" data-i18n-aria="voyage_top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
@@ -179,5 +195,6 @@
   </footer>
   <script src="script.js?v=home-20261219"></script>
   <script src="home.js?v=guides-20261229"></script>
+  <script src="recently-booked.js?v=1"></script>
 </body>
 </html>
