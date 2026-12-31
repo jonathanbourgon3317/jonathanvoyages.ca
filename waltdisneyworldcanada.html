@@ -14,6 +14,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=bookings-4">
   <script src="disney-embed.js?v=disney-embed-20261217-1"></script>
+  <link rel="stylesheet" href="agency-footer.css?v=1">
 </head>
 <body class="home-page disney-embed-page">
   <a href="#main-content" class="skip-link" data-i18n="home_skip">Aller au contenu principal</a>
@@ -67,12 +68,40 @@
   </main>
   <footer class="site-footer">
     <div class="container">
-      <a class="footer-brand" href="index.html"><img class="brand-logo" src="assets/images/jonathan-voyages-logo-2026.webp" alt="Jonathan Voyages" width="400" height="200"></a>
-      <p class="footer-contact"><a href="mailto:jon@jonathanvoyages.ca">jon@jonathanvoyages.ca</a></p>
-      <p class="footer-indie" data-i18n="footer_indie">Agent indépendant avec Nexion Canada, affilié au Travel Leaders Network. Jonathan Voyages n est pas affilié à The Walt Disney Company ni à ses filiales.</p>
-      <p class="footer-copy" data-i18n="footer_copy">© 2026 Jonathan Bourgon | Jonathan Voyages | L Orignal, Ontario, Canada</p>
+      <div class="agency-info">
+        <div class="agency-advisor">
+          <a class="footer-brand" href="index.html"><img class="brand-logo" src="assets/images/jonathan-voyages-logo-2026.webp" alt="Jonathan Voyages" width="400" height="200"></a>
+          <p>Jonathan Bourgon<br><span data-i18n="footer_advisor">Conseiller en voyages indépendant</span></p>
+          <a href="mailto:jon@jonathanvoyages.ca">jon@jonathanvoyages.ca</a>
+        </div>
+        <div class="agency-host">
+          <h2 data-i18n="footer_agency">Agence hôte</h2>
+          <address>
+            <strong>Nexion Canada, ULC</strong><br>
+            <span data-i18n="footer_street">380 Wellington Street, tour B, 6ᵉ étage</span><br>
+            <span data-i18n="footer_city">London (Ontario) N6A 5B5, Canada</span><br>
+            <a href="tel:+15196606966">519-660-6966</a>
+          </address>
+          <a class="agency-tico" href="https://tico.ca/search/DirectoryDetails.aspx?id=1549342" hreflang="en" rel="noreferrer" data-i18n="footer_tico" data-i18n-aria="footer_tico_label" aria-label="TICO nº 1549342 — Vérifier l’inscription de Nexion Canada, ULC au registre public (en anglais)">TICO nº 1549342</a>
+        </div>
+        <div class="agency-resources">
+          <h2 data-i18n="footer_resources">Ressources utiles</h2>
+          <a href="https://nexioncanada.com/booking-terms-and-conditions/" hreflang="en" rel="noreferrer"><span data-i18n="footer_terms">Conditions de réservation de Nexion</span> <span class="agency-lang" data-i18n="footer_english">(en anglais)</span></a>
+          <a href="https://internova.com/privacy-policy/" hreflang="en" rel="noreferrer"><span data-i18n="footer_privacy">Confidentialité chez Internova</span> <span class="agency-lang" data-i18n="footer_english">(en anglais)</span></a>
+          <details class="agency-help">
+            <summary data-i18n="footer_complaints">Service à la clientèle et plaintes</summary>
+            <p><span data-i18n="footer_resolution">Pour déposer une plainte, décrivez le problème et la solution souhaitée dans un courriel à</span> <a href="mailto:jon@jonathanvoyages.ca">jon@jonathanvoyages.ca</a>.</p>
+            <p><span data-i18n="footer_escalation">Si le problème persiste, communiquez avec le Conseil de l’industrie du voyage de l’Ontario (TICO) au</span> <a href="tel:+18884518426">1-888-451-8426</a>.</p>
+          </details>
+        </div>
+      </div>
+      <div class="agency-notices">
+        <p data-i18n="footer_indie">Jonathan Voyages est un nom commercial de Nexion Canada, ULC, affiliée au réseau Travel Leaders Network.</p>
+        <p data-i18n="footer_disney">Jonathan Voyages n’est pas affilié à The Walt Disney Company ni à ses filiales.</p>
+        <p data-i18n="footer_copy">© 2026 Jonathan Bourgon | Jonathan Voyages | L’Orignal, Ontario, Canada</p>
+      </div>
     </div>
   </footer>
-  <script src="script.js?v=bookings-4"></script>
+  <script src="script.js?v=agency-1"></script>
 </body>
 </html>

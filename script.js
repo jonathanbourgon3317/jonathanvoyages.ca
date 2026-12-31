@@ -55,9 +55,6 @@ const translations = {
     form_placeholder_title: 'Formulaire Google à configurer',
     form_placeholder_text: 'Remplacez ce bloc par votre code intégration Google Forms avec iframe.',
 
-    footer_indie: 'Agent indépendant avec Nexion Canada, affilié au Travel Leaders Network. Jonathan Voyages n est pas affilié à The Walt Disney Company ni à ses filiales.',
-    footer_copy: '© 2026 Jonathan Bourgon | Jonathan Voyages | L Orignal, Ontario, Canada',
-
     lp_overview_heading: 'Aperçu',
     lp_included_heading: 'Ce que je planifie pour vous',
     lp_bestfor_heading: 'Idéal pour',
@@ -178,9 +175,6 @@ const translations = {
     contact_note: 'I usually reply within 24 hours. I would be happy to discuss your next family trip.',
     form_placeholder_title: 'Google Form to configure',
     form_placeholder_text: 'Replace this block with your Google Forms iframe embed code.',
-
-    footer_indie: 'Independent agent with Nexion Canada, a Travel Leaders Network affiliate. Jonathan Voyages is not affiliated with The Walt Disney Company or its subsidiaries.',
-    footer_copy: '© 2026 Jonathan Bourgon | Jonathan Voyages | L Orignal, Ontario, Canada',
 
     lp_overview_heading: 'Overview',
     lp_included_heading: 'What I plan for you',
@@ -327,7 +321,21 @@ Object.assign(translations.fr, {
   "home_photo_note": "Photos d’illustration, recadrées à l’affichage. Elles ne constituent pas une offre ni une approbation des fournisseurs.",
   "nav_destinations": "Spécialités",
   "nav_why": "Pourquoi me choisir",
-  "footer_indie": "Conseiller en voyages indépendant affilié à Nexion Canada et au réseau Travel Leaders Network. Jonathan Voyages n’est pas affilié à The Walt Disney Company ni à ses filiales.",
+  "footer_advisor": "Conseiller en voyages indépendant",
+  "footer_agency": "Agence hôte",
+  "footer_street": "380 Wellington Street, tour B, 6ᵉ étage",
+  "footer_city": "London (Ontario) N6A 5B5, Canada",
+  "footer_tico": "TICO nº 1549342",
+  "footer_tico_label": "TICO nº 1549342 — Vérifier l’inscription de Nexion Canada, ULC au registre public (en anglais)",
+  "footer_resources": "Ressources utiles",
+  "footer_terms": "Conditions de réservation de Nexion",
+  "footer_privacy": "Confidentialité chez Internova",
+  "footer_english": "(en anglais)",
+  "footer_complaints": "Service à la clientèle et plaintes",
+  "footer_resolution": "Pour déposer une plainte, décrivez le problème et la solution souhaitée dans un courriel à",
+  "footer_escalation": "Si le problème persiste, communiquez avec le Conseil de l’industrie du voyage de l’Ontario (TICO) au",
+  "footer_indie": "Jonathan Voyages est un nom commercial de Nexion Canada, ULC, affiliée au réseau Travel Leaders Network.",
+  "footer_disney": "Jonathan Voyages n’est pas affilié à The Walt Disney Company ni à ses filiales.",
   "footer_copy": "© 2026 Jonathan Bourgon | Jonathan Voyages | L’Orignal, Ontario, Canada"
 });
 Object.assign(translations.en, {
@@ -405,7 +413,21 @@ Object.assign(translations.en, {
   "home_photo_note": "Illustrative photographs, cropped for display. They do not represent an offer or supplier endorsement.",
   "nav_destinations": "Specialties",
   "nav_why": "Why book with me",
-  "footer_indie": "Independent travel advisor affiliated with Nexion Canada and the Travel Leaders Network. Jonathan Voyages is not affiliated with The Walt Disney Company or its subsidiaries.",
+  "footer_advisor": "Independent travel advisor",
+  "footer_agency": "Host agency",
+  "footer_street": "380 Wellington Street, Tower B, 6th Floor",
+  "footer_city": "London, ON N6A 5B5, Canada",
+  "footer_tico": "TICO registration #1549342",
+  "footer_tico_label": "TICO registration #1549342 — Verify Nexion Canada, ULC in the public registry",
+  "footer_resources": "Useful links",
+  "footer_terms": "Nexion booking terms",
+  "footer_privacy": "Internova privacy policy",
+  "footer_english": "",
+  "footer_complaints": "Customer service and complaints",
+  "footer_resolution": "To make a complaint, describe the issue and the outcome you’re seeking in an email to",
+  "footer_escalation": "If the issue remains unresolved, call the Travel Industry Council of Ontario (TICO) at",
+  "footer_indie": "Jonathan Voyages is a trade name of Nexion Canada, ULC, a Travel Leaders Network affiliate.",
+  "footer_disney": "Jonathan Voyages is not affiliated with The Walt Disney Company or its subsidiaries.",
   "footer_copy": "© 2026 Jonathan Bourgon | Jonathan Voyages | L’Orignal, Ontario, Canada"
 });
 
