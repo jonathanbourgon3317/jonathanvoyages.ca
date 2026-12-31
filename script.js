@@ -441,6 +441,11 @@ const googleIntakeUrls = {
   "en": "https://docs.google.com/forms/d/e/1FAIpQLSeCgs0q4ukHmlFngOZWR1X8LPRsmFpBlQT0D_Qrv1GuYt5I5Q/viewform"
 };
 Object.assign(translations.fr, {
+  "consult_title": "Consultations en personne",
+  "consult_text": "Sur rendez-vous, je me déplace dans l’Est ontarien pour vous rencontrer chez vous ou dans un lieu convenu ensemble.",
+  "consult_request": "Demander un rendez-vous",
+  "consult_subject": "Demande de consultation en personne",
+  "consult_message": "Bonjour Jonathan,\r\n\r\nJ’aimerais planifier une consultation en personne pour mon voyage.\r\n\r\nMa ville ou ma municipalité : \r\nMes disponibilités : \r\n\r\nMerci!",
   "contact_refined_intro": "Parlez-moi de votre projet. Je vous aiderai à trouver le voyage qui vous ressemble.",
   "contact_refined_button": "Planifier mon voyage",
   "contact_refined_tab": "Le formulaire s’ouvre dans un nouvel onglet.",
@@ -448,6 +453,11 @@ Object.assign(translations.fr, {
   "contact_refined_privacy": "Vos réponses sont utilisées pour traiter votre demande de voyage. N’y indiquez aucun renseignement médical, numéro de passeport ou renseignement de paiement."
 });
 Object.assign(translations.en, {
+  "consult_title": "In-person consultations",
+  "consult_text": "I can meet you by appointment in Eastern Ontario, at your home or at a location we choose together.",
+  "consult_request": "Request an appointment",
+  "consult_subject": "In-person consultation request",
+  "consult_message": "Hi Jonathan,\r\n\r\nI’d like to arrange an in-person consultation to plan my trip.\r\n\r\nMy town or city: \r\nMy availability: \r\n\r\nThank you!",
   "contact_refined_intro": "Tell me about your plans. I’ll help you find the vacation that’s right for you.",
   "contact_refined_button": "Plan my vacation",
   "contact_refined_tab": "The form opens in a new tab.",
@@ -615,8 +625,11 @@ function applyLang(lang) {
     document.querySelectorAll('[data-i18n-' + type + ']').forEach(el => {
       const key = el.getAttribute('data-i18n-' + type);
       if (dict[key] === undefined) return;
-      if (type === 'subject') el.setAttribute('href', 'mailto:jon@jonathanvoyages.ca?subject=' + encodeURIComponent(dict[key]));
-      else el.setAttribute(type === 'aria' ? 'aria-label' : type, dict[key]);
+      if (type === 'subject') {
+        const body = dict[el.dataset.i18nBody];
+        el.href = 'mailto:jon@jonathanvoyages.ca?subject=' + encodeURIComponent(dict[key])
+          + (body ? '&body=' + encodeURIComponent(body) : '');
+      } else el.setAttribute(type === 'aria' ? 'aria-label' : type, dict[key]);
     });
   });
   if (document.body.classList.contains('home-page')) {
