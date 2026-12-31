@@ -121,80 +121,86 @@
 
   const section = document.getElementById('recently-booked');
   const list = section.querySelector('ul');
+  const gallery = document.body.classList.contains('booking-page');
+  const heading = gallery ? 'h2' : 'h3';
+  const filters = section.querySelector('.trip-filters');
+  const note = section.querySelector('.caption');
   const day = 86400000;
   let expires = 0;
 
   Object.assign(translations.fr, {
     booked_label: 'Idées de voyage',
+    booked_view: 'Voir tous les voyages',
+    booked_meta_title: 'Réservations récentes | Jonathan Voyages',
+    booked_filter: 'Type de voyage',
+    booked_all: 'Tous',
+    booked_tours: 'Circuits',
+    booked_stays: 'Séjours',
+    booked_cruises: 'Croisières',
+    booked_loading: 'Chargement des voyages…',
+    booked_empty: 'Les voyages ne sont pas disponibles pour le moment. Vous pouvez toujours me parler de votre projet.',
+    booked_top: 'Retour en haut',
+    booked_credits: 'Certaines photos ont été converties au format WebP et recadrées pour l’affichage. Elles ne représentent aucune offre ni approbation des fournisseurs.',
     booked_title: 'Réservations récentes',
     booked_action: 'Planifier un voyage semblable',
     booked_note: 'Quelques voyages que j’ai réservés pour mes clients.'
   });
   Object.assign(translations.en, {
     booked_label: 'Travel ideas',
+    booked_view: 'View all trips',
+    booked_meta_title: 'Recently booked | Jonathan Voyages',
+    booked_filter: 'Trip type',
+    booked_all: 'All',
+    booked_tours: 'Tours',
+    booked_stays: 'Stays',
+    booked_cruises: 'Cruises',
+    booked_loading: 'Loading trips…',
+    booked_empty: 'Trips are temporarily unavailable. You can still get in touch to plan your trip.',
+    booked_top: 'Back to top',
+    booked_credits: 'Some photos have been converted to WebP and cropped for display. They do not represent offers or supplier endorsements.',
     booked_title: 'Recently booked',
     booked_action: 'Plan a similar trip',
     booked_note: 'A few trips I’ve booked for my clients.'
   });
 
-  // The feed is already in booking order. Only change which cards are visible.
-  const mobileTrips = window.matchMedia('(max-width:760px)');
-  const tripControls = document.createElement('div');
-  const tripProgress = document.createElement('span');
-  const tripButton = document.createElement('button');
-  let visibleTrips = 0;
-  list.id = 'booked-trips';
-  tripControls.className = 'trip-controls';
-  tripControls.hidden = true;
-  tripProgress.setAttribute('role', 'status');
-  tripProgress.setAttribute('aria-atomic', 'true');
-  tripButton.type = 'button';
-  tripButton.setAttribute('aria-controls', list.id);
-  tripControls.append(tripProgress, tripButton);
-  list.after(tripControls);
-
-  function tripPageSize() {
-    return mobileTrips.matches ? 3 : 6;
+  function showText(node, key) {
+    node.dataset.i18n = key;
+    node.textContent = translations[document.documentElement.lang === 'en' ? 'en' : 'fr'][key];
   }
 
-  function paginate(count = tripPageSize()) {
-    const total = list.children.length;
-    visibleTrips = Math.min(count, total);
-    Array.from(list.children).forEach((card, i) => { card.hidden = i >= visibleTrips; });
-    tripControls.hidden = total <= tripPageSize();
-    if (tripControls.hidden) return;
-    const allShown = visibleTrips === total;
-    tripProgress.replaceChildren(label('span', 'booked_progress',
-      visibleTrips + ' voyages sur ' + total, 'Showing ' + visibleTrips + ' of ' + total + ' trips'));
-    tripButton.replaceChildren(allShown
-      ? label('span', 'booked_fewer', 'Voir moins de voyages', 'Show fewer trips')
-      : label('span', 'booked_more', 'Voir plus de voyages', 'Show more trips'));
-    tripButton.classList.toggle('show-fewer', allShown);
-  }
-
-  tripButton.addEventListener('click', () => {
-    const next = list.children[visibleTrips];
-    if (!next) {
-      paginate();
-      tripButton.focus({preventScroll:true});
-      tripButton.scrollIntoView({block:'center', behavior:'instant'});
-      return;
+  function filterTrips(kind) {
+    let count = 0;
+    for (const item of list.children) {
+      item.hidden = kind !== 'all' && item.dataset.kind !== kind;
+      if (!item.hidden) count++;
     }
-    paginate(visibleTrips + tripPageSize());
-    // Keep keyboard users at the first newly revealed trip.
-    const target = next.querySelector('a') || next;
-    if (target === next) target.tabIndex = -1;
-    target.focus({preventScroll:true});
-    next.scrollIntoView({block:'start', behavior:'instant'});
-  });
+    for (const button of filters.children) {
+      button.setAttribute('aria-pressed', String(button.dataset.kind === kind));
+    }
+    translations.fr.booked_count = count === 1 ? '1 voyage réservé.' : count + ' voyages, les plus récemment réservés en premier.';
+    translations.en.booked_count = count === 1 ? '1 booked trip.' : count + ' trips, newest bookings first.';
+    showText(note, 'booked_count');
+  }
 
-  mobileTrips.addEventListener('change', () => {
-    // Preserve an expanded list or a focused card when the device rotates.
-    const previousSize = mobileTrips.matches ? 6 : 3;
-    const focused = Array.from(list.children).findIndex(card => card.contains(document.activeElement));
-    const keep = visibleTrips > previousSize || focused >= tripPageSize();
-    paginate(keep ? Math.max(visibleTrips, tripPageSize()) : tripPageSize());
-  });
+  if (gallery) {
+    for (const button of filters.children) {
+      button.addEventListener('click', () => filterTrips(button.dataset.kind));
+    }
+    const description = document.querySelector('meta[name="description"]');
+    const french = description.content;
+    function localizeDescription() {
+      description.content = document.documentElement.lang === 'en'
+        ? 'Explore hotels and cruise itineraries recently booked for Jonathan Voyages clients.' : french;
+    }
+    new MutationObserver(localizeDescription).observe(document.documentElement, {attributeFilter:['lang']});
+    function dismissMenu(event) {
+      if (navLinks.classList.contains('open') && !navLinks.contains(event.target) && !hamburger.contains(event.target)) {
+        hamburger.click();
+      }
+    }
+    document.addEventListener('click', dismissMenu);
+    document.addEventListener('focusin', dismissMenu);
+  }
 
   function valid(data) {
     if (!data || Object.keys(data).sort().join(',') !== 'trips,week') return false;
@@ -219,7 +225,7 @@
   }
 
   function cruiseCard(li, body, key, route, id) {
-    const title = document.createElement('h3');
+    const title = document.createElement(heading);
     title.textContent = ships.get(key);
     const bahamas = route.slice(1,-1).some(p => p !== 'sea') &&
       route.slice(1,-1).every(p => ['nassau','castaway-cay','lookout-cay','sea'].includes(p));
@@ -268,7 +274,7 @@
       const [path, fr, en, typeFr, typeEn] = themes.get(key);
       photo.src = 'assets/' + path + '.webp';
       body.append(label('p', 'booked_type_' + key, typeFr, typeEn),
-        label('h3', 'booked_place_' + key, fr, en),
+        label(heading, 'booked_place_' + key, fr, en),
         label('small', 'booked_example', 'Photo à titre illustratif', 'Illustrative photo'));
       return li;
     }
@@ -300,7 +306,7 @@
       }
     });
     photo.src = resort.image;
-    const title = document.createElement('h3');
+    const title = document.createElement(heading);
     title.textContent = resort.name;
     const hint = label('span', 'booked_external', 'Site de l’hôtel, nouvel onglet', 'Resort website, opens in a new tab');
     hint.className = 'sr';
@@ -317,40 +323,61 @@
   }
   new MutationObserver(syncLinks).observe(document.documentElement, {attributeFilter:['lang']});
 
+  function clearTrips(message = 'booked_empty') {
+    list.replaceChildren();
+    list.hidden = true;
+    if (gallery) {
+      filters.hidden = true;
+      showText(note, message);
+    } else {
+      section.hidden = true;
+    }
+  }
+
   async function display() {
     try {
       const res = await fetch('recently-booked.json?v=3', {
         cache:'no-store', credentials:'omit', mode:'same-origin', redirect:'error', referrerPolicy:'no-referrer'
       });
-      if (!res.ok) return;
+      if (!res.ok) return clearTrips();
       const data = await res.json();
-      if (!valid(data) || !data.trips.length) return;
-      // Only the order is public. There are no individual dates in the feed.
-      list.replaceChildren(...data.trips.map(card));
-      const total = data.trips.length;
-      const note = section.querySelector('.caption');
-      translations.fr.booked_note = total === 1 ? 'Un voyage réservé pour mes clients.' :
-        total + ' voyages, du plus récemment réservé au plus ancien.';
-      translations.en.booked_note = total === 1 ? 'A trip I booked for my clients.' :
-        total + ' client trips, newest bookings first.';
-      note.textContent = translations[document.documentElement.lang === 'en' ? 'en' : 'fr'].booked_note;
-      paginate();
+      if (!valid(data) || !data.trips.length) return clearTrips();
+      // Both views use the same newest-first list, without individual dates.
+      const trips = gallery ? data.trips : data.trips.slice(0, 3);
+      list.replaceChildren(...trips.map((entry, id) => {
+        const item = card(entry, id);
+        item.dataset.kind = ships.has(entry[0]) ? 'cruise' : entry[0] === 'eu-tour' ? 'tour' : 'stay';
+        return item;
+      }));
+      if (gallery) {
+        const kinds = new Set(Array.from(list.children, item => item.dataset.kind));
+        filters.hidden = kinds.size < 2;
+        for (const button of filters.children) {
+          button.hidden = button.dataset.kind !== 'all' && !kinds.has(button.dataset.kind);
+        }
+        filterTrips('all');
+      } else if (data.trips.length > 1) {
+        translations.fr.booked_view = 'Voir les ' + data.trips.length + ' voyages';
+        translations.en.booked_view = 'View all ' + data.trips.length + ' trips';
+        showText(section.querySelector('[data-i18n="booked_view"]'), 'booked_view');
+      }
       syncLinks();
+      list.hidden = false;
       section.hidden = false;
       if (location.hash === '#' + section.id) section.scrollIntoView({behavior:'instant'});
     } catch {
-      section.hidden = true;
+      clearTrips();
     }
   }
 
   window.addEventListener('pageshow', event => {
     if (event.persisted) {
-      section.hidden = true;
+      clearTrips('booked_loading');
       display();
     }
   });
   document.addEventListener('visibilitychange', () => {
-    if (expires && Date.now() >= expires) section.hidden = true;
+    if (expires && Date.now() >= expires) clearTrips();
   });
   document.addEventListener('DOMContentLoaded', display);
 })();

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; img-src 'self' data: https://images.cataloniahotels.com/styles/talla_uno/cloud-storage/images/2024-09/hero-18.jpg.webp https://www.riu.com/dam/Ficha-Hotel/Hotel-Riu-Guanacaste/Hotel/aerea-hotel-riu-guanacaste.jpg https://www.riu.com/dam/Ficha-Hotel/Hotel-Riu-Guanacaste/Hero/slide-riu-guanacaste-2.jpg; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; form-action 'self' mailto:">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
+  <title data-i18n="booked_meta_title">Réservations récentes | Jonathan Voyages</title>
+  <meta name="description" content="Découvrez les hôtels et les itinéraires de croisière que Jonathan Voyages a récemment réservés pour ses clients.">
+  <link rel="preload" href="assets/fonts/playfair-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="canonical" href="https://jonathanvoyages.ca/recently-booked.html">
+  <link rel="stylesheet" href="home.css?v=bookings-4">
+  <link rel="stylesheet" href="recently-booked.css?v=bookings-4">
+</head>
+<body class="booking-page">
+  <a href="#main-content" class="skip-link" data-i18n="home_skip">Aller au contenu principal</a>
+  <header>
+    <nav class="wrap" aria-label="Navigation principale" data-i18n-aria="home_nav_label">
+      <a href="index.html" class="logo"><img class="brand-logo" src="assets/images/jonathan-voyages-logo-2026.webp" alt="Jonathan Voyages" width="400" height="200"></a>
+      <button id="hamburger" type="button" aria-label="Ouvrir le menu" aria-controls="nav-links" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul id="nav-links">
+        <li><a href="index.html"><span data-i18n="nav_home">Accueil</span></a></li>
+        <li><a href="index.html#destinations"><span data-i18n="nav_destinations">Spécialités</span></a></li>
+        <li><a href="recently-booked.html" aria-current="page" data-i18n="nav_booked">Réservations récentes</a></li>
+        <li><a href="index.html#about"><span data-i18n="nav_about">À propos</span></a></li>
+        <li><a href="index.html#why"><span data-i18n="nav_why">Pourquoi me choisir</span></a></li>
+      </ul>
+      <button type="button" id="lang-toggle"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span data-i18n="lang_toggle">EN</span></button>
+      <a href="#contact" class="contact-link"><span data-i18n="nav_contact">Contact</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="recently-booked" aria-labelledby="booked-title">
+      <div class="wrap">
+        <div>
+          <p class="kicker" data-i18n="booked_label">Idées de voyage</p>
+          <h1 id="booked-title" data-i18n="booked_title">Réservations récentes</h1>
+          <p class="caption" role="status" data-i18n="booked_loading">Chargement des voyages…</p>
+        </div>
+        <div class="trip-filters" role="group" aria-label="Type de voyage" data-i18n-aria="booked_filter" hidden>
+          <button type="button" data-kind="all" aria-pressed="true" aria-controls="booked-trips" data-i18n="booked_all">Tous</button>
+          <button type="button" data-kind="stay" aria-pressed="false" aria-controls="booked-trips" data-i18n="booked_stays">Séjours</button>
+          <button type="button" data-kind="cruise" aria-pressed="false" aria-controls="booked-trips" data-i18n="booked_cruises">Croisières</button>
+          <button type="button" data-kind="tour" aria-pressed="false" aria-controls="booked-trips" data-i18n="booked_tours">Circuits</button>
+        </div>
+        <ul id="booked-trips" aria-labelledby="booked-title" hidden></ul>
+        <noscript>Activez JavaScript pour voir les voyages. Enable JavaScript to view the trips.</noscript>
+        <a href="#contact" class="link"><span data-i18n="booked_action">Planifier un voyage semblable</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
+      </div>
+    </section>
+    <section id="contact" class="section home-contact" aria-labelledby="contact-title">
+      <div class="wrap block">
+        <p class="kicker" data-i18n="home_contact_kicker">Le premier pas</p>
+        <h2 id="contact-title" data-i18n="home_contact_title">Parlons de votre voyage.</h2>
+        <p class="contact-refined-intro" data-i18n="contact_refined_intro">Indiquez vos dates, votre budget et vos envies dans le formulaire. Je vous répondrai dans la langue de votre choix.</p>
+        <a class="primary" id="google-intake-external" href="https://docs.google.com/forms/d/e/1FAIpQLSc6xiGgIQ2qWX1D53DlDAkrYP3_UyTGbsy-KN70VGD1_HMLWQ/viewform" target="_blank" rel="noopener noreferrer"><span data-i18n="contact_refined_button">Planifier mon voyage</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M13 5h6v6M19 5l-9 9M19 13v6H5V5h6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <p class="contact-refined-note" data-i18n="contact_refined_tab">Le formulaire s’ouvre dans un nouvel onglet.</p>
+        <div class="contact-refined-direct">
+          <p data-i18n="contact_refined_email">Vous préférez me contacter par courriel?</p>
+          <a class="contact-refined-email" href="mailto:jon@jonathanvoyages.ca">jon@jonathanvoyages.ca</a>
+        </div>
+        <p class="contact-refined-privacy" data-i18n="contact_refined_privacy">Vos réponses sont utilisées pour traiter votre demande de voyage. N’y indiquez aucun renseignement médical, numéro de passeport ou renseignement de paiement.</p>
+        <noscript><p><a href="https://docs.google.com/forms/d/e/1FAIpQLSeCgs0q4ukHmlFngOZWR1X8LPRsmFpBlQT0D_Qrv1GuYt5I5Q/viewform" target="_blank" rel="noopener noreferrer">English travel inquiry form</a></p></noscript>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="logo" href="index.html"><img class="brand-logo" src="assets/images/jonathan-voyages-logo-2026.webp" alt="Jonathan Voyages" width="400" height="200"></a>
+      <p><span data-i18n="footer_indie">Agent indépendant avec Nexion Canada, affilié au Travel Leaders Network. Jonathan Voyages n’est pas affilié à The Walt Disney Company ni à ses filiales.</span></p>
+      <p><span data-i18n="footer_copy">© 2026 Jonathan Bourgon | Jonathan Voyages | L’Orignal, Ontario, Canada</span></p>
+      <details><summary><span data-i18n="home_photo_credits">Crédits photos</span></summary>
+        <p><span data-i18n="booked_credits">Certaines photos ont été converties au format WebP et recadrées pour l’affichage. Elles ne représentent aucune offre ni approbation des fournisseurs.</span></p>
+        <ul>
+          <li><a href="https://unsplash.com/photos/a-city-on-the-water-BPSfX3jIsKk">Rafael Hoyos Weht · Unsplash</a></li>
+          <li><a href="https://unsplash.com/photos/an-aerial-view-of-a-tropical-beach-and-lagoon-Kmf8MZkk9GQ">Hoodh Ahmed · Unsplash</a></li>
+          <li><a href="https://unsplash.com/photos/aerial-photography-of-body-of-water-uiMfrsQfYrw">Hoodh Ahmed · Unsplash</a></li>
+          <li><a href="https://unsplash.com/photos/large-cruise-ship-sailing-on-a-calm-blue-ocean-wzRt-UwRRLU">Domenico Adornato · Unsplash</a></li>
+          <li><a href="https://unsplash.com/photos/golden-and-blue-fireworks-explode-brightly-in-the-night-sky-eyiL80ffrck">Heng Chiu · Unsplash</a></li>
+          <li><a href="https://unsplash.com/photos/a-large-cruise-ship-in-the-middle-of-the-ocean-p6QiKVM23B0">Chris Jones · Unsplash</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_from_across_the_Danube_from_Gell%C3%A9rt_Hill._Budapest_sunset_(8130437015).jpg">Hungarian Parliament Building from across the Danube from Gellért Hill. Budapest sunset (8130437015).jpg</a> — Moyan Brenn, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Budapest_Hungarian_Parliament_Palace.jpg">Budapest Hungarian Parliament Palace.jpg</a> — Stefan Oberreuter, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li><a href="https://unsplash.com/photos/white-steps-lead-to-a-sandy-beach-and-turquoise-ocean-ikKTvfeVP9w">Margo Evardson · Unsplash</a></li>
+          <li><a href="https://unsplash.com/photos/green-palm-tree-on-white-sand-beach-during-daytime-srVhdpPHBJE">Marko Rajevic · Unsplash</a></li>
+          <li><a href="https://unsplash.com/photos/majestic-pitons-mountains-rise-from-the-ocean-at-sunset-dPTUPmuscz4">Henrique Peretti · Unsplash</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File%3ACelebrity_Edge_docked_in_Juneau%2C_AK.jpg">Juneau · Matthew Groh</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li><a href="https://images.cataloniahotels.com/styles/talla_uno/cloud-storage/images/2024-09/hero-18.jpg.webp">Catalonia Riviera Maya · Catalonia Hotels &amp; Resorts</a></li>
+          <li><a href="https://www.flickr.com/photos/kustomhead/18242998868/">#picofthenight #poolview #pool #view #palms #mirror #mexico #riviera #maya #catalonia #hotels #aventuras · -kustomhead-</a> · <a href="https://creativecommons.org/licenses/by-nd/2.0/">CC BY-ND 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Art_of_Animation_Resort_(42346698895).jpg">Art of Animation Resort (42346698895) · HarshLight</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+          <li><a href="https://vault.appleleisuregroup.com/portals/d4hg4dlc/DreamsResourceHomepage">Dreams Macao Beach Punta Cana · Hyatt Inclusive Collection</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Dreams_Tulum_2024c.jpg">Dreams Tulum · Antony-22</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li><a href="https://www.royalton.com/image-policy">© Royalton Hotels &amp; Resorts Ltd.</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Kreuzfahrtschiff_%22Disney_Destiny%22_(IMO_9834741)_im_August_2025_in_Papenburg_(Germany).jpg">Kreuzfahrtschiff &quot;Disney Destiny&quot; (IMO 9834741) im August 2025 in Papenburg (Germany).jpg · Ferriesworldwide</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Disney_Fantasy_Departs_Port_Canaveral_(September_2026).jpg">Disney Fantasy Departs Port Canaveral (September 2026).jpg · Jack Adamenko</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Hotel_Chateau_Laurier_Quebec_18.jpg">Hotel Chateau Laurier Quebec 18.jpg · Jeangagnon</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li><a href="https://www.flickr.com/photos/miguel_discart/50840436977/">2017-12-12_06-54-25_ILCE-6500_DSC08176_DxO_Redo_PL4 · Miguel Discart &amp; Kiri Karma</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+          <li><a href="https://www.flickr.com/photos/papushin/5377840943/">Iberostar Rose Hall Suites · Konstantin Papushin</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+          <li><a href="https://vault.appleleisuregroup.com/portals/1etjomwp/SecretsResourceHomepage/c/090f1e1a-099c-46a4-95f6-d27699252f34/s/4d848e51-2c5e-4e7c-8d0e-9d94b52eed8e">Secrets Aura Cozumel · Hyatt Inclusive Collection</a></li>
+          <li><a href="https://www.riu.com/en/hotel/costa-rica/guanacaste/hotel-riu-guanacaste">Hotel Riu Guanacaste · © RIU Hotels &amp; Resorts</a></li>
+        </ul>
+      </details>
+      <a class="top round" href="#recently-booked" aria-label="Retour en haut" data-i18n-aria="booked_top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
+    </div>
+  </footer>
+  <script src="script.js?v=bookings-4"></script>
+  <script src="recently-booked.js?v=bookings-4"></script>
+</body>
+</html>

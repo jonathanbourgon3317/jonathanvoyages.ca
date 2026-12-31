@@ -692,7 +692,7 @@ html { scroll-padding-top: calc(var(--header-height) + 1rem); }
 .footer-copy, .footer-indie, .contact-affil { color: #C5D1DC; }
 a:focus-visible, button:focus-visible { outline: 3px solid var(--brand-print-blue); outline-offset: 4px; }
 .site-header :focus-visible, .site-footer :focus-visible, .contact-section :focus-visible { outline-color: var(--brand-gold); }
-@media (max-width: 900px) {
+@media (max-width: 1080px) {
   :root { --header-height: 78px; }
   .logo .brand-logo { width: 124px; max-height: 68px; }
   /* Keep the language switch available while the navigation is collapsed. */
@@ -723,11 +723,12 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--brand-print-blu
   .lang-toggle .icon { display: block; width: 18px; height: 18px; }
   .lang-toggle:hover { background: transparent; color: var(--gold); }
   .nav-links { display: none; position: absolute; top: var(--header-height); left: 0; right: 0; flex-direction: column; background: var(--brand-navy); padding: 1.25rem 1.5rem 2rem; gap: 1.1rem; align-items: flex-start; border-top: 1px solid rgba(255,255,255,.15); }
-  .nav-links.open { display: flex; }
+  .nav-links.open { display: flex; max-height:calc(100dvh - var(--header-height)); overflow:auto; gap:.5rem; }
+  .nav-links.open a { display:flex; align-items:center; min-height:44px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  *, *::before, *::after { transition-duration: 0.01ms !important; }
+  *, *::before, *::after { transition: none !important; }
 }
 
 /* Stage 2 — homepage. Existing landing page styles remain unchanged. */
@@ -933,7 +934,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--brand-print-blu
 .site-header,.site-footer { background:#011537; }
 .logo .brand-logo { width:176px; height:auto; max-height:88px; object-fit:contain; }
 .footer-brand .brand-logo { width:260px; max-width:100%; height:auto; }
-@media(max-width:900px){.logo .brand-logo{width:144px; max-height:72px;}.site-header .nav-links.open{background:#011537;}}
+@media(max-width:1080px){.logo .brand-logo{width:144px; max-height:72px;}.site-header .nav-links.open{background:#011537;}}
 @media(max-width:400px){.footer-brand .brand-logo{width:230px;}}
 
 /* Official Disney Site Builder — dedicated responsive embed. */

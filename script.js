@@ -2,6 +2,7 @@
 
 const translations = {
   fr: {
+    nav_booked: 'Réservations récentes',
     nav_about: 'À propos',
     nav_destinations: 'Catégories',
     nav_why: 'Pourquoi moi',
@@ -125,6 +126,7 @@ const translations = {
     lp_pf_contact_text: 'Écrivez moi pour bâtir votre prochain séjour familial premium selon vos priorités.'
   },
   en: {
+    nav_booked: 'Recently booked',
     nav_about: 'About',
     nav_destinations: 'Categories',
     nav_why: 'Why Me',

@@ -45,27 +45,30 @@
   content:"";flex:none;width:1rem;height:1rem;
   background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23ffcf71' stroke-width='1.7' stroke-linecap='round'%3E%3Cpath d='M3 17 17 3M4 3h13v13'/%3E%3C/svg%3E");
 }
-#recently-booked h3{font-size:clamp(1.45rem,2.05vw,2rem);max-width:12.7em;line-height:1.19}
+#recently-booked ul :is(h2,h3){font-size:clamp(1.45rem,2.05vw,2rem);max-width:12.7em;line-height:1.19}
 #recently-booked small{display:block;color:#d4dfed;font-size:.86rem;margin-top:.55rem}
 #recently-booked .route{line-height:1.65;text-wrap:pretty}
 #recently-booked .caption{font-size:.94rem;color:#d4dfed;line-height:1.6;margin-top:.85rem}
-#recently-booked .trip-controls{
-  grid-column:1/-1;display:flex;align-items:center;justify-content:center;
-  flex-direction:column;gap:.75rem;text-align:center;
+#recently-booked h1{font-size:clamp(2.3rem,4.4vw,4rem);line-height:1.12;text-shadow:none}
+#recently-booked .trip-filters{
+  display:flex;grid-column:1/-1;gap:clamp(1.25rem,3vw,2.8rem);flex-wrap:wrap;
+  border-bottom:1px solid #ffffff35;margin-top:-.65rem;
 }
-#recently-booked .trip-controls [role=status]{font-size:.8rem;color:#d4dfed;font-variant-numeric:tabular-nums}
-#recently-booked .trip-controls button{
-  display:inline-flex;justify-content:center;align-items:center;gap:1rem;min-height:46px;
-  border:1px solid var(--gold);border-radius:2rem;padding:.65rem 1.5rem;
-  font-weight:600;font-size:.86rem;color:var(--gold);outline-color:var(--gold);
+#recently-booked .trip-filters button{
+  font-size:.9rem;font-weight:500;min-height:46px;padding:.3rem 0 .7rem;
+  border-bottom:2px solid transparent;outline-color:var(--gold);color:#d4dfed;
 }
-#recently-booked .trip-controls button::after{
-  content:"";width:.5rem;height:.5rem;border-right:1.5px solid;border-bottom:1.5px solid;
-  transform:translateY(-.12rem) rotate(45deg);
-}
-#recently-booked .trip-controls .show-fewer::after{transform:translateY(.12rem) rotate(225deg)}
-@media(hover:hover){
-  #recently-booked .trip-controls button:hover{color:var(--navy);background:var(--gold)}
+#recently-booked .trip-filters button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+#recently-booked .trip-filters button:hover{color:#fff}
+.booking-page #recently-booked{min-height:55vh}
+.booking-page #recently-booked .wrap{grid-template-columns:minmax(0,1fr) auto}
+.booking-page #recently-booked ul{justify-content:start}
+@media(max-width:760px){
+  .booking-page #recently-booked .wrap{grid-template-columns:minmax(0,1fr);padding-top:2.25rem}
+  #recently-booked .trip-filters{gap:.15rem 1.4rem;margin-top:0}
+  #recently-booked .trip-filters button{font-size:.85rem}
+  #recently-booked h1{font-size:clamp(1.95rem,8.3vw,3rem)}
+  #recently-booked .caption{font-size:.87rem}
 }
 @media(hover:hover) and (prefers-reduced-motion:no-preference){
   #recently-booked img{transition:transform .55s}
@@ -74,14 +77,14 @@
 @media(min-width:761px) and (max-width:960px){
   #recently-booked ul>li p{letter-spacing:.08em;font-size:.62rem;gap:.15rem}
   #recently-booked .nights{font-size:.7rem;top:.55rem;right:.55rem}
-  #recently-booked h3{font-size:1.33rem}
+  #recently-booked ul :is(h2,h3){font-size:1.33rem}
 }
 @media(max-width:760px){
   #recently-booked .wrap{grid-template-columns:minmax(0,1fr);gap:1.5rem}
   #recently-booked ul{gap:2rem}
   #recently-booked ul>li{flex-basis:100%}
   #recently-booked ul>li p{margin:1rem 0 .4rem}
-  #recently-booked h3{font-size:clamp(1.48rem,6.45vw,1.8rem)}
+  #recently-booked ul :is(h2,h3){font-size:clamp(1.48rem,6.45vw,1.8rem)}
   #recently-booked small{margin-top:.35rem;font-size:.8rem}
   #recently-booked .link{grid-area:auto;min-height:44px}
 }

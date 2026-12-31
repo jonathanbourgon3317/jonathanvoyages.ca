@@ -11,8 +11,8 @@
   <meta name="description" content="Planifiez votre prochain voyage avec Jonathan Bourgon : vacances Disney, croisières fluviales et maritimes, séjours tout inclus et voyages sur mesure. Service en français et en anglais dans l’Est ontarien.">
   <link rel="preload" href="assets/fonts/playfair-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/playfair-display-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="home.css?v=hyatt-20261229">
-  <link rel="stylesheet" href="recently-booked.css?v=3">
+  <link rel="stylesheet" href="home.css?v=bookings-4">
+  <link rel="stylesheet" href="recently-booked.css?v=bookings-4">
 </head>
 <body class="home-page">
   <a href="#main-content" class="skip-link" data-i18n="home_skip">Aller au contenu principal</a>
@@ -23,6 +23,7 @@
       <ul id="nav-links">
         <li><a href="#hero" aria-current="location"><span data-i18n="nav_home">Accueil</span></a></li>
         <li><a href="#destinations"><span data-i18n="nav_destinations">Spécialités</span></a></li>
+        <li><a href="recently-booked.html" data-i18n="nav_booked">Réservations récentes</a></li>
         <li><a href="#about"><span data-i18n="nav_about">À propos</span></a></li>
         <li><a href="#why"><span data-i18n="nav_why">Pourquoi me choisir</span></a></li>
       </ul>
@@ -127,7 +128,7 @@
           <p class="caption" data-i18n="booked_note">Quelques voyages que j’ai réservés pour mes clients.</p>
         </div>
         <ul aria-labelledby="booked-title"></ul>
-        <a href="#contact" class="link"><span data-i18n="booked_action">Planifier un voyage semblable</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
+        <a href="recently-booked.html" class="link"><span data-i18n="booked_view">Voir tous les voyages</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
       </div>
     </section>
     <section id="about">
@@ -206,8 +207,8 @@
       <a class="top round" href="#hero" aria-label="Retour en haut" data-i18n-aria="voyage_top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
     </div>
   </footer>
-  <script src="script.js?v=home-20261219"></script>
+  <script src="script.js?v=bookings-4"></script>
   <script src="home.js?v=resorts-20261231"></script>
-  <script src="recently-booked.js?v=3"></script>
+  <script src="recently-booked.js?v=bookings-4"></script>
 </body>
 </html>

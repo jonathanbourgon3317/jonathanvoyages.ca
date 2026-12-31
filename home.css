@@ -153,7 +153,12 @@ footer li a:hover{text-decoration:underline}
  .specialty-image h3{font-size:2rem}
  .bio{gap:6%}
 }
-@media(max-width:900px){
+@media(min-width:1081px) and (max-width:1310px){
+ nav{gap:1.2rem;font-size:.82rem}
+ #nav-links{gap:1.1rem}
+ nav .logo{width:148px}
+}
+@media(max-width:1080px){
  #lang-toggle{order:4;min-width:44px;justify-content:center}
  #hamburger{display:flex;flex-direction:column;justify-content:center;gap:5px;align-items:center;width:44px;height:44px;order:5;margin-right:-10px}
  #hamburger span{width:23px;height:1.5px;background:white}
@@ -162,6 +167,8 @@ footer li a:hover{text-decoration:underline}
  #hamburger.open span:last-child{transform:translateY(-6.5px) rotate(-45deg)}
  #nav-links{display:none;position:absolute;inset:100% 0 auto;padding:1rem var(--edge) 2rem;background:var(--navy);max-height:calc(100dvh - var(--bar));overflow:auto}
  #nav-links.open{display:grid;justify-items:start;font-size:1rem;gap:.5rem}
+}
+@media(max-width:900px){
  #hero{min-height:clamp(580px,72svh,770px)}
  .hero-slide img,.hero-slide:first-child img{object-position:66% 50%}
  .hero-slide:after{background:linear-gradient(90deg,#021534cf,#03153375 55%,transparent 100%),linear-gradient(0deg,#011532bc,transparent 55%)}
