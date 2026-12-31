@@ -79,3 +79,17 @@ The Art of Animation and Dreams Macao photos are resized and optimized as WebP. 
 | assets/guides/catalonia-dusk.jpg | [#picofthenight #poolview #pool #view #palms #mirror #mexico #riviera #maya #catalonia #hotels #aventuras](https://www.flickr.com/photos/kustomhead/18242998868/) | -kustomhead- · [CC BY-ND 2.0](https://creativecommons.org/licenses/by-nd/2.0/) |
 | assets/guides/art-of-animation.webp | [Art of Animation Resort (42346698895)](https://commons.wikimedia.org/wiki/File:Art_of_Animation_Resort_(42346698895).jpg) | HarshLight · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | assets/guides/dreams-macao.webp | [DRMPC-EXT-InfinityPool-2A-CB](https://alg.widen.net/content/iegb0xwuz6/webp/DRMPC-EXT-InfinityPool-2A-CB.webp?download=true&q=80&u=itfpsm) | Dreams Macao Beach Punta Cana · [Hyatt Inclusive Collection](https://vault.appleleisuregroup.com/portals/d4hg4dlc/DreamsResourceHomepage) |
+
+## Expanded travel gallery
+
+Locally stored photos were converted to WebP, resized as needed and cropped for display. Each adapted photo retains the licence indicated. The RIU preview and backup are served by the hotel.
+
+| File or preview | Photo | Credit |
+|---|---|---|
+| assets/guides/disney-destiny.webp | [Kreuzfahrtschiff "Disney Destiny" (IMO 9834741) im August 2025 in Papenburg (Germany).jpg](https://commons.wikimedia.org/wiki/File:Kreuzfahrtschiff_%22Disney_Destiny%22_(IMO_9834741)_im_August_2025_in_Papenburg_(Germany).jpg) | Ferriesworldwide · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| assets/guides/disney-fantasy.webp | [Disney Fantasy Departs Port Canaveral (September 2026).jpg](https://commons.wikimedia.org/wiki/File:Disney_Fantasy_Departs_Port_Canaveral_(September_2026).jpg) | Jack Adamenko · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| assets/guides/chateau-laurier-quebec.webp | [Hotel Chateau Laurier Quebec 18.jpg](https://commons.wikimedia.org/wiki/File:Hotel_Chateau_Laurier_Quebec_18.jpg) | Jeangagnon · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| assets/guides/ocean-riviera-paradise.webp | [2017-12-12_06-54-25_ILCE-6500_DSC08176_DxO_Redo_PL4](https://www.flickr.com/photos/miguel_discart/50840436977/) | Miguel Discart & Kiri Karma · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| assets/guides/rose-hall-suites.webp | [Iberostar Rose Hall Suites](https://www.flickr.com/photos/papushin/5377840943/) | Konstantin Papushin · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| assets/guides/secrets-aura-cozumel.webp | [Secrets Aura Cozumel](https://vault.appleleisuregroup.com/portals/1etjomwp/SecretsResourceHomepage/c/090f1e1a-099c-46a4-95f6-d27699252f34/s/4d848e51-2c5e-4e7c-8d0e-9d94b52eed8e) | Hyatt Inclusive Collection |
+| [Aerial view](https://www.riu.com/dam/Ficha-Hotel/Hotel-Riu-Guanacaste/Hotel/aerea-hotel-riu-guanacaste.jpg) and [backup](https://www.riu.com/dam/Ficha-Hotel/Hotel-Riu-Guanacaste/Hero/slide-riu-guanacaste-2.jpg) | [Hotel Riu Guanacaste](https://www.riu.com/en/hotel/costa-rica/guanacaste/hotel-riu-guanacaste) | © RIU Hotels & Resorts |
