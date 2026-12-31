@@ -68,3 +68,14 @@ Travel photography via Wikimedia Commons. Resized, converted to WebP and cropped
 | assets/guides/dreams-tulum-a.webp | Gardens at Dreams Tulum Resort & Spa, Mexico | [Antony-22](https://commons.wikimedia.org/wiki/File:Dreams_Tulum_2024a.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | assets/guides/cancun-aerial.webp | Cancún from the air, Mexico | [Antony-22](https://commons.wikimedia.org/wiki/File%3ACanc%C3%BAn_aerial_2024.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | assets/guides/dreams-tulum-h.webp | Beach at Dreams Tulum Resort & Spa, Mexico | [Antony-22](https://commons.wikimedia.org/wiki/File:Dreams_Tulum_2024h.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+
+## Recently booked
+
+The Art of Animation and Dreams Macao photos are resized and optimized as WebP. Catalonia’s linked preview is served by the hotel. The local Catalonia fallback is an unchanged JPEG, displayed in full. Other photos are credited above.
+
+| Photo | Source | Credit |
+|---|---|---|
+| [Catalonia Riviera Maya preview](https://images.cataloniahotels.com/styles/talla_uno/cloud-storage/images/2024-09/hero-18.jpg.webp) | [Hotel page](https://www.cataloniahotels.com/en/hotel/catalonia-riviera-maya) | Catalonia Hotels & Resorts |
+| assets/guides/catalonia-dusk.jpg | [#picofthenight #poolview #pool #view #palms #mirror #mexico #riviera #maya #catalonia #hotels #aventuras](https://www.flickr.com/photos/kustomhead/18242998868/) | -kustomhead- · [CC BY-ND 2.0](https://creativecommons.org/licenses/by-nd/2.0/) |
+| assets/guides/art-of-animation.webp | [Art of Animation Resort (42346698895)](https://commons.wikimedia.org/wiki/File:Art_of_Animation_Resort_(42346698895).jpg) | HarshLight · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| assets/guides/dreams-macao.webp | [DRMPC-EXT-InfinityPool-2A-CB](https://alg.widen.net/content/iegb0xwuz6/webp/DRMPC-EXT-InfinityPool-2A-CB.webp?download=true&q=80&u=itfpsm) | Dreams Macao Beach Punta Cana · [Hyatt Inclusive Collection](https://vault.appleleisuregroup.com/portals/d4hg4dlc/DreamsResourceHomepage) |

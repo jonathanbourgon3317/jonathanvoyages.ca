@@ -9,26 +9,49 @@
   grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(26%,300px),1fr));
   list-style:none;gap:clamp(1rem,1.65vw,1.8rem);padding:0;
 }
-#recently-booked li{
-  position:relative;isolation:isolate;display:flex;align-items:end;overflow:hidden;
-  border-radius:12px;min-height:clamp(225px,19vw,295px);background:var(--navy);
+#recently-booked li{min-width:0;position:relative}
+#recently-booked li:only-child{max-width:600px}
+#recently-booked li>a{display:block;outline-color:var(--gold);outline-offset:7px;border-radius:12px}
+#recently-booked .booked-photo{
+  position:relative;overflow:hidden;aspect-ratio:1.57;border-radius:12px;background:var(--navy);
 }
-#recently-booked img,#recently-booked li::after{position:absolute;inset:0;z-index:-1}
-#recently-booked li::after{content:"";background:linear-gradient(0deg,#021331fa,rgba(2,19,49,.65) 32%,transparent 78%)}
-#recently-booked li div{padding:clamp(1.2rem,2vw,2rem)}
-#recently-booked li p{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#ffdc98;line-height:1.45;margin-bottom:.6rem}
-#recently-booked h3{font-size:clamp(1.45rem,2.15vw,2.14rem)}
-#recently-booked .caption{grid-column:1/-1;font-size:.78rem;color:#cad8e6;line-height:1.6;margin-top:-1rem}
+#recently-booked .booked-photo img{position:absolute;inset:0}
+#recently-booked .full-photo img{object-fit:contain}
+#recently-booked .nights{
+  position:absolute;right:.8rem;top:.8rem;display:inline-flex;align-items:center;gap:.55rem;
+  color:white;font-weight:600;font-size:.78rem;line-height:1.6;background:#021537eb;
+  border-radius:2rem;padding:.37rem .85rem;box-shadow:0 2px 12px #0215371f;
+}
+#recently-booked .nights::before{
+  content:"";display:block;width:.78rem;height:.78rem;margin:-.18rem 0 0 .15rem;
+  border-radius:50%;box-shadow:-.18rem .14rem 0 .02rem var(--gold);
+}
+#recently-booked li p{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  font-size:clamp(.65rem,.82vw,.75rem);letter-spacing:.14em;text-transform:uppercase;
+  font-weight:600;color:var(--gold);line-height:1.45;margin:1.35rem 0 .55rem;
+}
+#recently-booked li a p::after {
+  content:"";flex:none;width:1rem;height:1rem;
+  background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23ffcf71' stroke-width='1.7' stroke-linecap='round'%3E%3Cpath d='M3 17 17 3M4 3h13v13'/%3E%3C/svg%3E");
+}
+#recently-booked h3{font-size:clamp(1.45rem,2.05vw,2rem);max-width:12.7em;line-height:1.19}
+#recently-booked small{display:block;color:#d4dfed;font-size:.86rem;margin-top:.55rem}
+#recently-booked .caption{font-size:.94rem;color:#d4dfed;line-height:1.6;margin-top:.85rem}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  #recently-booked img{transition:transform .55s}
+  #recently-booked li a:hover .booked-photo:not(.full-photo) img{transform:scale(1.045)}
+}
+@media(min-width:761px) and (max-width:960px){
+  #recently-booked li p{letter-spacing:.08em;font-size:.62rem;gap:.15rem}
+  #recently-booked .nights{font-size:.7rem;top:.55rem;right:.55rem}
+  #recently-booked h3{font-size:1.33rem}
+}
 @media(max-width:760px){
-  #recently-booked .wrap{grid-template-columns:1fr;gap:1.5rem}
-  #recently-booked ul{grid-template-columns:1fr;gap:0}
-  #recently-booked li{align-items:center;gap:1.2rem;background:none;border-radius:0;min-height:0;padding:1rem 0;border-bottom:1px solid #ffffff30}
-  #recently-booked li:first-child{padding-top:0}
-  #recently-booked img{position:static;flex:none;width:clamp(86px,25vw,135px);aspect-ratio:1.18;height:auto;border-radius:8px}
-  #recently-booked li::after{display:none}
-  #recently-booked li div{padding:0}
-  #recently-booked li p{font-size:.62rem;margin-bottom:.32rem;letter-spacing:.1em}
-  #recently-booked h3{font-size:clamp(1.22rem,5.8vw,1.75rem)}
-  #recently-booked .caption{margin-top:-.45rem}
-  #recently-booked .link{grid-area:auto;min-height:44px;margin-top:-1rem}
+  #recently-booked .wrap{grid-template-columns:minmax(0,1fr);gap:1.5rem}
+  #recently-booked ul{grid-template-columns:1fr;gap:2rem}
+  #recently-booked li p{margin:1rem 0 .4rem}
+  #recently-booked h3{font-size:clamp(1.48rem,6.45vw,1.8rem)}
+  #recently-booked small{margin-top:.35rem;font-size:.8rem}
+  #recently-booked .link{grid-area:auto;min-height:44px}
 }

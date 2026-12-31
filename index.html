@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; form-action 'self' mailto:">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; img-src 'self' data: https://images.cataloniahotels.com/styles/talla_uno/cloud-storage/images/2024-09/hero-18.jpg.webp; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; form-action 'self' mailto:">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
@@ -12,7 +12,7 @@
   <link rel="preload" href="assets/fonts/playfair-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/playfair-display-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="home.css?v=hyatt-20261229">
-  <link rel="stylesheet" href="recently-booked.css?v=1">
+  <link rel="stylesheet" href="recently-booked.css?v=2">
 </head>
 <body class="home-page">
   <a href="#main-content" class="skip-link" data-i18n="home_skip">Aller au contenu principal</a>
@@ -124,9 +124,9 @@
         <div>
           <p class="kicker" data-i18n="booked_label">Idées de voyage</p>
           <h2 id="booked-title" data-i18n="booked_title">Réservations récentes</h2>
+          <p class="caption" data-i18n="booked_note">Quelques voyages que j’ai réservés pour mes clients.</p>
         </div>
         <ul aria-labelledby="booked-title"></ul>
-        <p class="caption" data-i18n="booked_note">Aperçu des voyages de mes clients, regroupés par destination et type de séjour. Photos à titre illustratif.</p>
         <a href="#contact" class="link"><span data-i18n="booked_action">Planifier un voyage semblable</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
       </div>
     </section>
@@ -174,7 +174,7 @@
       <p><span data-i18n="footer_indie">Agent indépendant avec Nexion Canada, affilié au Travel Leaders Network. Jonathan Voyages n’est pas affilié à The Walt Disney Company ni à ses filiales.</span></p>
       <p><span data-i18n="footer_copy">© 2026 Jonathan Bourgon | Jonathan Voyages | L’Orignal, Ontario, Canada</span></p>
       <details><summary><span data-i18n="home_photo_credits">Crédits photos</span></summary>
-        <p><span data-i18n="voyage_credits">Photos d’illustration optimisées en WebP et recadrées à l’écran. Elles ne représentent aucune offre ni approbation des fournisseurs.</span></p>
+        <p><span data-i18n="voyage_credits">Certaines photos ont été converties au format WebP et recadrées pour l’affichage. Elles ne représentent aucune offre ni approbation des fournisseurs.</span></p>
         <ul>
           <li><a href="https://unsplash.com/photos/a-city-on-the-water-BPSfX3jIsKk">Rafael Hoyos Weht · Unsplash</a></li>
           <li><a href="https://unsplash.com/photos/an-aerial-view-of-a-tropical-beach-and-lagoon-Kmf8MZkk9GQ">Hoodh Ahmed · Unsplash</a></li>
@@ -188,13 +188,19 @@
           <li><a href="https://unsplash.com/photos/green-palm-tree-on-white-sand-beach-during-daytime-srVhdpPHBJE">Marko Rajevic · Unsplash</a></li>
           <li><a href="https://unsplash.com/photos/majestic-pitons-mountains-rise-from-the-ocean-at-sunset-dPTUPmuscz4">Henrique Peretti · Unsplash</a></li>
           <li><a href="https://commons.wikimedia.org/wiki/File%3ACelebrity_Edge_docked_in_Juneau%2C_AK.jpg">Juneau · Matthew Groh</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li><a href="https://images.cataloniahotels.com/styles/talla_uno/cloud-storage/images/2024-09/hero-18.jpg.webp">Catalonia Riviera Maya · Catalonia Hotels &amp; Resorts</a></li>
+          <li><a href="https://www.flickr.com/photos/kustomhead/18242998868/">#picofthenight #poolview #pool #view #palms #mirror #mexico #riviera #maya #catalonia #hotels #aventuras · -kustomhead-</a> · <a href="https://creativecommons.org/licenses/by-nd/2.0/">CC BY-ND 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Art_of_Animation_Resort_(42346698895).jpg">Art of Animation Resort (42346698895) · HarshLight</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+          <li><a href="https://vault.appleleisuregroup.com/portals/d4hg4dlc/DreamsResourceHomepage">Dreams Macao Beach Punta Cana · Hyatt Inclusive Collection</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Dreams_Tulum_2024c.jpg">Dreams Tulum · Antony-22</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li><a href="https://www.royalton.com/image-policy">© Royalton Hotels &amp; Resorts Ltd.</a></li>
         </ul>
       </details>
       <a class="top round" href="#hero" aria-label="Retour en haut" data-i18n-aria="voyage_top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
     </div>
   </footer>
   <script src="script.js?v=home-20261219"></script>
-  <script src="home.js?v=guides-20261229"></script>
-  <script src="recently-booked.js?v=1"></script>
+  <script src="home.js?v=resorts-20261231"></script>
+  <script src="recently-booked.js?v=2"></script>
 </body>
 </html>

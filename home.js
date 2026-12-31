@@ -28,7 +28,7 @@ Object.assign(translations.fr, {
   "voyage_bio2": "Je commence par vous écouter. Pour certains, le choix d’un hôtel dépend du trajet jusqu’aux parcs. Pour d’autres, c’est le temps à terre qui fait toute la différence en croisière. Je vous aide à comparer ce qui compte pour vous.",
   "voyage_why": "Pourquoi me choisir",
   "voyage_top": "Retour en haut",
-  "voyage_credits": "Photos d’illustration optimisées en WebP et recadrées à l’écran. Elles ne représentent aucune offre ni approbation des fournisseurs.",
+  "voyage_credits": "Certaines photos ont été converties au format WebP et recadrées pour l’affichage. Elles ne représentent aucune offre ni approbation des fournisseurs.",
   "voyage_contact": "Parlons de votre voyage.",
   "voyage_contact_body": "Indiquez vos dates, votre budget et vos envies dans le formulaire. Je vous répondrai dans la langue de votre choix."
 });
@@ -59,7 +59,7 @@ Object.assign(translations.en, {
   "voyage_bio2": "I start by listening. For some families, the deciding factor is how quickly they can get from the hotel to the parks. For other travellers, it’s how long a cruise stays in port. I’ll help you compare what matters to you.",
   "voyage_why": "Why book with me",
   "voyage_top": "Back to top",
-  "voyage_credits": "Illustrative photos converted to WebP and cropped for display. They do not represent offers or supplier endorsements.",
+  "voyage_credits": "Some photos have been converted to WebP and cropped for display. They do not represent offers or supplier endorsements.",
   "voyage_contact": "Let’s talk about your trip.",
   "voyage_contact_body": "Share your dates, budget and ideas in the form. I’ll get back to you in your preferred language."
 });
